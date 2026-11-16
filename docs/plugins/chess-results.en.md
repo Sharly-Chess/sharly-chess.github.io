@@ -30,7 +30,7 @@ The first time you upload a new tournament of an event, choose who it is uploade
 
 Uploading for an organiser lets every arbiter of the organiser manage its tournaments, from any computer.
 
-The tournaments uploaded for you are listed on _Sharly-Chess.com_ under **My account** > **Chess-Results.com tournaments**, and those uploaded for an organiser on the organiser's **Chess-Results.com** page.
+The tournaments uploaded for you are listed on _Sharly-Chess.com_ under **Account** > **Chess-Results.com tournaments**, and those uploaded for an organiser on the organiser's **Chess-Results.com** page.
 
 ## Several computers on the same event
 
