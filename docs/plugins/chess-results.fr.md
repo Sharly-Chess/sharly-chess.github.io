@@ -30,7 +30,7 @@ La première fois que vous mettez en ligne un nouveau tournoi d'un évènement, 
 
 Mettre en ligne pour un organisateur permet à tou·te·s ses arbitres de gérer ses tournois, depuis n'importe quel ordinateur.
 
-Les tournois mis en ligne pour vous sont listés sur _Sharly-Chess.com_ dans **Mon compte** > **Tournois Chess-Results.com**, et ceux d'un organisateur sur sa page **Chess-Results.com**.
+Les tournois mis en ligne pour vous sont listés sur _Sharly-Chess.com_ dans **Compte** > **Tournois Chess-Results.com**, et ceux d'un organisateur sur sa page **Chess-Results.com**.
 
 ## Plusieurs ordinateurs sur le même évènement
 
