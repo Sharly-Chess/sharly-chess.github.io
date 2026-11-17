@@ -12,38 +12,56 @@ This plug-in allows you to publish tournaments on the [_Chess-Results.com_](http
 Manual uploading can be accessed from the side bar (`Upload` > `Chess-Results.com`).
 You can also enable automatic uploads (via the tournament settings) so that any changes to the tournament are updated in real time on _Chess-Results.com_.
 
-On the Tournaments tab, the tournament cards will provide links to access the tournament management interface on the _Chess-Results.com_ website.
-
 ---
+
+## How _Chess-Results.com_ recognises a tournament
+
+_Chess-Results.com_ knows each tournament by two numbers:
+
+- its **number**, which is in its address (`chess-results.com/tnr1501491.aspx`);
+- the **creator ID** it was created under, shown on its public page ("Creator/Last Upload: Sharly Chess 57311").
+
+Every upload sends both, and the settings page of the tournament, where it is changed or deleted, is reached with both. A tournament keeps its creator ID for good: it cannot be changed.
+
+Each person and each organiser on _Sharly-Chess.com_ has one creator ID, given with their first tournament. A tournament is created under the creator ID of the person or organiser it is uploaded for: its **owner**.
+
+| What | Where it is kept |
+|---|---|
+| The number and creator ID of each tournament | In the event, on the computer |
+| The owner of an event that is not on _Sharly-Chess.com_ | In the event, on the computer |
+| The sign-in to _Sharly-Chess.com_ | On the computer |
+| The creator ID of each person and organiser | On _Sharly-Chess.com_ |
+| The list of the tournaments uploaded for each person and organiser | On _Sharly-Chess.com_ |
 
 ## Signing in to _Sharly-Chess.com_
 
 To upload a new tournament, the computer must be signed in to a _Sharly-Chess.com_ account. The **Sign in to Sharly-Chess.com** button of the _Chess-Results.com_ window opens the site in your browser; once you have signed in, you come back to the event. The computer stays signed in for every event, until you sign out from the same window.
 
-Signing in keeps your _Chess-Results.com_ tournaments in your account. If you delete the event, reinstall _Sharly Chess_ or change computer, you can still find them, and manage them again.
-
-The tournaments that were already on _Chess-Results.com_ before you signed in keep uploading without it.
+A tournament already on _Chess-Results.com_ keeps uploading without signing in: everything its uploads need is in the event.
 
 ## Who the tournaments are uploaded for
 
-The first time you upload a new tournament of an event, choose who it is uploaded for: yourself, or one of the organisers you are an arbiter of on _Sharly-Chess.com_. When the event is connected to _Sharly-Chess.com_, its organiser is offered first. Every new tournament of the event is then uploaded for that owner; **Change** chooses another one for the tournaments uploaded from then on.
+- **An event on _Sharly-Chess.com_** belongs to its organiser: its tournaments are uploaded for the organiser, under the organiser's creator ID, with nothing to choose. Anyone who runs the event on _Sharly-Chess.com_ can upload them, from any computer.
+- **An event that is not on _Sharly-Chess.com_** is uploaded for the owner chosen in the _Chess-Results.com_ window: yourself, or one of the organisers you are an arbiter of. Choose it before the first upload; it can no longer be changed once a tournament of the event is on _Chess-Results.com_.
 
-Uploading for an organiser lets every arbiter of the organiser manage its tournaments, from any computer.
+For each tournament, the _Chess-Results.com_ window shows its number, its creator ID and who it belongs to. The card of the tournament shows its number, and its creator ID when you hover it.
 
-The tournaments uploaded for you are listed on _Sharly-Chess.com_ under **Account** > **Chess-Results.com tournaments**, and those uploaded for an organiser on the organiser's **Chess-Results.com** page.
+## Managing the tournaments on _Sharly-Chess.com_
+
+The tournaments uploaded for you are listed on _Sharly-Chess.com_ under **Account** > **Chess-Results.com tournaments**, and those of an organiser on the organiser's **Chess-Results.com** page, with the creator ID at the top. **Manage** opens the settings page of a tournament on _Chess-Results.com_, to change or delete it, from any computer.
 
 ## Several computers on the same event
 
-When several computers hold the same tournament, for example because they are connected to the same _Sharly-Chess.com_ event, the first one to upload it creates it on _Chess-Results.com_ and the others update that same tournament. Each upload replaces what is online, so the last computer to upload is the one whose data is shown.
+When several computers hold the same event on _Sharly-Chess.com_, the first one to upload a tournament creates it on _Chess-Results.com_ and the others update that same tournament. Each upload replaces what is online, so the last computer to upload is the one whose data is shown.
 
 ## Tournaments uploaded before signing in
 
-Once signed in, the _Chess-Results.com_ window offers to add the tournaments uploaded from this computer to the list of an owner. They keep the identifier they were uploaded with, and their pages on _Chess-Results.com_ do not change.
+Once signed in, the _Chess-Results.com_ window offers to add the tournaments uploaded from this computer to the list of an owner. They keep the creator ID they were uploaded with, and their pages on _Chess-Results.com_ do not change.
+
+## A restored or imported event
+
+A backup restored as a separate copy, or an event imported again, no longer knows its tournaments on _Chess-Results.com_, so that it does not update them by mistake. To update them again, use **Attach an existing tournament** in the _Chess-Results.com_ menu of each card: choose the tournament in the list of your tournaments and those of your organisers, or give its number. The next upload updates that tournament, at the same address.
 
 ## A tournament deleted on _Chess-Results.com_
 
-If you delete a tournament on the _Chess-Results.com_ website, use **Upload as a new tournament** in the _Chess-Results.com_ menu of its card: the next upload creates a new tournament, at a new address.
-
-## A tournament already on _Chess-Results.com_
-
-If a tournament is on _Chess-Results.com_ but the event no longer knows it, for example after the event was deleted and imported again, use **Attach an existing tournament** in the _Chess-Results.com_ menu of its card, and give the number of the tournament, the one in its address (`chess-results.com/tnr123456.aspx`). The next upload updates that tournament instead of creating a new one.
+If you delete a tournament on _Chess-Results.com_, use **Upload as a new tournament** in the _Chess-Results.com_ menu of its card: the next upload creates a new tournament, at a new address.
