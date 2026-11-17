@@ -56,7 +56,9 @@ When several computers hold the same event on _Sharly-Chess.com_, the first one 
 
 ## Tournaments uploaded before signing in
 
-Once signed in, the _Chess-Results.com_ window offers to add the tournaments uploaded from this computer to the list of an owner. They keep the creator ID they were uploaded with, and their pages on _Chess-Results.com_ do not change.
+Before _Sharly-Chess.com_ handed out creator IDs, each computer used one of its own. Once you are signed in, the _Chess-Results.com_ window lists the events of this computer whose tournaments are in no account yet, and lets you choose who each event was uploaded for: its organiser on _Sharly-Chess.com_ is offered first, otherwise yourself. The tournaments keep the creator ID they were created under, and their pages on _Chess-Results.com_ do not change; the arbiters of the owner you choose will see that creator ID.
+
+Your computer's creator ID becomes yours on _Sharly-Chess.com_ if nobody holds it yet, so that your earlier tournaments and your new ones share it. It never becomes an organiser's: organisers always get a creator ID of their own.
 
 ## A restored or imported event
 

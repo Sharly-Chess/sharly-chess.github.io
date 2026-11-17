@@ -56,7 +56,9 @@ Quand plusieurs ordinateurs ont le même évènement _Sharly-Chess.com_, le prem
 
 ## Les tournois mis en ligne avant la connexion
 
-Une fois connecté·e, la fenêtre _Chess-Results.com_ propose d'ajouter les tournois mis en ligne depuis cet ordinateur à la liste d'un·e propriétaire. Ils gardent l'identifiant de créateur·rice sous lequel ils ont été mis en ligne, et leurs pages sur _Chess-Results.com_ ne changent pas.
+Avant que _Sharly-Chess.com_ n'attribue les identifiants de créateur·rice, chaque ordinateur utilisait le sien. Une fois connecté·e, la fenêtre _Chess-Results.com_ liste les évènements de cet ordinateur dont les tournois ne sont encore dans aucun compte, et vous laisse choisir pour qui chaque évènement a été mis en ligne : son organisateur sur _Sharly-Chess.com_ est proposé en premier, sinon vous-même. Les tournois gardent l'identifiant sous lequel ils ont été créés, et leurs pages sur _Chess-Results.com_ ne changent pas ; les arbitres du ou de la propriétaire choisi·e verront cet identifiant.
+
+L'identifiant de votre ordinateur devient le vôtre sur _Sharly-Chess.com_ si personne ne l'a encore, pour que vos anciens tournois et les nouveaux le partagent. Il ne devient jamais celui d'un organisateur : les organisateurs ont toujours leur propre identifiant.
 
 ## Un évènement restauré ou importé
 
