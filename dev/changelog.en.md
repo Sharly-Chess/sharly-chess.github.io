@@ -9,6 +9,11 @@ separator: true
 
 # Changelog
 
+## Version 5.3.2 - November 28, 2026
+- On Linux, the pairings work again on computers with an older processor
+- A result entered on a result-entry screen picked from a channel menu is recorded again
+- The layout of a screen can be adjusted live, from the screen or its edit window
+
 ## Version 5.3.1 - November 27, 2026
 - The screen setup assistant shows what it creates on the chosen channel
 - The screen setup assistant asks for the layout before the tournaments, with a page per tournament also for the check-in, pairings and standings screens

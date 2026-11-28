@@ -9,6 +9,11 @@ separator: true
 
 # Changelog
 
+## Version 5.3.2 - 28 novembre 2026
+- Sous Linux, les appariements fonctionnent à nouveau sur les ordinateurs au processeur ancien
+- Un résultat saisi sur un écran de saisie choisi dans le menu d'un canal est à nouveau enregistré
+- La mise en page d'un écran peut être ajustée en direct, depuis l'écran ou sa fenêtre de modification
+
 ## Version 5.3.1 - 27 novembre 2026
 - L'assistant de création d'écrans affiche ce qu'il crée sur le canal choisi
 - L'assistant de création d'écrans demande la présentation avant les tournois, avec une page par tournoi aussi pour les écrans de pointage, d'appariements et de classement
