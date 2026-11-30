@@ -9,6 +9,13 @@ separator: true
 
 # Changelog
 
+## Version 5.3.3 - 30 novembre 2026
+- L'onglet Paramètres de la fenêtre de l'application s'ouvre immédiatement, et le passage d'un onglet à l'autre est plus rapide
+- _Sharly Chess_ envoie une fois par jour des statistiques d'utilisation anonymes
+- Une recherche de joueur liste les noms composés avec les noms par lesquels la recherche commence
+- Le badge « Hors mode _FIDE_ » n'est affiché que dans le titre de l'onglet des appariements et dans l'onglet des tournois
+- Un écran peut être transformé en écran paginé, et inversement, depuis sa fenêtre de modification
+
 ## Version 5.3.2 - 28 novembre 2026
 - Sous Linux, les appariements fonctionnent à nouveau sur les ordinateurs au processeur ancien
 - Un résultat saisi sur un écran de saisie choisi dans le menu d'un canal est à nouveau enregistré

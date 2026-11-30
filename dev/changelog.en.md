@@ -9,6 +9,13 @@ separator: true
 
 # Changelog
 
+## Version 5.3.3 - November 30, 2026
+- The Settings tab of the application window opens at once, and switching between its tabs is quicker
+- _Sharly Chess_ sends anonymous usage statistics once a day
+- A player search lists the compound last names with the last names the search starts
+- The "Not in _FIDE_ mode" badge is shown only in the pairings tab title and the tournaments tab
+- A screen can be turned into a paged screen, and back, from its edit window
+
 ## Version 5.3.2 - November 28, 2026
 - On Linux, the pairings work again on computers with an older processor
 - A result entered on a result-entry screen picked from a channel menu is recorded again
