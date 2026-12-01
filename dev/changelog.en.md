@@ -9,6 +9,9 @@ separator: true
 
 # Changelog
 
+## Version 5.3.4 - December 1, 2026
+- On Windows, _Sharly Chess_ starts again when Smart App Control is turned on
+
 ## Version 5.3.3 - November 30, 2026
 - The Settings tab of the application window opens at once, and switching between its tabs is quicker
 - _Sharly Chess_ sends anonymous usage statistics once a day

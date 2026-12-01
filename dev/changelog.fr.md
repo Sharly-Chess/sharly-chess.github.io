@@ -9,6 +9,9 @@ separator: true
 
 # Changelog
 
+## Version 5.3.4 - 1er décembre 2026
+- Sous Windows, _Sharly Chess_ démarre à nouveau lorsque le Contrôle intelligent des applications est activé
+
 ## Version 5.3.3 - 30 novembre 2026
 - L'onglet Paramètres de la fenêtre de l'application s'ouvre immédiatement, et le passage d'un onglet à l'autre est plus rapide
 - _Sharly Chess_ envoie une fois par jour des statistiques d'utilisation anonymes
