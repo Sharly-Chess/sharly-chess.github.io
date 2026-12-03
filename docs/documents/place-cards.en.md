@@ -1,21 +1,24 @@
 ---
 layout: page
-title: Place Cards
+title: Place Cards and Certificates
 parent: Documents
 permalink: /place-cards/
 page_id: place-cards
 nav_order: 352
 ---
 
-# Place Cards Customization Guide
+# Place Cards and Certificates Customization Guide
 
 _Sharly Chess_ allows you to generate standard **place cards** that help organize and enhance your tournament setup:
 
 - **Player cards** add a touch of class to your event and make it easier for players to complete their scoresheets.
 - **Board cards** display the board numbers, helping players quickly find their assigned tables.
 - **Pairing cards** combine both board numbers and player information, providing full visibility for each round.
+- **Team cards** show the team names and captains in team events.
 
-This page explains how to create and customize your own place card templates.
+It also prints **appreciation certificates** for the players of a prize category.
+
+This page explains how to create and customize your own templates.
 
 ---
 
@@ -25,7 +28,7 @@ Place card templates are managed from the **Templates** button next to the templ
 
 The **template library** lists the **built-in templates**, which cannot be edited, and your **custom templates**. From there you can:
 
-- create a **new template** (choose a name and a type: player, board or pairing cards);
+- create a **new template** (choose a name and a type: player, board, pairing or team cards, or appreciation certificates);
 - **duplicate** any template — the usual way to start from a built-in design;
 - **import** a template shared by someone else (a `.zip` file) or **export** yours;
 - **delete** a custom template;
@@ -44,6 +47,18 @@ Changes are saved to the template as you go: the next generation of place cards 
 > :information_source: Content that uses advanced Jinja expressions is shown as-is in the editor and cannot be edited with the block editor.
 
 ---
+
+## Appreciation certificates
+
+**Appreciation certificates** print one certificate per player of a prize category. In the Documents dialog, choose **Appreciation Certificates** as the type, then the tournament and a **Prize category** of one of its prize groups:
+
+- by default, every player who matches the criteria of the category gets a certificate, in the order of the category's ranking, whether or not they won a prize;
+- tick **Prize winners only** to print them for the prize winners only, in the order of the prizes; **All categories** of a prize group can then be printed at once;
+- the certificates can also be restricted to chosen players.
+
+Besides the player fields, certificate templates offer the fields of the **Prize category**: the prize group, the category name, the rank in the category (tied players share the rank of the first of them), the number of players in the category, the performance (for the categories ranked by performance), and the place and name of the prize won. The prize fields are left empty for a player who won no prize in the category.
+
+A standard certificate template is provided; duplicate it to make your own. Team events have no prizes, so certificates are not offered for them.
 
 ## Foldable cards
 

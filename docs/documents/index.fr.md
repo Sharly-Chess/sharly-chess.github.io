@@ -167,15 +167,17 @@ Les évènements par équipes ont leurs propres documents : feuilles de match, 
 
 ---
 
-## Chevalets
+## Chevalets et diplômes
 
-_Sharly Chess_ offre trois documents spécifiques pour réaliser des chevalets de table :
+Le document **Chevalets et diplômes** imprime :
 
 - **chevalets des joueur·euses**, qui donne un standing aux évènements et facilitent le remplissage des feuilles de partie ;
 - **chevalets d'échiquier**, avec simplement les numéros de table, qui permettent aux joueur·euses de se repérer facilement dans la salle ;
-- **chevalets d'appariement**, qui permettent d'afficher sur les tables à la fois les numéros de table et les informations des joueur·euses. 
+- **chevalets d'appariement**, qui permettent d'afficher sur les tables à la fois les numéros de table et les informations des joueur·euses ;
+- **chevalets d'équipe**, avec le nom des équipes et de leur capitaine, pour les évènements par équipes ;
+- **diplômes**, un par joueur·euse d'une catégorie de prix, ou pour ses seul·es lauréat·es.
 
-Les chevalets sont construits à partir de **modèles**, que vous pouvez créer et modifier avec l'éditeur intégré — voir le [Guide de personnalisation des chevalets]({% link docs/documents/place-cards.fr.md %}).
+Les chevalets et les diplômes sont construits à partir de **modèles**, que vous pouvez créer et modifier avec l'éditeur intégré — voir le [Guide de personnalisation des chevalets et diplômes]({% link docs/documents/place-cards.fr.md %}).
 
 {: .tip }
 > :point_right: Les chevalets affichent les noms, Elo, clubs… des joueur·euses tels qu'ils figurent dans l'évènement : mettez d'abord à jour les classements des joueur·euses avec **Mettre à jour** › **Classements des joueur·euses** (voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#vérifier-les-classements-avec-les-listes)). La fenêtre des chevalets vous le rappelle.

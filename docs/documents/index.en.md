@@ -165,15 +165,17 @@ Team events have their own documents: match sheets, team pairings, team rankings
 
 ---
 
-## Place cards
+## Place cards and certificates
 
-_Sharly Chess_ offers three document options for creating place cards:
+The **Place Cards and Certificates** document prints:
 
 - **Player cards** add a touch of class to your event and make it easier for players to fill in their scoresheets.
 - **Board cards** display the board numbers, helping players quickly locate their seats.
-- **Pairing cards** combine both board numbers and player information for complete round visibility
+- **Pairing cards** combine both board numbers and player information for complete round visibility.
+- **Team cards** show the team names and captains in team events.
+- **Appreciation certificates** print one certificate per player of a prize category, or for its prize winners only.
 
-Place cards are built from **templates**, which you can create and edit with the built-in editor — see the [Place Cards Customization Guide]({% link docs/documents/place-cards.en.md %}).
+Place cards and certificates are built from **templates**, which you can create and edit with the built-in editor — see the [Place Cards and Certificates Customization Guide]({% link docs/documents/place-cards.en.md %}).
 
 {: .tip }
 > :point_right: Place cards show the players' names, ratings, clubs… as they stand in the event, so bring the players' ratings up to date first with **Update** › **Player ratings** (see [Ratings]({% link docs/running-an-event/ratings.en.md %}#checking-the-ratings-against-the-lists)). The place cards dialog reminds you to do so.

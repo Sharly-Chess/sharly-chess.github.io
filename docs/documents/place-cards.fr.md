@@ -1,21 +1,24 @@
 ---
 layout: page
-title: Chevalets
+title: Chevalets et diplômes
 parent: Documents
 permalink: /chevalets/
 page_id: place-cards
 nav_order: 352
 ---
 
-# Guide de personnalisation des chevalets
+# Guide de personnalisation des chevalets et diplômes
 
 _Sharly Chess_ offre la possibilité de générer des chevalets de table standards :
 
 - **chevalets d'échiquier**, avec simplement les numéros de table, qui permettent aux joueur·euses de se repérer facilement dans la salle ;
 - **chevalets des joueur·euses**, qui donne un standing aux évènements et facilitent la saisie des feuilles de partie ;
-- **chevalets d'appariement**, qui permettent d'afficher sur les tables à la fois les numéros de table et les informations des joueur·euses. 
+- **chevalets d'appariement**, qui permettent d'afficher sur les tables à la fois les numéros de table et les informations des joueur·euses ;
+- **chevalets d'équipe**, avec le nom des équipes et de leur capitaine, pour les évènements par équipes.
 
-Cette page explique comment personnaliser les chevalets.
+Il imprime aussi des **diplômes** pour les joueur·euses d'une catégorie de prix.
+
+Cette page explique comment personnaliser les chevalets et les diplômes.
 
 ## L'éditeur de chevalets
 
@@ -23,7 +26,7 @@ Les modèles de chevalets se gèrent depuis le bouton **Modèles** situé à cô
 
 La **bibliothèque de modèles** liste les **modèles intégrés**, qui ne peuvent pas être modifiés, et vos **modèles personnalisés**. Depuis cette page, vous pouvez :
 
-- créer un **nouveau modèle** (en choisissant un nom et un type : chevalets de joueur·euses, d'échiquier ou d'appariement) ;
+- créer un **nouveau modèle** (en choisissant un nom et un type : chevalets de joueur·euses, d'échiquier, d'appariement ou d'équipe, ou diplômes) ;
 - **dupliquer** n'importe quel modèle — la façon habituelle de partir d'un modèle intégré ;
 - **importer** un modèle partagé par quelqu'un d'autre (un fichier `.zip`) ou **exporter** les vôtres ;
 - **supprimer** un modèle personnalisé ;
@@ -42,6 +45,18 @@ Les modifications sont enregistrées dans le modèle au fur et à mesure : la p
 > :information_source: Un contenu utilisant des expressions Jinja avancées est affiché tel quel dans l'éditeur et ne peut pas être modifié avec l'éditeur de blocs.
 
 ---
+
+## Diplômes
+
+Les **diplômes** impriment un diplôme par joueur·euse d'une catégorie de prix. Dans la fenêtre Documents, choisissez le type **Diplômes**, puis le tournoi et une **Catégorie de prix** de l'un de ses groupes de prix :
+
+- par défaut, chaque joueur·euse qui répond aux critères de la catégorie reçoit un diplôme, dans l'ordre du classement de la catégorie, qu'il ou elle ait remporté un prix ou non ;
+- cochez **Lauréat·es uniquement** pour ne les imprimer que pour les lauréat·es, dans l'ordre des prix ; **Toutes les catégories** d'un groupe de prix peuvent alors être imprimées en une fois ;
+- les diplômes peuvent aussi être limités à des joueur·euses choisi·es.
+
+En plus des champs du ou de la joueur·euse, les modèles de diplôme proposent les champs de la **Catégorie de prix** : le groupe de prix, le nom de la catégorie, le classement dans la catégorie (les ex æquo partagent le rang du premier d'entre eux), le nombre de joueur·euses dans la catégorie, la performance (pour les catégories classées à la performance), ainsi que la place et le nom du prix remporté. Les champs du prix restent vides pour un·e joueur·euse qui n'a remporté aucun prix dans la catégorie.
+
+Un modèle de diplôme standard est fourni ; dupliquez-le pour créer le vôtre. Les évènements par équipes n'ont pas de prix : les diplômes n'y sont pas proposés.
 
 ## Chevalets recto-verso
 
