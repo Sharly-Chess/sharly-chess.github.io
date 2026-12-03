@@ -10,6 +10,60 @@ nav_order: 200
 This plug-in allows you to publish tournaments on the [_Chess-Results.com_](https://chess-results.com/Default.aspx?lan=1) website.
 
 Manual uploading can be accessed from the side bar (`Upload` > `Chess-Results.com`).
-You can also enable automatic uploads (via the tournament settings) so that any changes to the tournament are updated in real time on Chess-Results.com.
+You can also enable automatic uploads (via the tournament settings) so that any changes to the tournament are updated in real time on _Chess-Results.com_.
 
-On the Tournaments tab, the tournament cards will provide links to access the tournament management interface on the Chess-Results.com website.
+---
+
+## How _Chess-Results.com_ recognises a tournament
+
+_Chess-Results.com_ knows each tournament by two numbers:
+
+- its **number**, which is in its address (`chess-results.com/tnr1501491.aspx`);
+- the **creator ID** it was created under, shown on its public page ("Creator/Last Upload: Sharly Chess 57311").
+
+Every upload sends both, and the settings page of the tournament, where it is changed or deleted, is reached with both. A tournament keeps its creator ID for good: it cannot be changed.
+
+Each person and each organiser on _Sharly-Chess.com_ has one creator ID, given with their first tournament. A tournament is created under the creator ID of the person or organiser it is uploaded for: its **owner**.
+
+| What | Where it is kept |
+|---|---|
+| The number and creator ID of each tournament | In the event, on the computer |
+| The owner of an event that is not on _Sharly-Chess.com_ | In the event, on the computer |
+| The sign-in to _Sharly-Chess.com_ | On the computer |
+| The creator ID of each person and organiser | On _Sharly-Chess.com_ |
+| The list of the tournaments uploaded for each person and organiser | On _Sharly-Chess.com_ |
+
+## Signing in to _Sharly-Chess.com_
+
+To upload a new tournament, the computer must be signed in to a _Sharly-Chess.com_ account. The **Sign in to Sharly-Chess.com** button of the _Chess-Results.com_ window opens the site in your browser; once you have signed in, you come back to the event. The computer stays signed in for every event, until you sign out from the same window.
+
+A tournament already on _Chess-Results.com_ keeps uploading without signing in: everything its uploads need is in the event.
+
+## Who the tournaments are uploaded for
+
+- **An event on _Sharly-Chess.com_** belongs to its organiser: its tournaments are uploaded for the organiser, under the organiser's creator ID, with nothing to choose. Anyone who runs the event on _Sharly-Chess.com_ can upload them, from any computer.
+- **An event that is not on _Sharly-Chess.com_** is uploaded for the owner chosen in the _Chess-Results.com_ window: yourself, or one of the organisers you are an arbiter of. Choose it before the first upload; it can no longer be changed once a tournament of the event is on _Chess-Results.com_.
+
+For each tournament, the _Chess-Results.com_ window shows its number, its creator ID and who it belongs to. The card of the tournament shows its number, and its creator ID when you hover it.
+
+## Managing the tournaments on _Sharly-Chess.com_
+
+The tournaments uploaded for you are listed on _Sharly-Chess.com_ under **Account** > **Chess-Results.com tournaments**, and those of an organiser on the organiser's **Chess-Results.com** page, with the creator ID at the top. **Manage** opens the settings page of a tournament on _Chess-Results.com_, to change or delete it, from any computer.
+
+## Several computers on the same event
+
+When several computers hold the same event on _Sharly-Chess.com_, the first one to upload a tournament creates it on _Chess-Results.com_ and the others update that same tournament. Each upload replaces what is online, so the last computer to upload is the one whose data is shown.
+
+## Tournaments uploaded before signing in
+
+Before _Sharly-Chess.com_ handed out creator IDs, each computer used one of its own. Once you are signed in, the _Chess-Results.com_ window lists the events of this computer whose tournaments are in no account yet, and lets you choose who each event was uploaded for: its organiser on _Sharly-Chess.com_ is offered first, otherwise yourself. The tournaments keep the creator ID they were created under, and their pages on _Chess-Results.com_ do not change; the arbiters of the owner you choose will see that creator ID.
+
+Your computer's creator ID becomes yours on _Sharly-Chess.com_ if nobody holds it yet, so that your earlier tournaments and your new ones share it. It never becomes an organiser's: organisers always get a creator ID of their own.
+
+## A restored or imported event
+
+A backup restored as a separate copy, or an event imported again, no longer knows its tournaments on _Chess-Results.com_, so that it does not update them by mistake. To update them again, use **Attach an existing tournament** in the _Chess-Results.com_ menu of each card: choose the tournament in the list of your tournaments and those of your organisers, or give its number. The next upload updates that tournament, at the same address. A tournament already attached to another event on this computer is marked as such, so that you do not attach two events to it by mistake.
+
+## A tournament deleted on _Chess-Results.com_
+
+If you delete a tournament on _Chess-Results.com_, use **Upload as a new tournament** in the _Chess-Results.com_ menu of its card: the next upload creates a new tournament, at a new address.
