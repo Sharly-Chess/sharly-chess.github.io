@@ -9,6 +9,10 @@ separator: true
 
 # Changelog
 
+## Version 5.3.5 - 4 décembre 2026
+- Les textes des chevalets et des diplômes peuvent s'accorder au genre des joueur·euses, à un nombre et aux classements
+- Les équipes envoyées au module équipes du site de la _FFE_ sont enregistrées sous le club de leur affiliation
+
 ## Version 5.3.4 - 1er décembre 2026
 - Sous Windows, _Sharly Chess_ démarre à nouveau lorsque le Contrôle intelligent des applications est activé
 

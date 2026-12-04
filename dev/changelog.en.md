@@ -9,6 +9,10 @@ separator: true
 
 # Changelog
 
+## Version 5.3.5 - December 4, 2026
+- The texts of the place cards and certificates can agree with the player's gender, a number and the ranks
+- The teams uploaded to the _FFE_ team module are registered under the club of their affiliation
+
 ## Version 5.3.4 - December 1, 2026
 - On Windows, _Sharly Chess_ starts again when Smart App Control is turned on
 
