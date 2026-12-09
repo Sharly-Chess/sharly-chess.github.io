@@ -22,6 +22,8 @@ Consultez la section [Bases de données joueur·euses]({% link docs/player-datab
 
 La recherche peut être **affinée** grâce au bouton de filtre à côté du champ de recherche : par **fédération**, **genre**, **catégorie d'âge** et **club** (plus la licence et la ligue pour les recherches _FFE_). Le bouton **Utiliser les critères d'un tournoi** remplit les filtres en une seule fois à partir des [critères]({% link docs/running-an-event/managing-tournaments.fr.md %}#critères) de n'importe quel tournoi de l'événement — pratique pour inscrire les joueur·euses section par section.
 
+Pour ajouter de nombreux·ses joueur·euses d'un coup depuis un fichier CSV, voir [Importer et exporter des joueur·euses]({% link docs/running-an-event/importing-players.fr.md %}).
+
 ## Changer de tournoi ou d’équipe
 
 Au début d’un événement, il est courant que certain·es joueur·euses souhaitent changer de tournoi — par exemple, passer de la section Open à celle des moins de 1600 Elo.
@@ -29,7 +31,7 @@ Vous pouvez faire passer les joueur·euses d’un tournoi à un autre directemen
 
 Dans un **événement par équipes**, ce même tableau propose à la place une colonne **Équipe**, ce qui permet de déplacer un·e joueur·euse d’une équipe à une autre de la même façon.
 
-## Mettre à jour les joueur·euses depuis les bases récentes
+## Mettre à jour les joueur·euses depuis les bases récentes {#updating-players-from-the-latest-databases}
 
 Pour garder à jour les informations des joueur·euses, _Sharly Chess_ compare votre liste avec les versions les plus récentes de vos [sources de données]({% link docs/player-databases/index.fr.md %}). Le menu **Mettre à jour** de la page Joueur·euses (également dans le menu **Actions** › **Mettre à jour les joueur·euses** d’un tournoi) propose :
 

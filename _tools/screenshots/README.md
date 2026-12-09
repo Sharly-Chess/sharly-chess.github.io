@@ -8,7 +8,12 @@ Each script works on a fresh copy of an example event:
 - `pairings_shots.py` replays a tournament and captures the screenshots of the
   pairings pages (`assets/images/pairings/`);
 - `check_in_shots.py` checks players in and captures the screenshots of the
-  check-in page (`assets/images/check-in/`).
+  check-in page (`assets/images/check-in/`);
+- `tie_breaks_shots.py` captures the screenshots of the tie-breaks page
+  (`assets/images/tie-breaks/`); it also needs an event whose tournament has
+  started in FIDE mode, such as one left by `pairings_shots.py`;
+- `import_shots.py` imports two sample files and captures the screenshots of
+  the players import page (`assets/images/players-import/`).
 
 ## Requirements
 
