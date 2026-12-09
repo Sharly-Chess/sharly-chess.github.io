@@ -3,8 +3,12 @@
 Scripts that capture the screenshots of the documentation from a running
 _Sharly Chess_ instance, in English and French, with the dark admin theme.
 
-`pairings_shots.py` replays a tournament on a copy of an example event and
-captures the screenshots of the pairings pages (`docs/running-an-event/`).
+Each script works on a fresh copy of an example event:
+
+- `pairings_shots.py` replays a tournament and captures the screenshots of the
+  pairings pages (`assets/images/pairings/`);
+- `check_in_shots.py` checks players in and captures the screenshots of the
+  check-in page (`assets/images/check-in/`).
 
 ## Requirements
 
@@ -27,7 +31,7 @@ captures the screenshots of the pairings pages (`docs/running-an-event/`).
    data folder. The script duplicates it, with its players only, before each
    run.
 
-3. Capture the screenshots, once per language:
+3. Capture the screenshots, once per language (here for the pairings pages):
 
    ```
    SC_APP=/path/to/app SC_URL=http://127.0.0.1:8099 python pairings_shots.py en
@@ -43,3 +47,6 @@ captures the screenshots of the pairings pages (`docs/running-an-event/`).
    ```
    python export.py out ../../assets/images/pairings
    ```
+
+   Give the names of the shots to export as a third argument, separated by
+   commas, when the shots of several pages are in `out/`.

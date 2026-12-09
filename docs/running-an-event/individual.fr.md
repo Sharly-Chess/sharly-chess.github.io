@@ -17,8 +17,8 @@ Les pages ci‑dessous couvrent le travail propre aux événements individuels 
 
 - **[Systèmes d'appariement]({% link docs/running-an-event/pairing-systems.fr.md %})** — Suisse, Toutes‑rondes, système coupe et Keizer, et lequel choisir.
   - **[Accélérations]({% link docs/running-an-event/accelerations.fr.md %})** — les variations suisses accélérées.
-  - **[Keizer]({% link docs/running-an-event/keizer.fr.md %})** — le système à valeur de classement pour les événements de club.
   - **[Système coupe]({% link docs/running-an-event/knockout.fr.md %})** — les tableaux à élimination.
+  - **[Keizer]({% link docs/running-an-event/keizer.fr.md %})** — le système à valeur de classement pour les événements de club.
   - **[Appariements interdits]({% link docs/running-an-event/prohibited-pairings.fr.md %})** — les joueur·euses qui ne doivent pas se rencontrer.
 - **[Le processus de pointage]({% link docs/running-an-event/check-in-process.fr.md %})** — marquer les présent·es avant l'appariement.
 - **[L'onglet Appariements]({% link docs/running-an-event/managing-pairings.fr.md %})** — là où se déroulent les rondes.
