@@ -17,9 +17,8 @@ The _FFE_ plugin provides functionality that's useful for running tournaments as
 Enabling the plugin adds a number of a features to _Sharly Chess_:
 
 - The ability to define the tournament's _FFE_ certification number and password.
-- Automatic upload the tournament results to the _FFE_ site.
-- Uploading of the tournament results to the _FFE_ site.
-- Import and export of PAPI files.
+- Uploading of the tournament results to the _FFE_ site, on demand or automatically.
+- Three tournament importers, in **Import a tournament** on the **Tournaments** tab: **Papi file**, **JSON file (papi-converter format)** and **Online FFE tournament** (a tournament published on the _FFE_ website, from its certification number), and the export to _Papi_.
 - Player search from the online database provided by the _FFE_.
 - Downloading and local search of the player database provided by the _FFE_.
 - Extra player information including the player's _FFE_ number and license status, and their league.
@@ -27,6 +26,7 @@ Enabling the plugin adds a number of a features to _Sharly Chess_:
 - Age categories are updated on 1 September (instead of 1 January). Calculation is still based on the player’s age as of 1 January of the current year.
 - Easy access to actions on the _FFE_ website: submitting regulations, managing tournament visibility, and downloading fees.
 - _FFE_ specific tie-breaks calculations for compatibility with _Papi_ and the tie-break calculations that are displayed on the _FFE_ site.
+- The **"Niçois" accelerated system**, used in many French opens: the players are split by pairing number into three groups, A, B and C. Up to the third-to-last round, group A gets the most virtual points; group B starts with fewer, and gains more as it scores; group C starts with none and gains them as it scores. The exact values are listed in the rules of the [acceleration]({% link docs/running-an-event/accelerations.en.md %}) of the tournament.
 - Extra prize criteria for leagues.
 - Generating _FFE_ forms needed to manage French tournaments.
 - Rule sets for the French **team** competitions, with their roster rules and the _Loubatière_ pairing sheet.
@@ -77,7 +77,9 @@ To set it up, open the tournament's properties and fill in the _FFE_ section:
 
 The lists are fetched from the _FFE_ website once the credentials are accepted.
 
-The results are then uploaded from the **Upload** tab, or automatically, as for individual tournaments. The other actions on the _FFE_ website (regulations, visibility, fees) do not apply to team tournaments. Once configured, the tournament card links to the group's page on the _FFE_ website.
+Team competitions are uploaded **only when you ask**, from the **Data transfer** menu: unlike individual tournaments, they are never uploaded automatically, since an upload rewrites the whole group on the site, deleting the match reports and the teams the tournament does not have. The other actions on the _FFE_ website (regulations, visibility, fees) do not apply to team tournaments. Once configured, the tournament card links to the group's page on the _FFE_ website.
+
+Before uploading, _Sharly Chess_ reads the group on the _FFE_ website, and asks for a confirmation when the upload would empty it (the tournament has no match to send while the group holds filled-in match reports, or no team while the group lists some), or when a group not uploaded to from this tournament yet looks like another competition (fewer than half of its teams have the name of a team of the tournament). The confirmation window names the competition, the division and the group, says what will be deleted, and uploads only once the name of the group has been typed.
 
 Every player must have an _FFE_ licence number and every team must have players: otherwise the tournament is shown as **Incompatible**, and its tooltip explains why.
 
