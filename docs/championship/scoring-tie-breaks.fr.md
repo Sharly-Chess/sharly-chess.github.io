@@ -61,6 +61,14 @@ victoires) ne sont jamais pondérées — une place ou un décompte ne se multip
 - **Points selon la place** — des points fixes par place à l'arrivée (p. ex. 25
   pour le premier, 18 pour le deuxième…), sommés. Les places au-delà du barème ne
   rapportent rien ; le barème est modifiable.
+- **Points de classement avec bonus** — chaque étape rapporte autant de points
+  qu'il y a de compétiteurs derrière le compétiteur, plus un (le vainqueur d'une
+  étape de 30 marque 30, le dernier 1), pour que des étapes de tailles très
+  différentes comptent équitablement. Un **bonus** récompense les premiers :
+  **Joueur·euses récompensé·es (%)** est la part du plateau qui le reçoit, et
+  **Bonus maximum (%)** le bonus du vainqueur, en pourcentage de la taille du
+  plateau ; les autres places récompensées en reçoivent proportionnellement moins.
+  Le bonus est arrondi à l'entier.
 
 **Place et décompte**
 
