@@ -37,7 +37,10 @@ Each script works on a fresh copy of an example event:
 - `staff_shots.py` creates a staff account in an event left by
   `pairings_shots.py`, and captures the Staff tab, the account and permission
   windows, and the Profile window opened from the network address of the
-  computer (`assets/images/staff/`).
+  computer (`assets/images/staff/`);
+- `events_shots.py` captures the list of the passed events, an event opened
+  and the Duplicate window of the demo event (`assets/images/events/`).
+  Nothing is saved.
 
 ## Requirements
 
