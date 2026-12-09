@@ -17,7 +17,10 @@ Each script works on a fresh copy of an example event:
 - `tournament_io_shots.py` exports a tournament under way, imports its TRF
   file and captures the screenshots of the tournament import and export page
   (`assets/images/tournament-io/`); it needs an event left by
-  `pairings_shots.py`.
+  `pairings_shots.py`;
+- `journal_shots.py` adds a note to the journal of an event left by
+  `pairings_shots.py` and captures the screenshots of the journal page
+  (`assets/images/journal/`).
 
 ## Requirements
 

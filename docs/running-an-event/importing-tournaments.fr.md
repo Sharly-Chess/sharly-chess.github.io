@@ -103,7 +103,7 @@ Cliquez sur **Exporter** sur la carte de l'évènement, sur la page d'accueil, o
 | **Inclure les joueur·euses** | Les joueur·euses (et les équipes) sont laissé·es de côté, avec les appariements et le journal, qui les nomme : seuls les tournois et les réglages sont exportés. Activée par défaut. |
 | **Inclure les données privées des joueur·euses (mél, tél, etc.)** | Les adresses mél et les numéros de téléphone des joueur·euses sont laissés de côté. Désactivée par défaut. |
 | **Inclure les identifiants et mots de passe nécessaires à la mise en ligne des résultats** | Les connexions aux sites où les résultats sont mis en ligne (_FFE_, _Chess-Results_, _ChessEvent_, _Sharly-Chess.com_, votre propre serveur) sont laissées de côté, pour que la personne qui reçoit le fichier ne puisse pas mettre en ligne en votre nom. Désactivée par défaut. |
-| **Inclure le journal (ce qui a été fait, quand et par qui)** | Le [journal]({% link docs/running-an-event/fide-mode.fr.md %}#le-journal) est laissé de côté. Activée par défaut. |
+| **Inclure le journal (ce qui a été fait, quand et par qui)** | Le [journal]({% link docs/running-an-event/journal.fr.md %}) est laissé de côté. Activée par défaut. |
 
 Les étiquettes de l'évènement ne sont jamais exportées. Le fichier porte le nom de l'évènement : `<identifiant de l'évènement>.sce`.
 

@@ -28,7 +28,7 @@ L'onglet **Appariements** est celui où se joue un tournoi, ronde après ronde :
 5. **La barre d'outils de la ronde** :
    - **Info** ouvre les [informations d'appariement](#the-pairing-information) de la ronde.
    - **Protections** ouvre les [appariements interdits]({% link docs/running-an-event/prohibited-pairings.fr.md %}) du tournoi.
-   - **Écarts** apparaît, avec un compteur, dès que le tournoi comporte une modification sortant des règles ou des recommandations de la _FIDE_ (voir [Mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#le-journal)).
+   - **Écarts** apparaît, avec un compteur, dès que le tournoi comporte une modification sortant des règles ou des recommandations de la _FIDE_ (voir [Mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#deviations)).
    - Le bouton qui porte le nom du système d'appariement ouvre les **paramètres d'appariements** du tournoi.
    - **Apparier**, **Désapparier**, **Publier** et **Dépublier** apparaissent quand ils peuvent servir (voir [Apparier une ronde]({% link docs/running-an-event/pairing-a-round.fr.md %})).
 6. **Tous / En jeu** : affiche tous les échiquiers, ou seulement les parties encore en cours. Le nombre de parties en cours est indiqué dans l'en-tête **Échiquier**.

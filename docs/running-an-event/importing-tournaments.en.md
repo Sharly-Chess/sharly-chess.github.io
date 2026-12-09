@@ -103,7 +103,7 @@ Click **Export** on the event's card, on the home page, or in the event's config
 | **Include players** | The players (and teams) are left out, with the pairings and the journal, which names them: only the tournaments and the settings are exported. On by default. |
 | **Include private player data (emails, phone numbers, etc.)** | The players' email addresses and phone numbers are left out. Off by default. |
 | **Include IDs and passwords for uploading results** | The connections to the sites the results are uploaded to (_FFE_, _Chess-Results_, _ChessEvent_, _Sharly-Chess.com_, your own server) are left out, so that whoever receives the file cannot upload in your name. Off by default. |
-| **Include the journal (what was done, when and by whom)** | The [journal]({% link docs/running-an-event/fide-mode.en.md %}#the-log) is left out. On by default. |
+| **Include the journal (what was done, when and by whom)** | The [journal]({% link docs/running-an-event/journal.en.md %}) is left out. On by default. |
 
 The tags of the event are never exported. The file is named after the event: `<event id>.sce`.
 

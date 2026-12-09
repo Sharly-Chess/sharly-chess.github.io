@@ -169,7 +169,7 @@ En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}), les départage
 
 ![Modifier les départages après le début, en mode FIDE](/assets/images/tie-breaks/tie-breaks-locked.fr.webp){: .window}
 
-Un instantané du tournoi est pris avant la modification, et la modification est inscrite dans le [journal]({% link docs/running-an-event/fide-mode.fr.md %}#le-journal). La fenêtre se verrouille de nouveau à sa prochaine ouverture.
+Un instantané du tournoi est pris avant la modification, et la modification est inscrite dans le [journal]({% link docs/running-an-event/journal.fr.md %}). La fenêtre se verrouille de nouveau à sa prochaine ouverture.
 
 ---
 
