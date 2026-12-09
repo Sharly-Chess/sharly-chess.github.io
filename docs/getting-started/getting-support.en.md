@@ -15,4 +15,4 @@ To report an issue, get help, or simply give feedback to the _Sharly Chess_ deve
 * Send a mail to [support@sharly-chess.com](mailto:support@sharly-chess.com)
 * Open an issue on the [Sharly Chess GitHub repository](https://github.com/sharly-chess/sharly-chess/issues)
 
-Support via Disord is the preferred way to get help, as it is the most active and responsive community.
+Support via Discord is the preferred way to get help, as it is the most active and responsive community.
