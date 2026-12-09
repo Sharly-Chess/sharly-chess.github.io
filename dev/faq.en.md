@@ -53,6 +53,23 @@ nav_order: 800
 
 {% enddetails %}
 
+{% details id:moving caption:"How do I move my events to another computer?" %}
+  Install _Sharly Chess_ on the other computer (see the [installation guide]({% link docs/getting-started/installation.en.md %})), then for each event:
+
+  1. on the first computer, click <i class="bi-box-arrow-right"></i> **Export** on the line of the event, on the home page, and keep the players and the journal (see [Exporting an event]({% link docs/running-an-event/importing-tournaments.en.md %}#exporting-an-event));
+  2. copy the `.sce` file to the other computer, with a USB key or by email;
+  3. on the other computer, choose **Create an event** › **Import an SCE file**.
+
+  Do not copy the files of the data folder by hand: an exported file holds everything the event needs, whatever the version and the system of the other computer, as long as its _Sharly Chess_ is not older. An event linked to [_Sharly-Chess.com_]({% link docs/events/synchronisation.en.md %}#copying-an-event-to-another-computer) needs to be connected again on the other computer.
+{% enddetails %}
+
+{% details id:updating caption:"How do I update Sharly Chess?" %}
+  - **Windows** and **macOS**: when a newer version is out, **Updates are available!** appears in the application window: click **Install** (see [Updates]({% link docs/getting-started/installation.en.md %}#updates)). The **About** tab searches for updates on demand.
+  - **Linux**: _Sharly Chess_ is updated with your other Flatpak applications, or with `flatpak update --user` (see the [Linux installation guide]({% link docs/getting-started/installation-linux.en.md %}#updates)).
+
+  Your events and settings are copied to the new version, and the data of the previous version is kept.
+{% enddetails %}
+
 ## Windows issues
 
 For the installation itself, including _Microsoft Defender SmartScreen_ and antivirus programs, see the [installation guide]({% link docs/getting-started/installation.en.md %}).

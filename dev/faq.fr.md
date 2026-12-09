@@ -52,6 +52,23 @@ Ceci est encore plus important si vous utilisez un départage basé sur les clas
 
 {% enddetails %}
 
+{% details id:moving caption:"Comment déplacer mes évènements sur un autre ordinateur ?" %}
+  Installez _Sharly Chess_ sur l'autre ordinateur (voir le [guide d'installation]({% link docs/getting-started/installation.fr.md %})), puis pour chaque évènement :
+
+  1. sur le premier ordinateur, cliquez sur <i class="bi-box-arrow-right"></i> **Exporter** sur la ligne de l'évènement, sur la page d'accueil, en gardant les joueur·euses et le journal (voir [Exporter un évènement]({% link docs/running-an-event/importing-tournaments.fr.md %}#exporting-an-event)) ;
+  2. copiez le fichier `.sce` sur l'autre ordinateur, avec une clé USB ou par mél ;
+  3. sur l'autre ordinateur, choisissez **Créer un évènement** › **Importer un fichier SCE**.
+
+  Ne copiez pas à la main les fichiers du dossier des données : un fichier exporté contient tout ce dont l'évènement a besoin, quels que soient la version et le système de l'autre ordinateur, tant que son _Sharly Chess_ n'est pas plus ancien. Un évènement lié à [_Sharly-Chess.com_]({% link docs/events/synchronisation.fr.md %}#copying-an-event-to-another-computer) doit être connecté de nouveau sur l'autre ordinateur.
+{% enddetails %}
+
+{% details id:updating caption:"Comment mettre à jour Sharly Chess ?" %}
+  - **Windows** et **macOS** : quand une version plus récente sort, **Des mises à jour sont disponibles !** apparaît dans la fenêtre de l'application : cliquez sur **Installer** (voir [Mises à jour]({% link docs/getting-started/installation.fr.md %}#updates)). L'onglet **À propos** cherche les mises à jour à la demande.
+  - **Linux** : _Sharly Chess_ est mis à jour avec vos autres applications Flatpak, ou avec `flatpak update --user` (voir le [guide d'installation Linux]({% link docs/getting-started/installation-linux.fr.md %}#mises-à-jour)).
+
+  Vos évènements et vos paramètres sont copiés dans la nouvelle version, et les données de la version précédente sont conservées.
+{% enddetails %}
+
 ## Problèmes sous Windows
 
 Pour l'installation elle-même, y compris _Microsoft Defender SmartScreen_ et les antivirus, voir le [guide d'installation]({% link docs/getting-started/installation.fr.md %}).
