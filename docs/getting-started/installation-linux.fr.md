@@ -114,9 +114,7 @@ Vous trouverez _Sharly Chess_ dans le menu de démarrage. Vous pouvez également
 flatpak run com.sharlychess.SharlyChess
 ```
 
-Lors du premier lancement, votre navigateur web par défaut s'ouvrira pour afficher l'interface de _Sharly Chess_ et vous permettre de configurer vos préférences.
-
-Lors des exécutions suivantes, _Sharly Chess_ ouvrira l'interface d'administration dans votre navigateur web par défaut.
+Au premier lancement, _Sharly Chess_ ouvre sa fenêtre et vous demande de confirmer vos paramètres (langue, fédération, format des dates et format des noms), puis **Démarrer Sharly Chess** (voir [La fenêtre de l'application]({% link docs/getting-started/accessing-ui.fr.md %}#the-first-start)). Ensuite, et aux lancements suivants, **Ouvrir l'application (navigateur)** ouvre l'interface web dans votre navigateur par défaut.
 
 ---
 
@@ -162,17 +160,22 @@ flatpak pin --user --remove com.sharlychess.SharlyChess
 
 ## Stockage des données
 
-Les données de l'application sont stockées dans un répertoire isolé, avec un sous-dossier par version :
+Les données de l'application sont conservées dans le bac à sable de l'application, avec un dossier par version :
 
 ```
 ~/.var/app/com.sharlychess.SharlyChess/data/
-└── sharly-chess-X.Y.Z/
-    ├── events/          # Tournois (.sce) et configuration (.scc)
-    │   └── archives/    # Tournois archivés (.sca)
-    ├── logs/            # Journal d'activité
-    ├── tmp/             # Bases de données temporaires (FIDE, FFE, sessions)
-    └── custom/          # Fichiers personnalisés
+├── v5.3.5/
+│   ├── events/          # Les évènements (.sce)
+│   ├── championships/   # Les Grands Prix
+│   ├── logs/            # Le log de l'application
+│   └── tmp/             # Les fichiers temporaires
+├── archives/            # Les évènements archivés
+├── custom/              # Vos propres fichiers, comme les modèles de chevalets
+├── data_sources/        # Les bases de joueur·euses
+└── snapshots/           # Les sauvegardes
 ```
+
+Comme sous Windows et macOS, les évènements de la version précédente sont copiés dans la nouvelle version à son premier démarrage (voir [Mises à jour]({% link docs/getting-started/installation.fr.md %}#updates)).
 
 ---
 
