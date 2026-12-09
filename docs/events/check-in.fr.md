@@ -49,6 +49,6 @@ Le pointage en ligne d’un·e joueur·euse peut être désactivé (**Désactive
 
 ## Dans _Sharly Chess_
 
-Tant qu’un pointage en ligne est ouvert et que la **Synchronisation automatique** est activée (voir [Synchronisation]({% link docs/events/synchronisation.fr.md %})), _Sharly Chess_ récupère les pointages toutes les minutes, et à chaque affichage de la liste de pointage. Les joueur·euses pointé·es en ligne apparaissent pointé·es, comme celles et ceux pointé·es à l’accueil, et un·e joueur·euse pointé·e à l’accueil apparaît pointé·e sur le site.
+Tant qu’un pointage en ligne est ouvert et que **Synchroniser automatiquement** est activé (voir [Synchronisation]({% link docs/events/synchronisation.fr.md %}#registrations-and-tournament-settings)), _Sharly Chess_ récupère les pointages toutes les minutes, et à chaque affichage de la liste de pointage. Les joueur·euses pointé·es en ligne apparaissent pointé·es, comme celles et ceux pointé·es à l’accueil, et un·e joueur·euse pointé·e à l’accueil apparaît pointé·e sur le site.
 
 La fermeture du pointage et le traitement des joueur·euses qui ne se sont pas pointé·es se font ensuite dans _Sharly Chess_ comme d’habitude (voir [Le processus de pointage]({% link docs/running-an-event/check-in-process.fr.md %})).

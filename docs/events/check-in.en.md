@@ -49,6 +49,6 @@ A player's online check-in can be disabled (**Disable online check-in** in the p
 
 ## In _Sharly Chess_
 
-While an online check-in is open and **Auto-synchronisation** is on (see [Synchronisation]({% link docs/events/synchronisation.en.md %})), _Sharly Chess_ fetches the check-ins every minute, and whenever the check-in list is displayed. The players checked in online appear checked in, like those checked in at the desk, and a player checked in at the desk appears checked in on the site.
+While an online check-in is open and **Synchronize automatically** is on (see [Synchronisation]({% link docs/events/synchronisation.en.md %}#registrations-and-tournament-settings)), _Sharly Chess_ fetches the check-ins every minute, and whenever the check-in list is displayed. The players checked in online appear checked in, like those checked in at the desk, and a player checked in at the desk appears checked in on the site.
 
 Closing the check-in and handling the players who did not check in is then done in _Sharly Chess_ as usual (see [The check-in process]({% link docs/running-an-event/check-in-process.en.md %})).
