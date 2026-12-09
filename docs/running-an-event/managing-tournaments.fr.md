@@ -95,6 +95,7 @@ Chaque tournoi dispose de plusieurs options accessibles, notamment :
 
 - Modifier les champs définis lors de la création
 - Télécharger le tournoi sous différents formats (y compris **TRF**)
+- Définir ses départages, avec le bouton <i class="bi-gear"></i> de la ligne **Départages** (voir [Départages]({% link docs/running-an-event/tie-breaks.fr.md %}))
 - Mettre à jour les classements et les données des joueur·euses depuis les dernières listes (**Actions** › **Mettre à jour les joueur·euses**, voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#vérifier-les-classements-avec-les-listes))
 - Dupliquer ou supprimer le tournoi
 

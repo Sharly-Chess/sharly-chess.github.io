@@ -94,6 +94,7 @@ Once you've created a tournament it's displayed on the Tournaments page. Each to
 
 - The ability to edit the fields set during creation
 - The ability to download it in various formats (including TRF)
+- Setting its tie-breaks, with the <i class="bi-gear"></i> button of the **Tie-breaks** line (see [Tie-breaks]({% link docs/running-an-event/tie-breaks.en.md %}))
 - Updating the players' ratings and data from the latest lists (**Actions** › **Update players**, see [Ratings]({% link docs/running-an-event/ratings.en.md %}#checking-the-ratings-against-the-lists))
 - Duplication and deletion
 
