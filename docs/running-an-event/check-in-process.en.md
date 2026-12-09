@@ -4,7 +4,7 @@ title: Check-in Process
 permalink: /check-ins/
 page_id: check-ins
 parent: Individual events
-nav_order: 400
+nav_order: 450
 ---
 
 # The Check-in Process

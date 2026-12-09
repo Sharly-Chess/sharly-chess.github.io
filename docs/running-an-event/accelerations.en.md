@@ -3,8 +3,9 @@ layout: page
 title: Accelerations
 permalink: /accelerations/
 page_id: accelerations
-parent: Individual events
-nav_order: 460
+parent: Pairing systems
+grand_parent: Individual events
+nav_order: 10
 ---
 
 # Accelerated pairings

@@ -3,8 +3,9 @@ layout: page
 title: Knock-out
 permalink: /knockout/
 page_id: knockout
-parent: Individual events
-nav_order: 480
+parent: Pairing systems
+grand_parent: Individual events
+nav_order: 20
 ---
 
 # Knock-out

@@ -3,8 +3,9 @@ layout: page
 title: Prohibited pairings
 permalink: /prohibited-pairings/
 page_id: prohibited-pairings
-parent: Individual events
-nav_order: 465
+parent: Pairing systems
+grand_parent: Individual events
+nav_order: 40
 ---
 
 # Prohibited pairings

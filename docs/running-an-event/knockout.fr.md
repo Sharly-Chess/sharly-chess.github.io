@@ -3,8 +3,9 @@ layout: page
 title: Système coupe
 permalink: /systeme-coupe/
 page_id: knockout
-parent: Événements individuels
-nav_order: 480
+parent: Systèmes d'appariement
+grand_parent: Événements individuels
+nav_order: 20
 ---
 
 # Système coupe

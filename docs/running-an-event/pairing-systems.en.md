@@ -4,7 +4,7 @@ title: Pairing systems
 permalink: /individual-pairing-systems/
 page_id: individual-pairing-systems
 parent: Individual events
-nav_order: 450
+nav_order: 400
 ---
 
 # Individual pairing systems
@@ -124,7 +124,7 @@ game that still fits is kept, and only the new seats and rounds are left to
 fill.
 
 Every round is paired at once, and moving on to the next round is an explicit
-step: [publishing]({% link docs/running-an-event/managing-pairings.en.md %}#publishing-the-pairings)
+step: [publishing]({% link docs/running-an-event/pairing-a-round.en.md %}#publishing-the-pairings)
 the next round makes it the current round and shows it on the screens and the
 online services.
 

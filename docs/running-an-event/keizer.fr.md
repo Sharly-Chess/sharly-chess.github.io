@@ -3,8 +3,9 @@ layout: page
 title: Keizer
 permalink: /keizer-fr/
 page_id: keizer
-parent: Événements individuels
-nav_order: 470
+parent: Systèmes d'appariement
+grand_parent: Événements individuels
+nav_order: 30
 ---
 
 # Keizer

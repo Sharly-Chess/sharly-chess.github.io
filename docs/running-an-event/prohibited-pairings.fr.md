@@ -3,8 +3,9 @@ layout: page
 title: Protections d'appariement
 permalink: /protections-appariement/
 page_id: prohibited-pairings
-parent: Événements individuels
-nav_order: 465
+parent: Systèmes d'appariement
+grand_parent: Événements individuels
+nav_order: 40
 ---
 
 # Protections d'appariement
