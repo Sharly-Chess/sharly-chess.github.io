@@ -100,7 +100,30 @@ match points, or game points.
 
 ---
 
+### Minimum participation {#minimum-participation}
+
+**Minimum participation**, in the base configuration of the championship (the
+<i class="bi-pencil"></i> button next to its name), leaves out of the rankings the
+competitors who have played in fewer stages. Leave it empty for no minimum.
+
 ## Printing
 
-The general ranking and any category rankings can be printed or exported from the
-championship, the same way tournament rankings are.
+**Documents**, in the sidebar of the championship, offers three documents, which
+are printed or exported to PDF or Word as the documents of an event (see
+[Printing and exporting a document]({% link docs/documents/index.en.md %}#printing-and-exporting-a-document)):
+
+- **Tournament list**: the source tournaments.
+- **Player list** (**Team list** for a team Grand Prix): the competitors.
+- **Rankings**: the general ranking and the category rankings. **Rankings to
+  print** chooses them (or **All rankings**), **Naming** how each source is named
+  (**Event and tournament**, **Event name** or **Tournament name**), and **Show
+  the stage details on hover** adds, on screen, the per-stage breakdown of each
+  competitor.
+
+## Archives {#archives}
+
+Like events, championships can be archived: they leave the lists and go to the
+**Archived** list of the championships, in the sidebar of the home page, with the
+date they were archived. **Restore** puts a championship back, and **Delete
+permanently** deletes it for good. Archiving or deleting a championship does not
+change its source events.

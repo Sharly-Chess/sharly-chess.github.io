@@ -57,6 +57,13 @@ not multiplied.
 - **Position-based points** — fixed points per finishing position (e.g. 25 for
   first, 18 for second …), summed. Positions beyond the table score nothing; the
   table is editable.
+- **Ranking points with bonus** — each stage gives as many points as there are
+  competitors behind the competitor, plus one (the winner of a stage of 30 scores
+  30, the last 1), so that stages of very different sizes count fairly. A
+  **bonus** rewards the top finishers: **Players rewarded (%)** is the share of
+  the field that receives it, and **Top bonus (%)** the bonus of the winner, as a
+  percentage of the size of the field; the other rewarded places receive
+  proportionally less. The bonus is rounded to a whole number.
 
 **Position and count**
 

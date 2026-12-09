@@ -109,7 +109,31 @@ principal de chaque tournoi source, les points de match, ou les points de partie
 
 ---
 
+### Participation minimale {#minimum-participation}
+
+**Participation minimale**, dans la configuration de base du Grand Prix (le
+bouton <i class="bi-pencil"></i> à côté de son nom), écarte des classements les
+compétiteurs qui ont joué moins d'étapes. Laissez vide pour aucun minimum.
+
 ## Impression
 
-Le classement général et les éventuels classements par catégorie peuvent être
-imprimés ou exportés depuis le Grand Prix, comme les classements de tournoi.
+**Documents**, dans le menu latéral du Grand Prix, propose trois documents, qui
+s'impriment ou s'exportent en PDF ou en Word comme les documents d'un évènement
+(voir [Imprimer et exporter un document]({% link docs/documents/index.fr.md %}#printing-and-exporting-a-document)) :
+
+- **Liste des tournois** : les tournois sources.
+- **Liste des joueurs** (**Liste des équipes** pour un Grand Prix par équipes) :
+  les compétiteurs.
+- **Classements** : le classement général et les classements par catégorie.
+  **Classements à imprimer** les choisit (ou **Tous les classements**), **Nom
+  affiché** dit comment nommer chaque source (**Évènement et tournoi**, **Nom de
+  l'évènement** ou **Nom du tournoi**), et **Afficher le détail des étapes au
+  survol** ajoute, à l'écran, le détail étape par étape de chaque compétiteur.
+
+## Archives {#archives}
+
+Comme les évènements, les Grands Prix peuvent être archivés : ils quittent les
+listes et passent dans la liste **Archivés** des Grands Prix, dans le menu latéral
+de la page d'accueil, avec leur date d'archivage. **Restaurer** remet un Grand
+Prix en place, et **Supprimer définitivement** le supprime pour de bon. Archiver
+ou supprimer un Grand Prix ne modifie pas ses évènements sources.
