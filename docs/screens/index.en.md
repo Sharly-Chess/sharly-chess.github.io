@@ -69,12 +69,12 @@ A channel is not a way of connecting a device: a projector plugged into this com
 
 Before the first round is paired, a pairings or ranking screen has nothing to show, which makes it hard to choose its columns, its font size or the number of pages it needs.
 
-The **Fake data** button, in the tab bar, solves this. While it is on, every individual tournament that has players but no pairings yet is shown on the screens with a made-up first round: the players are paired as the tournament's pairing system would pair them — top half against bottom half for a Swiss, first against last for a round robin or a knock-out, neighbours in the ranking for a Keizer — and every board has a result, so that the ranking and the last results have something to show too.
+The **Fake data** button, in the tab bar, solves this. While it is on, every tournament that has at least two players (or two teams) but no pairings yet is shown on the screens with a made-up first round: the players, or the teams with their first-round line-ups, are paired as the tournament's pairing system would pair them — top half against bottom half for a Swiss, first against last for a round robin or a knock-out, neighbours in the ranking for a Keizer — and every board has a result, so that the ranking and the last results have something to show too.
 
 - The fake data is shown on **every device**, the public ones included, so that you can check the screens where they will really be seen.
 - Every screen showing fake data carries a **This is fake data** notice in its middle, and the **Display** tabs show a yellow band with a **Turn off** button.
 - **Nothing is saved**: the made-up round only exists while a screen is drawn, and results cannot be entered on it.
-- Tournaments that are already paired keep their real data, and team tournaments are not covered.
+- Tournaments that are already paired keep their real data.
 
 The button only appears when there is a tournament it can be used for, or while it is on. Remember to turn it off before the players arrive.
 

@@ -92,6 +92,17 @@ An alert message is shown in a yellow band along the bottom of the screen, and s
 
 A default message for the whole event, along with the background colour of the screens, is set with the <i class="bi-gear-fill"></i> settings button of the **Screens** tab; each screen can use it or show its own.
 
+### Public screen and unique ID {#public-screen-and-unique-id}
+
+- **Public screen**: only a public screen can be seen from the devices of the [network]({% link docs/network/index.en.md %}) that are not logged in, and only in a public event. Leave the screens of the arbiters private.
+- **Unique ID**: shown at the top of the window of an existing screen, it is the end of the address of the screen, such as `.../view/screen/pairings-a`. <i class="bi-pencil"></i> changes it, to give a screen an address that is easy to type; the devices showing the old address must then be given the new one.
+
+### Live update {#live-update}
+
+When you edit a screen that some devices are showing, turn on **Live update**, in the **Layout** section: the devices update in real time as you change the columns, the font size or the other layout settings, so that you can adjust them while looking at the real screen. The changes only become final when you click **Save**.
+
+The layout can also be adjusted from the device that shows the screen, with the controls that appear on it.
+
 ---
 
 ## One page, several tournaments {#one-page}
@@ -149,6 +160,12 @@ Unless it accepts input, a screen over several pages goes through its pages wher
 To show **one page only** on a device — for example the boards of the first page on a screen next to those boards — open the screen's details: each page has its own <i class="bi-eye"></i> view button and its own button to send that page to a channel.
 
 ---
+
+## Editing several screens at once {#editing-several-screens-at-once}
+
+Tick screens in the list of the **Screens** tab (the box of a type ticks all the screens of that type), then click **Edit**: one window changes them all, such as making them public, giving them the same timer, font size, number of columns, or number of pages and seconds per page.
+
+Only the fields you change are applied to the selected screens; the others keep their own values. A field marked **Mixed** has different values on the selected screens. **Delete** deletes all the selected screens.
 
 ## The list of screens
 

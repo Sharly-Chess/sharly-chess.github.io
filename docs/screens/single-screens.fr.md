@@ -92,6 +92,17 @@ Un message d'alerte s'affiche dans un bandeau jaune en bas de l'écran, et défi
 
 Un message par défaut pour tout l'évènement, ainsi que la couleur de fond des écrans, se règlent avec le bouton de paramètres <i class="bi-gear-fill"></i> de l'onglet **Écrans** ; chaque écran peut l'utiliser ou afficher le sien.
 
+### Écran public et identifiant unique {#public-screen-and-unique-id}
+
+- **Écran public** : seul un écran public peut être vu depuis les appareils du [réseau]({% link docs/network/index.fr.md %}) qui ne sont pas connectés, et seulement dans un évènement public. Laissez privés les écrans des arbitres.
+- **Identifiant unique** : affiché en haut de la fenêtre d'un écran existant, c'est la fin de l'adresse de l'écran, comme `.../view/screen/appariements-a`. <i class="bi-pencil"></i> le modifie, pour donner à un écran une adresse facile à taper ; il faut alors donner la nouvelle adresse aux appareils qui affichaient l'ancienne.
+
+### Mise à jour en temps réel {#live-update}
+
+Quand vous modifiez un écran que des appareils affichent, activez **Mise à jour en temps réel**, dans la section **Mise en page** : les appareils se mettent à jour en temps réel à mesure que vous changez les colonnes, la taille de police ou les autres réglages de mise en page, pour les ajuster en regardant le véritable écran. Les modifications ne deviennent définitives qu'au clic sur **Enregistrer**.
+
+La mise en page peut aussi être ajustée depuis l'appareil qui affiche l'écran, avec les commandes qui y apparaissent.
+
 ---
 
 ## Une page, plusieurs tournois {#one-page}
@@ -149,6 +160,12 @@ Sauf s'il accepte la saisie, un écran sur plusieurs pages fait défiler ses pag
 Pour n'afficher **qu'une seule page** sur un appareil — par exemple les échiquiers de la première page sur un écran placé près de ces échiquiers — ouvrez les détails de l'écran : chaque page a son propre bouton <i class="bi-eye"></i> pour la voir et son propre bouton pour l'envoyer à un canal.
 
 ---
+
+## Modifier plusieurs écrans d'un coup {#editing-several-screens-at-once}
+
+Cochez des écrans dans la liste de l'onglet **Écrans** (la case d'un type coche tous les écrans de ce type), puis cliquez sur **Modifier** : une seule fenêtre les modifie tous, par exemple pour les rendre publics, leur donner le même chronomètre, la même taille de police, le même nombre de colonnes, ou le même nombre de pages et de secondes par page.
+
+Seuls les champs modifiés sont appliqués aux écrans sélectionnés ; les autres gardent leurs propres valeurs. Un champ marqué **Valeurs différentes** n'a pas la même valeur sur les écrans sélectionnés. **Supprimer** supprime tous les écrans sélectionnés.
 
 ## La liste des écrans
 
