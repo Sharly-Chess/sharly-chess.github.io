@@ -24,7 +24,10 @@ Each script works on a fresh copy of an example event:
 - `custom_upload_shots.py` turns the Custom upload plugin on in an event left by
   `pairings_shots.py`, configures a made-up server and two documents, and
   captures the screenshots of the custom upload page
-  (`assets/images/custom-upload/`). The plugin must be installed first.
+  (`assets/images/custom-upload/`). The plugin must be installed first;
+- `plugins_shots.py` installs the Chess960 plugin, turns it on in an event left
+  by `pairings_shots.py`, and captures the window of a new Chess960 screen
+  (`assets/images/plugins/`).
 
 ## Requirements
 
@@ -66,3 +69,20 @@ Each script works on a fresh copy of an example event:
 
    Give the names of the shots to export as a third argument, separated by
    commas, when the shots of several pages are in `out/`.
+
+## The application window
+
+The application window is native: its screenshots are taken by hand, in the
+light appearance of the system (the window does not use the admin theme), at
+1200 points wide.
+
+1. Start the application without `--cli`, on a copy of the data folder and
+   another port, once per language (`--locale en`, then `--locale fr`).
+2. Open the tab to capture, and select what it should show.
+3. Capture the window alone, without its shadow, on macOS:
+   `screencapture -x -o -l WINDOW_ID shot.png`, where `WINDOW_ID` is the
+   window number given by `CGWindowListCopyWindowInfo`.
+4. Scale the shot by 2/3 and save it as WebP, quality 82, as `export.py` does.
+
+`assets/images/plugins/plugins-tab.*.webp` is the Plugins tab, on the FFE
+plugin.

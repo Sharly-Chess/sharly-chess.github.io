@@ -51,7 +51,7 @@ The networks your computer is connected to, each with the address of _Sharly Che
 
 ### Plugins {#plugins}
 
-The [plugins]({% link docs/plugins/index.en.md %}) of _Sharly Chess_, to install and uninstall them. It is the same page as **Plugins** in the web interface.
+The [plugins]({% link docs/plugins/index.en.md %}) of _Sharly Chess_, to install and uninstall them.
 
 ### Logs {#logs}
 
