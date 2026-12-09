@@ -40,10 +40,14 @@ Each script works on a fresh copy of an example event:
   computer (`assets/images/staff/`);
 - `events_shots.py` captures the list of the passed events, an event opened
   and the Duplicate window of the demo event (`assets/images/events/`).
-  Nothing is saved.
+  Nothing is saved;
 - `tournaments_shots.py` captures the Tournaments tab, the Actions menu of a
   tournament under way and the Random player window, in an event left by
-  `pairings_shots.py` (`assets/images/tournaments/`).
+  `pairings_shots.py` (`assets/images/tournaments/`);
+- `players_shots.py` captures the Players tab, the menu of a row, the player
+  form and the tournament record of a player, in an event left by
+  `pairings_shots.py` (`assets/images/players/`). The contact details shown
+  are made up; nothing is saved.
 
 ## Requirements
 
