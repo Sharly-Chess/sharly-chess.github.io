@@ -19,6 +19,24 @@ les pages filles pour le détail.
 
 ## Mettre en place les équipes
 
+L'onglet **Équipes** liste les équipes de chaque tournoi, avec leur pointage,
+leur liste de joueur·euses, leur Elo moyen et leur affiliation.
+
+![L'onglet Équipes](/assets/images/teams/teams-tab.fr.webp)
+
+**Créer une équipe**, ou <i class="bi-pencil"></i> sur une équipe, ouvre son
+formulaire :
+
+![La fenêtre Modifier l'équipe](/assets/images/teams/team-window.fr.webp){: .window}
+
+- **Nom** et **Fédération**.
+- **Table fixe** : le numéro de table toujours attribué à l'équipe, pour un·e
+  joueur·euse en situation de handicap par exemple. Le modifier ne renumérote que
+  les rondes appariées ensuite.
+- **Affiliation (club, ligue…)** : voir ci‑dessous.
+- **Capitaine** : un·e joueur·euse de l'équipe, ou le nom saisi d'un·e capitaine
+  qui ne joue pas.
+
 - Les **équipes** appartiennent à un événement et sont affectées à un tournoi.
   Chaque équipe a un nom, une **liste de joueur·euses** ordonnée et un·e
   **capitaine** facultatif·ve (un membre joueur ou un nom non‑joueur libre).
@@ -42,8 +60,9 @@ format :
   entre équipes apparentées.
 - **Toutes‑rondes par équipes** (Berger) — chaque équipe rencontre toutes les
   autres ; calendrier fixe généré d'emblée.
-- **Match en deux parties** — un face‑à‑face entre deux équipes avec alternance
-  des couleurs.
+- **Scheveningen** — un match entre deux équipes où chaque joueur·euse d'une
+  équipe rencontre chaque joueur·euse de l'autre, en autant de rondes que
+  d'échiquiers (ou deux fois plus, en double ronde).
 - **[Coupe par équipes]({% link docs/running-an-event/knockout.fr.md %})** — une coupe : les équipes sont réparties dans
   un tableau, l'équipe perdante est éliminée et la gagnante continue. Élimination
   simple ou double, confrontations en un ou deux matchs.
@@ -62,8 +81,8 @@ Les résultats d'équipe s'agrègent sur les échiquiers :
   Toujours disponibles.
 - **Points de match (PM)** — attribués selon l'issue du match (par ex. 2 / 1 / 0
   pour gain / nul / perte). Disponibles sur les **systèmes de match par équipes**
-  (Suisse par équipes, Toutes‑rondes, Match en deux parties) — **pas** le Molter,
-  qui se décompte uniquement en points de partie.
+  (Suisse par équipes, Toutes‑rondes, Coupe par équipes) — **pas** le Molter ni le
+  Scheveningen, qui se décomptent uniquement en points de partie.
 
 Vous choisissez le **score principal** pour le classement. Les égalités sont
 tranchées par les départages que vous configurez — ceux‑ci peuvent inclure le

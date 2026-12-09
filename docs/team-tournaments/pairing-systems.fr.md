@@ -18,7 +18,7 @@ d'un match est l'agrégat de ses échiquiers individuels.
 | **Suisse par équipes** | Grands plateaux, peu de rondes | Apparie les équipes selon le classement à chaque ronde, comme un suisse individuel |
 | **Toutes‑rondes par équipes** | Petits plateaux, chaque équipe rencontre toutes les autres | Calendrier toutes‑rondes fixe généré d'emblée |
 | **[Coupe par équipes]({% link docs/running-an-event/knockout.fr.md %})** | Coupes et barrages où l'équipe perdante est éliminée | Un tableau à têtes de série ; l'équipe gagnante continue |
-| **Match par équipes en deux parties** | Un face‑à‑face unique entre deux équipes | Deux parties avec couleurs inversées |
+| **[Scheveningen](#scheveningen)** | Un match entre deux équipes | Chaque joueur·euse rencontre chaque joueur·euse de l'autre équipe |
 | **[Molter]({% link docs/team-tournaments/molter-tables.fr.md %})** | Petits plateaux, quelques rondes, sans exempt | Tableau fixe d'échiquiers entre équipes |
 
 ---
@@ -61,16 +61,16 @@ _Variations :_
   calendrier que vous établissez vous‑même.
 
 Un tournoi Berger suit les tables de Berger ; une fois une ronde appariée,
-**Modifier le calendrier** dans l'onglet des appariements permet de changer son
+**Appariement manuel** dans l'onglet des appariements permet de changer son
 calendrier. L'onglet des appariements d'un tournoi personnalisé s'ouvre
-directement sur son calendrier tant qu'il n'est pas enregistré ; **Modifier le
-calendrier** permet ensuite de le changer. Le calendrier s'établit ronde par
+directement sur son calendrier tant qu'il n'est pas enregistré ; **Appariement
+manuel** permet ensuite de le changer. Le calendrier s'établit ronde par
 ronde, avec une liste pour chaque équipe de chaque match, et se modifie et se
 vérifie comme pour les toutes‑rondes individuels (voir
 [Le calendrier]({% link docs/running-an-event/pairing-systems.fr.md %}#le-calendrier)),
 à ceci près qu'une ronde dont les matchs sont appariés est entièrement
 verrouillée : désappariez‑la pour la modifier. Une fois toutes les rondes
-appariées, **Modifier le calendrier** n'est plus disponible tant qu'aucune ronde
+appariées, **Appariement manuel** n'est plus disponible tant qu'aucune ronde
 n'est désappariée. **Apparier** apparie ensuite chaque ronde d'après le
 calendrier enregistré.
 Quand une équipe rejoint ou quitte un tournoi personnalisé avant qu'il soit
@@ -115,13 +115,30 @@ _Variantes :_
 
 ---
 
-## Match par équipes en deux parties
+## Scheveningen {#scheveningen}
 
-Un match unique entre **deux équipes**, joué en deux parties avec les couleurs
-inversées. À utiliser pour un face‑à‑face ponctuel (amical, manche de barrage…)
-plutôt que pour un événement à plusieurs équipes.
+Un match entre **deux équipes** où chaque joueur·euse d'une équipe rencontre
+chaque joueur·euse de l'autre : sur _n_ échiquiers, il faut _n_ rondes.
+L'échiquier 1 accueille toujours le·la premier·ère joueur·euse de la première
+équipe, et les joueur·euses de l'autre équipe tournent d'échiquier en échiquier.
 
-_Variation :_ Standard.
+Les tableaux sont ceux que recommande Otto Milvang (2022) : chaque joueur·euse
+rencontre chaque adversaire une fois, et les couleurs sont équilibrées sur
+chaque équipe, sur le match de chaque joueur·euse et sur les parties
+consécutives. Sur 6, 10, 14… échiquiers, aucun tableau parfait n'existe, et le
+meilleur compromis est utilisé.
+
+_Variations :_
+
+- **Scheveningen** — chaque joueur·euse rencontre chaque adversaire une fois, en
+  _n_ rondes.
+- **Scheveningen en double ronde** — chaque paire se rencontre deux fois, en 2_n_
+  rondes : la seconde moitié reprend la première en ordre inverse, couleurs
+  inversées.
+
+Le tournoi doit compter exactement deux équipes, sur deux échiquiers au moins, et
+son nombre de rondes doit être celui qu'exige le système. Le match se décide aux
+points de partie : un Scheveningen n'a pas de points de match.
 
 ---
 
@@ -145,5 +162,5 @@ _Variation :_ Molter standard.
 - **Beaucoup d'équipes, quelques rondes** → Suisse par équipes.
 - **Peu d'équipes et chacune doit rencontrer toutes les autres** → Toutes‑rondes.
 - **Une coupe ou un barrage où l'équipe perdante est éliminée** → [Coupe par équipes]({% link docs/running-an-event/knockout.fr.md %}).
-- **Seulement deux équipes** → Match en deux parties.
+- **Seulement deux équipes, chacun·e rencontrant tout le monde** → Scheveningen.
 - **Peu d'équipes, peu de rondes, sans exempt, tout le monde joue** → Molter.

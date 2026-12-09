@@ -23,6 +23,19 @@ boards — board 1 is the top board.
 - You can **override** the line-up for a given round — for example to rest a
   player or field a reserve. Gaps are allowed.
 
+On the **Pairings** tab, each match shows the two teams, with a
+<i class="bi-list-ol"></i> button next to each of them, and the boards below.
+
+![A round of a team Swiss](/assets/images/teams/team-pairings.en.webp)
+
+The <i class="bi-list-ol"></i> button opens the **Lineups** of the team:
+
+![The Lineups window of a team](/assets/images/teams/lineup-window.en.webp){: .window}
+
+Choose the **Round**, then drag the players between the **Boards** and the
+**Substitutes Bench**: a board left empty is a hole in the line-up. **Reset
+order** goes back to the order of the roster.
+
 ## Check-in
 
 Teams **check in as a unit** before they can be paired — checking in a team marks

@@ -18,6 +18,23 @@ for detail.
 
 ## Setting up teams
 
+The **Teams** tab lists the teams of each tournament, with their check-in, their
+roster, their average rating and their affiliation.
+
+![The Teams tab](/assets/images/teams/teams-tab.en.webp)
+
+**Create a team**, or <i class="bi-pencil"></i> on a team, opens its form:
+
+![The Edit team window](/assets/images/teams/team-window.en.webp){: .window}
+
+- **Name** and **Federation**.
+- **Fixed table**: the table number the team is always given, for a player with a
+  disability for instance. Changing it renumbers only the rounds paired
+  afterwards.
+- **Affiliation (club, league…)**: see below.
+- **Captain**: a player of the team, or a name typed in for a captain who does not
+  play.
+
 - **Teams** belong to an event and are assigned to a tournament. Each team has a
   name, an ordered **roster**, and an optional **captain** (a playing member or a
   free-typed non-playing name).
@@ -38,8 +55,9 @@ Five systems pair teams; pick the one that fits your format:
   fields. Supports byes and keeping related teams apart.
 - **Team Round-Robin** (Berger) — every team meets every other; a fixed schedule
   generated up front.
-- **Team Two-Game Match** — a head-to-head between two teams with alternating
-  colours.
+- **Scheveningen** — a match between two teams in which every player of one
+  team meets every player of the other, over as many rounds as there are boards
+  (or twice as many, double-round).
 - **[Team Knock-out]({% link docs/running-an-event/knockout.en.md %})** — a cup: teams are seeded into a bracket, the losing
   team is out and the winner moves on. Single or double elimination, one-match
   or two-match ties.
@@ -57,7 +75,7 @@ Team results aggregate across the boards:
   available.
 - **Match points (MP)** — awarded for the match outcome (e.g. 2 / 1 / 0 for
   win / draw / loss). Available on the **team-match systems** (Team Swiss,
-  Round-Robin, Two-Game Match) — **not** Molter, which scores by game points
+  Round-Robin, Team Knock-out) — **not** Molter or Scheveningen, which score by game points
   only.
 
 You choose the **primary score** for the standings. Ties are broken by the

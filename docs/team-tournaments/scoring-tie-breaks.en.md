@@ -17,8 +17,8 @@ kept.
 - **Game points (GP)** — the sum of the individual board results (1 / ½ / 0).
   Always available, on every system.
 - **Match points (MP)** — awarded for the outcome of the whole match. Available on
-  **Team Swiss**, **Team Round-Robin** and **Two-game team match**. **Molter**
-  scores by **game points only** — it has no match-points side.
+  **Team Swiss**, **Team Round-Robin** and **Team Knock-out**. **Molter** and
+  **Scheveningen** score by **game points only** — they have no match-points side.
 
 The match-point values are configurable per tournament. Defaults are **2 / 1 / 0**
 for win / draw / loss. The value of a **pairing-allocated bye** is also
@@ -50,6 +50,20 @@ you have configured, in the order you set. Two families are available.
 - **Scores + Schedule Strength (SSSC)** — combines a team's score with the
   strength of its schedule.
 - **Extended Direct Encounter** — results between the tied teams.
+- **Board count** — for each board, the board number multiplied by the game
+  points scored on it, added up: the lower, the better. It rewards the points
+  scored on the top boards.
+- **Top board results** — the game points scored on board 1, then on board 2 if
+  still level, and so on down.
+- **Bottom board elimination** — the game points scored on all the boards,
+  then without the last board if still level, then without the last two, and so
+  on.
+
+The three board tie-breaks count the points scored on each board over the whole
+tournament, whoever played on it. They are the advancement tie-breaks of a
+[team knock-out]({% link docs/running-an-event/knockout.en.md %}), and can follow
+the Extended Direct Encounter in a Swiss or a round-robin, as the _FIDE_
+regulations describe.
 
 **Standard tie-breaks** — many of the individual tie-breaks can also be applied to
 teams: Buchholz (and its variants), Sonneborn-Berger, Koya, direct encounter,
