@@ -18,6 +18,16 @@ Le document choisi s’ouvre dans un nouvel onglet du navigateur, que vous pouve
 
 Les différents types de documents disponibles sont les suivants.
 
+## Imprimer et exporter un document {#printing-and-exporting-a-document}
+
+Choisissez le document et ses options, puis **Générer** : le document s'ouvre dans un nouvel onglet du navigateur, avec une barre d'outils en haut :
+
+- **Imprimer** l'imprime, ou l'enregistre en PDF avec la fenêtre d'impression du navigateur. La barre d'outils n'est pas imprimée.
+- **PDF** le télécharge en fichier PDF, mis en page exactement comme à l'impression. Ce bouton est proposé quand _Sharly Chess_ tourne dans sa [fenêtre de l'application]({% link docs/getting-started/accessing-ui.fr.md %}).
+- **Word** le télécharge en fichier Word, pour le finir dans un traitement de texte : ajouter un logo, changer un titre… Les valeurs saisies dans les champs du document, comme le texte d'une attestation, sont conservées.
+
+Certains documents se modifient dans le navigateur avant d'être imprimés : les textes des attestations et des rapports de norme, par exemple. Ce que vous saisissez est imprimé et exporté, mais pas enregistré : générez de nouveau le document pour repartir de zéro.
+
 ---
 
 ## Liste des joueur·euses
@@ -143,7 +153,8 @@ Les statistiques de participation des tournois sélectionnés : le nombre de jo
 Disponibles pour les tournois en cadence standard comptant des titré·es permettant des normes (voir [Normes de titre _FIDE_]({% link docs/features.fr.md %}#normes-de-titre-fide)) :
 
 - **Résumé des normes du tournoi** — une fois le tournoi terminé, toutes les normes de titre obtenues, avec leurs chiffres de performance. Dès que la dernière ronde est appariée, il présente à la place une prévision : ce dont chaque joueur·euse en course a besoin à la dernière ronde pour obtenir chaque norme.
-- **Rapport de norme** — le formulaire IT1 de la _FIDE_ (_Certificate of Title Results_) d’un·e joueur·euse, également accessible depuis le résumé. L’option **Exemption 1.4.3** s’applique aux finales de championnat national (1.4.3a) et aux championnats nationaux par équipes (1.4.3b).
+- **Rapport de norme** — le formulaire IT1 de la _FIDE_ (_Certificate of Title Results_) d’un·e joueur·euse, également accessible depuis le résumé. L’option **Exemption 1.4.3** s’applique aux finales de championnat national (1.4.3a) et aux championnats nationaux par équipes (1.4.3b). À l'écran, les conditions non remplies sont surlignées en rouge, pour être vérifiées, et le détail du calcul de la norme est donné sous le formulaire, pour l'arbitre seulement : ni l'un ni l'autre n'est imprimé.
+- **Rapport de norme d'arbitre** — le formulaire FA1 ou IA1 de la _FIDE_ d'une norme d'arbitre, rempli avec le·la **candidat·e**, les tournois et le·la **signataire**, choisi·es parmi les [comptes du staff]({% link docs/network/staff.fr.md %}) de l'évènement. Il est proposé dès que l'évènement a des comptes du staff.
 
 ---
 

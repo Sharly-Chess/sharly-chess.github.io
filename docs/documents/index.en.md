@@ -18,6 +18,16 @@ The selected document will open in a new browser tab, allowing you to print it a
 
 Here’s a brief overview of the available document types.
 
+## Printing and exporting a document {#printing-and-exporting-a-document}
+
+Choose the document and its options, then **Generate**: the document opens in a new tab of the browser, with a toolbar at the top:
+
+- **Print** prints it, or saves it as PDF with the print dialog of the browser. The toolbar is not printed.
+- **PDF** downloads it as a PDF file, laid out exactly as it is printed. This button is offered when _Sharly Chess_ runs in its [application window]({% link docs/getting-started/accessing-ui.en.md %}).
+- **Word** downloads it as a Word file, to finish it in a word processor: add a logo, change a heading… The values typed in the fields of the document, such as the text of a certificate, are kept.
+
+Some documents can be edited in the browser before they are printed: the texts of the certificates and of the norm reports, for instance. What you type is printed and exported, but not saved: generate the document again to start over.
+
 ---
 
 ## List of Players
@@ -141,7 +151,8 @@ The participation statistics of the selected tournaments: the number of players 
 Available for standard time control tournaments with norm-eligible titled players (see [_FIDE_ title norms]({% link docs/features.en.md %}#fide-title-norms)):
 
 - **Tournament Norms Summary** — once the tournament is finished, every title norm achieved, with its performance figures. Once the last round is paired, it shows instead a forecast: what each player in contention needs in the last round to achieve each norm.
-- **Norm Report** — the _FIDE_ IT1 form (_Certificate of Title Results_) of a player, also opened from the summary. The **1.4.3 exemption** option applies to national championship finals (1.4.3a) and national team championships (1.4.3b).
+- **Norm Report** — the _FIDE_ IT1 form (_Certificate of Title Results_) of a player, also opened from the summary. The **1.4.3 exemption** option applies to national championship finals (1.4.3a) and national team championships (1.4.3b). On screen, the requirements that are not met are highlighted in red, to be checked, and the calculation details of the norm are given below the form, for the arbiter only: neither is printed.
+- **Arbiter Norm Report** — the _FIDE_ FA1 or IA1 form of an arbiter norm, filled in with the **candidate**, the tournaments and the **signee**, chosen among the [staff accounts]({% link docs/network/staff.en.md %}) of the event. It is offered once the event has staff accounts.
 
 ---
 
