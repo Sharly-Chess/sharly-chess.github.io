@@ -22,6 +22,11 @@ Unlike many other solutions, **no internet connection is required during tournam
     {% include thp_download_button.html platform='windows' %}
     {% include thp_download_button.html platform='macos' %}
     <div>
+        <a class="btn" href="/installation/">
+            Installation guide (Windows and macOS)
+        </a>
+    </div>
+    <div>
         <a class="btn" href="/installation-linux/">
             Installation guide (Linux)
         </a>

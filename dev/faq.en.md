@@ -55,14 +55,7 @@ nav_order: 800
 
 ## Windows issues
 
-{% details What to do if _Microsoft Defender SmartScreen_ blocked the launch of an unrecognized application? %}
-  {: .text-center}
-  ![_Microsoft Defender SmartScreen_ error message](/assets/faq/faq-system-defender-smartscreen.jpg)
-
-  In the current version of _Sharly Chess_, _Microsoft Defender SmartScreen_ displays the error shown above.
-
-  The only way to bypass this is to click **More info** and then **Run anyway**.
-{% enddetails %}
+For the installation itself, including _Microsoft Defender SmartScreen_ and antivirus programs, see the [installation guide]({% link docs/getting-started/installation.en.md %}).
 
 {% details What to do if the web server is blocked by the server firewall? %}
 
@@ -76,33 +69,6 @@ nav_order: 800
 
   {: .text-center}
   ![Example of _Microsoft Defender_ firewall permission for _Sharly Chess_](/assets/faq/faq-system-defender-firewall-2.jpg)
-{% enddetails %}
-
-{% details What to do if Avast refuses the installation of _Sharly Chess_? %}
-  When extracting the archive `sharly-chess-<x.y.z>.zip`, Avast may block the installation of the `sharly-chess-<x.y.z>.exe` executable in the `bin` directory with the following message:
-
-  {: .text-center}
-  ![_Avast_ message during extraction of `sharly-chess-<x.y.z>.zip`](/assets/faq/faq-system-avast-1.jpg)
-
-  This is a false positive, which you can report to _Avast_ by clicking **Report as a false positive**.
-
-  By clicking **Open quarantine**, you should see the executable file:
-
-  {: .text-center}
-  ![Executable file in quarantine](/assets/faq/faq-system-avast-2.jpg)
-
-  Click the context menu (`···`) then **Restore and add exception**:
-
-  {: .text-center}
-  ![Restore and add an exception](/assets/faq/faq-system-avast-3.jpg)
-
-  {: .text-center}
-  ![Confirmation request for restoring from quarantine](/assets/faq/faq-system-avast-4.jpg)
-
-  {: .text-center}
-  ![Confirmation of quarantine release](/assets/faq/faq-system-avast-5.jpg)
-
-  Verify that the file has been properly restored at the root of the _Sharly Chess_ directory.
 {% enddetails %}
 
 {% details What to do if all candidate ports [`80`, `81`, `8080`, `8081`] are already in use? %}
