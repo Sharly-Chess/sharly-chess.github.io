@@ -22,6 +22,8 @@ While you can enter a player's details manually, it’s often quicker and more r
 
 The search can be **narrowed** with the filter button next to the search field: by **federation**, **gender**, **age category** and **club** (plus licence and league for _FFE_ searches). The **Use a tournament's criteria** button fills the filters in one go from the [criteria]({% link docs/running-an-event/managing-tournaments.en.md %}#criteria) of any tournament of the event — handy when registering players section by section.
 
+To add many players at once from a CSV file, see [Importing and exporting players]({% link docs/running-an-event/importing-players.en.md %}).
+
 ## Changing Tournaments and Teams
 
 At the start of an event, it's common for players to switch between tournaments — for example, from an Open section to an under 1600 Elo section. You can update a player’s tournament assignment directly from the **Tournament** field in the Players table.
