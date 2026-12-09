@@ -44,7 +44,7 @@ The installer is signed. If _Microsoft Defender SmartScreen_ still says that it 
 
 ### The first start {#the-first-start-on-windows}
 
-The first time it starts, _Sharly Chess_ opens its window and asks you to confirm your settings (language, federation, date format and name format), then **Start Sharly Chess** (see [The application window]({% link docs/getting-started/accessing-ui.en.md %}#the-main-application-window)).
+The first time it starts, _Sharly Chess_ opens its window and asks you to confirm your settings (language, federation, date format and name format), then **Start Sharly Chess** (see [The application window]({% link docs/getting-started/accessing-ui.en.md %}#the-first-start)).
 
 Windows may then ask whether _Sharly Chess_ may communicate on the network. Allow it on the private networks, so that the other devices of the [network]({% link docs/network/index.en.md %}) can reach it: the screens, the staff and the players entering their results.
 
@@ -96,7 +96,7 @@ Your events, championships and settings are copied to the new version the first 
 | **Data** | `%LOCALAPPDATA%\Sharly Chess\data` | `~/Library/Application Support/com.sharlychess.thp/data` |
 | **Backups** | `%LOCALAPPDATA%\Sharly Chess\snapshots` | `~/Library/Application Support/com.sharlychess.thp/snapshots` |
 
-Both folders can be moved from the **Settings** tab of the application window (see [The application window]({% link docs/getting-started/accessing-ui.en.md %}#the-main-application-window)). The [backups]({% link docs/running-an-event/backups.en.md %}) are kept beside the data, not inside it, so that losing one folder does not lose the other.
+Both folders can be moved from the **Settings** tab of the application window (see [The application window]({% link docs/getting-started/accessing-ui.en.md %}#settings)). The [backups]({% link docs/running-an-event/backups.en.md %}) are kept beside the data, not inside it, so that losing one folder does not lose the other.
 
 The data folder holds a folder for each version, with the events of that version:
 
