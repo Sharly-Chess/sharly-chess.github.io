@@ -20,7 +20,11 @@ Each script works on a fresh copy of an example event:
   `pairings_shots.py`;
 - `journal_shots.py` adds a note to the journal of an event left by
   `pairings_shots.py` and captures the screenshots of the journal page
-  (`assets/images/journal/`).
+  (`assets/images/journal/`);
+- `custom_upload_shots.py` turns the Custom upload plugin on in an event left by
+  `pairings_shots.py`, configures a made-up server and two documents, and
+  captures the screenshots of the custom upload page
+  (`assets/images/custom-upload/`). The plugin must be installed first.
 
 ## Requirements
 
