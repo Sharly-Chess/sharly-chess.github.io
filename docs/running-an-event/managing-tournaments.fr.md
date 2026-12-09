@@ -14,6 +14,8 @@ nav_order: 200
 Une fois un événement créé, vous pouvez y ajouter un ou plusieurs tournois.
 Dans le menu de navigation, accédez à l'onglet **Tournois**, puis cliquez sur le bouton **Créer un tournoi**.
 
+En bas de la fenêtre, le menu du bouton **Créer** propose **Créer avec les écrans par défaut** : le tournoi est créé avec un écran de chaque sorte qui lui convient (appariements par échiquier, appariements par joueur·euse, classement…), plus un écran de saisie des résultats, prêts à être [affichés]({% link docs/screens/index.fr.md %}).
+
 Seul le **Nom** est toujours obligatoire. Les **Rondes** le sont aussi, sauf pour les systèmes qui déterminent eux-mêmes leur nombre de rondes, ainsi que la **Variante**, sauf si un jeu de règles la choisit. Dans un évènement par équipes, les **Joueur·euses par match d'équipe** le sont également. Tous les autres champs ont une valeur par défaut.
 
 ### Propriétés
@@ -78,7 +80,7 @@ Une victoire doit valoir au moins une nulle, et une nulle au moins une défaite�
 
 ### Critères
 
-La section **Critères**, repliée par défaut, décrit qui peut participer au tournoi : **genre**, fourchette d'**Elo**, **catégorie** d'âge, **club** et **fédération**. Les critères ne sont pas imposés lors de l'ajout des joueur·euses, mais ils pilotent la [répartition des joueur·euses]({% link docs/running-an-event/managing-tournaments.fr.md %}#répartir-les-joueureuses-dans-les-tournois) dans les tournois et peuvent remplir en un clic les filtres de la [recherche de joueur·euses]({% link docs/running-an-event/managing-players.fr.md %}#ajouter-des-joueureuses).
+La section **Critères**, repliée par défaut, décrit qui peut participer au tournoi : **genre**, fourchette d'**Elo**, **catégorie** d'âge, **club** et **fédération**. Les critères ne sont pas imposés lors de l'ajout des joueur·euses, mais ils pilotent la [répartition des joueur·euses]({% link docs/running-an-event/managing-tournaments.fr.md %}#distributing-players-among-tournaments) dans les tournois et peuvent remplir en un clic les filtres de la [recherche de joueur·euses]({% link docs/running-an-event/managing-players.fr.md %}#ajouter-des-joueureuses).
 
 Les [modules]({% link docs/plugins/index.fr.md %}) peuvent ajouter des champs supplémentaires au formulaire de tournoi selon leurs fonctionnalités.
 
@@ -88,20 +90,43 @@ La section **Horaires**, repliée par défaut, fixe la date et l’heure de chaq
 
 ---
 
-## Options du tournoi
+## L'onglet Tournois {#the-tournaments-tab}
 
-Une fois le tournoi créé, il apparaît dans la page **Tournois**.
-Chaque tournoi dispose de plusieurs options accessibles, notamment :
+Chaque tournoi de l'évènement est une carte, ou une ligne de la liste (les boutons à côté de **Détails** passent de l'une à l'autre) :
 
-- Modifier les champs définis lors de la création
-- L'importer et l'exporter, depuis les sous-menus **Importer** et **Exporter** de son menu **Actions** (voir [Importer et exporter des tournois]({% link docs/running-an-event/importing-tournaments.fr.md %}))
-- Définir ses départages, avec le bouton <i class="bi-gear"></i> de la ligne **Départages** (voir [Départages]({% link docs/running-an-event/tie-breaks.fr.md %}))
-- Mettre à jour les classements et les données des joueur·euses depuis les dernières listes (**Actions** › **Mettre à jour les joueur·euses**, voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#vérifier-les-classements-avec-les-listes))
-- Dupliquer ou supprimer le tournoi
+![L'onglet Tournois, un tournoi en cours](/assets/images/tournaments/tournaments-tab.fr.webp)
+
+La carte affiche l'état du tournoi et son avancement (rondes appariées sur le total), ses joueur·euses et leur fourchette de classement, sa cadence, son système d'appariement, ses critères et ses départages, avec le bouton <i class="bi-gear"></i> qui les règle (voir [Départages]({% link docs/running-an-event/tie-breaks.fr.md %})). Les connexions aux sites où le tournoi est mis en ligne, s'il y en a, sont aussi listées. **Détails** en affiche davantage : la récupération des classements, le calendrier, les arbitres…
+
+Faites glisser une carte par <i class="bi-arrows-move"></i> pour réordonner les tournois : c'est l'ordre des sélecteurs, des documents et des écrans.
+
+En bas de la carte, <i class="bi-pencil"></i> modifie le tournoi, <i class="bi-copy"></i> le duplique et <i class="bi-trash"></i> le supprime, après une confirmation qui liste ce qui disparaît avec lui. **Appariements** ouvre son [onglet Appariements]({% link docs/running-an-event/managing-pairings.fr.md %}).
+
+Un tournoi **dupliqué** a les réglages de l'original, avec ses départages et ses [prix]({% link docs/running-an-event/prize-list.fr.md %}), mais ni joueur·euses ni appariements : utilisez-le pour les autres tournois d'un évènement.
+
+### Le menu Actions {#the-actions-menu}
+
+![Le menu Actions d'un tournoi](/assets/images/tournaments/actions-menu.fr.webp){: .window}
+
+- **Mettre à jour les joueur·euses** : les classements et les données des joueur·euses depuis les dernières listes (voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#vérifier-les-classements-avec-les-listes)).
+- **Documents** : les [documents]({% link docs/documents/index.fr.md %}) du tournoi.
+- **Importer** et **Exporter** : voir [Importer et exporter des tournois]({% link docs/running-an-event/importing-tournaments.fr.md %}).
+- **Supprimer les joueur·euses non apparié·es** : une fois le tournoi commencé, supprime les joueur·euses qui n'ont jamais été apparié·es, comme les inscrit·es qui ne sont pas venu·es.
+- **Choisir un·e joueur·euse au hasard** : tire au sort un·e joueur·euse du tournoi, et affiche son échiquier dans la ronde en cours, pour une tombola entre deux rondes.
+
+![La fenêtre Joueur·euse aléatoire](/assets/images/tournaments/random-player-window.fr.webp){: .window}
+
+Les [plug-ins]({% link docs/plugins/index.fr.md %}) peuvent ajouter leurs propres entrées, comme un lien vers la page du tournoi sur le site de la _FFE_.
+
+Le menu **Actions** en haut de l'onglet regroupe les actions sur tous les tournois, comme la [répartition des joueur·euses](#distributing-players-among-tournaments).
+
+### Modifier un tournoi commencé {#changing-a-tournament-once-it-has-started}
+
+La plupart des réglages peuvent encore être modifiés une fois le tournoi commencé, comme le nombre de rondes pour en ajouter une, ou les départages. En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#les-paramètres-figés), les réglages dont dépendent les appariements sont figés, et les modifier demande un double avertissement et est consigné.
 
 ---
 
-## Répartir les joueur·euses dans les tournois
+## Répartir les joueur·euses dans les tournois {#distributing-players-among-tournaments}
 
 Le bouton **Répartir les joueur·euses dans les tournois** (sur la page Tournois, et dans le menu **Actions** de la page Joueur·euses) répartit **tou·tes les joueur·euses de l'évènement** entre ses tournois en une seule opération, quel que soit le tournoi dans lequel ils·elles se trouvent. La répartition n'est possible que dans les évènements individuels, avant le début de tout tournoi, et lorsque tous les tournois ont la même cadence (Classique, Rapide ou Blitz).
 

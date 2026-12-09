@@ -14,6 +14,8 @@ nav_order: 200
 Once you've created an Event, you can add one or more Tournaments to it.
 From the navigation menu, click **Tournaments** to open the Tournaments page, then click the **Create a tournament** button.
 
+At the bottom of the window, the menu of the **Create** button offers **Create with default screens**: the tournament is created with a screen of each kind that suits it (pairings by board, pairings by player, ranking…), plus a screen to enter the results, ready to be [shown]({% link docs/screens/index.en.md %}).
+
 Only the **Name** is always required. The **Rounds** are required too, except for the systems that work out their own number of rounds, as is the **Variation**, unless a rule set chooses it. In a team event, so are the **Players per team match**. Every other field has a default value.
 
 ### Properties
@@ -88,15 +90,39 @@ The **Schedule** section, collapsed by default, sets the date and time of each r
 
 ---
 
-## Tournament options
+## The Tournaments tab {#the-tournaments-tab}
 
-Once you've created a tournament it's displayed on the Tournaments page. Each tournament has a number of options that can be accessed, such as:
+Each tournament of the event is a card, or a line of the list (the buttons next to **Details** switch between the two):
 
-- The ability to edit the fields set during creation
-- Importing and exporting it, from the **Import** and **Export** submenus of its **Actions** menu (see [Importing and exporting tournaments]({% link docs/running-an-event/importing-tournaments.en.md %}))
-- Setting its tie-breaks, with the <i class="bi-gear"></i> button of the **Tie-breaks** line (see [Tie-breaks]({% link docs/running-an-event/tie-breaks.en.md %}))
-- Updating the players' ratings and data from the latest lists (**Actions** › **Update players**, see [Ratings]({% link docs/running-an-event/ratings.en.md %}#checking-the-ratings-against-the-lists))
-- Duplication and deletion
+![The Tournaments tab, one tournament under way](/assets/images/tournaments/tournaments-tab.en.webp)
+
+The card shows the state of the tournament and its progress (rounds paired out of the total), its players and their rating range, its time control, its pairing system, its criteria and its tie-breaks, with the <i class="bi-gear"></i> button that sets them (see [Tie-breaks]({% link docs/running-an-event/tie-breaks.en.md %})). The connections to the sites the tournament is uploaded to, if any, are listed too. **Details** shows more: the rating retrieval, the schedule, the arbiters…
+
+Drag a card by <i class="bi-arrows-move"></i> to reorder the tournaments: the order is that of the selectors, the documents and the screens.
+
+At the bottom of the card, <i class="bi-pencil"></i> edits the tournament, <i class="bi-copy"></i> duplicates it and <i class="bi-trash"></i> deletes it, after a confirmation that lists what goes with it. **Pairings** opens its [Pairings tab]({% link docs/running-an-event/managing-pairings.en.md %}).
+
+A **duplicated** tournament has the settings of the original, with its tie-breaks and its [prizes]({% link docs/running-an-event/prize-list.en.md %}), but no players and no pairings: use it for the other sections of an event.
+
+### The Actions menu {#the-actions-menu}
+
+![The Actions menu of a tournament](/assets/images/tournaments/actions-menu.en.webp){: .window}
+
+- **Update players**: the players' ratings and data from the latest lists (see [Ratings]({% link docs/running-an-event/ratings.en.md %}#checking-the-ratings-against-the-lists)).
+- **Documents**: the [documents]({% link docs/documents/index.en.md %}) of the tournament.
+- **Import** and **Export**: see [Importing and exporting tournaments]({% link docs/running-an-event/importing-tournaments.en.md %}).
+- **Delete unpaired players**: once the tournament has started, deletes the players who were never paired, such as the registered players who did not come.
+- **Choose a random player**: draws a player of the tournament, and shows their board in the current round, for a prize draw between rounds.
+
+![The Random player window](/assets/images/tournaments/random-player-window.en.webp){: .window}
+
+[Plugins]({% link docs/plugins/index.en.md %}) can add their own items, such as a link to the page of the tournament on the _FFE_ site.
+
+The **Actions** menu at the top of the tab holds the actions on all the tournaments, such as [distributing the players](#distributing-players-among-tournaments).
+
+### Changing a tournament once it has started {#changing-a-tournament-once-it-has-started}
+
+Most settings can still be changed once a tournament has started, such as the number of rounds to add a round, or the tie-breaks. In [FIDE mode]({% link docs/running-an-event/fide-mode.en.md %}#settings-that-are-fixed), the settings that the pairings depend on are fixed, and changing them takes a double warning and is logged.
 
 ---
 
