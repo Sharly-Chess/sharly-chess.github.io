@@ -15,7 +15,7 @@ La _FIDE_ exige ce comportement de tout logiciel d'appariement qui veut être re
 
 Le mode FIDE concerne les tournois **suisses**, pour lesquels il est activé par défaut. Les autres systèmes d'appariement ne le proposent pas.
 
-Les tournois **suisses par équipes** n'ont pas de mode FIDE, mais conservent le [journal](#le-journal) : chaque modification d'une ronde d'après laquelle les suivantes ont été appariées demande une confirmation et est consignée, de même que les modifications du nombre de rondes et des départages. Rien n'est refusé, les paramètres ne sont pas figés, et les appariements modifiés à la main ne sont pas comparés à ceux du moteur.
+Les tournois **suisses par équipes** n'ont pas de mode FIDE, mais conservent les [écarts](#deviations) : chaque modification d'une ronde d'après laquelle les suivantes ont été appariées demande une confirmation et est consignée, de même que les modifications du nombre de rondes et des départages. Rien n'est refusé, les paramètres ne sont pas figés, et les appariements modifiés à la main ne sont pas comparés à ceux du moteur.
 
 ---
 
@@ -64,7 +64,7 @@ Dans un tournoi suisse, pour une ronde antérieure à la ronde précédente, la 
 - L'export TRF donne la partie corrigée dans les fiches des joueur·euses, avec un commentaire (`###`) indiquant ce qu'ont utilisé les appariements et le classement.
 - Les points et les rangs des joueur·euses restent ceux du classement.
 - L'export Papi, et donc les résultats envoyés sur le site de la _FFE_, donnent aussi la partie corrigée : le classement qui y est affiché peut différer de celui du tournoi.
-- La correction figure dans le **Journal**, et dans le **procès-verbal (T2)** _FFE_.
+- La correction figure dans les **Écarts**, et dans le **procès-verbal (T2)** _FFE_.
 
 Choisir la partie telle qu'elle a été saisie, ou **Supprimer la correction**, la supprime.
 
@@ -106,14 +106,14 @@ Après l'import d'un fichier TRF, _Sharly Chess_ apparie à nouveau chaque ronde
 
 ---
 
-## Le journal
+## Les écarts {#deviations}
 
 Chaque atteinte à l'intégrité des appariements, et chaque modification des paramètres figés, est consignée :
 
-- Le bouton **Journal** de la page des appariements les liste, une phrase chacune, avec la ronde et la date.
+- Le bouton **Écarts** de l'onglet Appariements les liste, une phrase chacune, avec la ronde et la date.
 - L'export TRF les inscrit en commentaire (`###`), dans les formats recommandés par la Commission technique de la _FIDE_.
 - Le document _FFE_ **procès-verbal (T2)** commence par elles.
 
-Le journal nomme les joueur·euses, quels que soient leurs numéros d'appariement par la suite.
+Les écarts nomment les joueur·euses, quels que soient leurs numéros d'appariement par la suite. Les actions qui les ont causés sont aussi inscrites, avec tout ce qui est fait à l'évènement, dans le [journal]({% link docs/running-an-event/journal.fr.md %}).
 
 Une [sauvegarde]({% link docs/running-an-event/backups.fr.md %}) de l'évènement est effectuée avant chacune de ces modifications, afin que chacune puisse être annulée exactement.

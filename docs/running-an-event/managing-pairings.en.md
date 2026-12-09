@@ -28,7 +28,7 @@ The **Pairings** tab is where a tournament is run, round after round: you pair t
 5. **The toolbar of the round**:
    - **Info** opens the [pairing information](#the-pairing-information) of the round.
    - **Prohibited** opens the [prohibited pairings]({% link docs/running-an-event/prohibited-pairings.en.md %}) of the tournament.
-   - **Deviations** appears, with a count, as soon as the tournament holds a change outside the _FIDE_ rules or recommendations (see [FIDE mode]({% link docs/running-an-event/fide-mode.en.md %}#the-log)).
+   - **Deviations** appears, with a count, as soon as the tournament holds a change outside the _FIDE_ rules or recommendations (see [FIDE mode]({% link docs/running-an-event/fide-mode.en.md %}#deviations)).
    - The button named after the pairing system opens the **pairing settings** of the tournament.
    - **Pair**, **Unpair**, **Publish** and **Unpublish** appear when they can be used (see [Pairing a round]({% link docs/running-an-event/pairing-a-round.en.md %})).
 6. **All / In play**: shows every board, or only the games still being played. The number of games in play is given in the **Board** heading.

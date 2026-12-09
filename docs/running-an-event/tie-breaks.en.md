@@ -169,7 +169,7 @@ In [FIDE mode]({% link docs/running-an-event/fide-mode.en.md %}), the tie-breaks
 
 ![Changing the tie-breaks after the start, in FIDE mode](/assets/images/tie-breaks/tie-breaks-locked.en.webp){: .window}
 
-A snapshot of the tournament is taken before the change, and the change is written in the [journal]({% link docs/running-an-event/fide-mode.en.md %}#the-log). The window locks again the next time it is opened.
+A snapshot of the tournament is taken before the change, and the change is written in the [journal]({% link docs/running-an-event/journal.en.md %}). The window locks again the next time it is opened.
 
 ---
 

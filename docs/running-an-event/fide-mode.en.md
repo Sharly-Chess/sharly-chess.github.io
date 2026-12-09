@@ -15,7 +15,7 @@ The _FIDE_ requires this behaviour of any pairing software that is to be recogni
 
 FIDE mode is available for **Swiss** tournaments, and is on by default. Other pairing systems do not have it.
 
-**Team Swiss** tournaments have no FIDE mode, but keep the [log](#the-log): each change to a round the next ones were paired from asks for a confirmation and is logged, as are the changes to the number of rounds and the tie-breaks. Nothing is refused, the settings are not fixed, and the pairings edited by hand are not checked against the pairing engine.
+**Team Swiss** tournaments have no FIDE mode, but keep the [deviations](#deviations): each change to a round the next ones were paired from asks for a confirmation and is logged, as are the changes to the number of rounds and the tie-breaks. Nothing is refused, the settings are not fixed, and the pairings edited by hand are not checked against the pairing engine.
 
 ---
 
@@ -64,7 +64,7 @@ In a Swiss tournament, for a round older than the previous one, the board window
 - The TRF export gives the game as corrected in the player records, with a comment (`###`) saying what the pairings and the standings used.
 - The points and the ranks of the players stay those of the standings.
 - The Papi export, and so the results sent to the _FFE_ website, give the game as corrected too: the standings shown there may differ from those of the tournament.
-- The correction is listed in the **Log**, and in the _FFE_ **T2 minutes**.
+- The correction is listed in the **Deviations**, and in the _FFE_ **T2 minutes**.
 
 Choosing the game as it was recorded, or **Remove the correction**, removes it.
 
@@ -106,14 +106,14 @@ After a TRF file is imported, _Sharly Chess_ pairs each imported round again, fr
 
 ---
 
-## The log
+## Deviations {#deviations}
 
 Every event that breaches the integrity of the pairings, and every change to the fixed settings, is logged:
 
-- The **Log** button of the pairings page lists them, one sentence each, with the round and the date.
+- The **Deviations** button of the Pairings tab lists them, one sentence each, with the round and the date.
 - The TRF export writes them as comments (`###`), in the formats recommended by the _FIDE_ Technical Commission.
 - The _FFE_ **T2 minutes** document opens with them, in French.
 
-The log names the players, whatever becomes of their pairing numbers later.
+The deviations name the players, whatever becomes of their pairing numbers later. The actions behind them are also written, with everything else done to the event, in the [journal]({% link docs/running-an-event/journal.en.md %}).
 
 A [backup]({% link docs/running-an-event/backups.en.md %}) of the event is taken before each of these changes, so that any of them can be undone exactly.
