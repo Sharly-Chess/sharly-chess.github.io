@@ -3,8 +3,9 @@ layout: page
 title: Keizer
 permalink: /keizer/
 page_id: keizer
-parent: Individual events
-nav_order: 470
+parent: Pairing systems
+grand_parent: Individual events
+nav_order: 30
 ---
 
 # Keizer

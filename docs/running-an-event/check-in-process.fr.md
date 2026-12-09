@@ -4,7 +4,7 @@ title: Le processus de pointage
 permalink: /pointage/
 page_id: check-ins
 parent: Événements individuels
-nav_order: 400
+nav_order: 450
 ---
 
 # Le processus de pointage

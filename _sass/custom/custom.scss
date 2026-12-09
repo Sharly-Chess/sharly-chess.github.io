@@ -1632,3 +1632,14 @@ ul.icon-list {
     }
   }
 }
+
+// Screenshots of a window or a menu: shown at about their size in the
+// application, centred, rather than stretched to the width of the page.
+.main-content img.window {
+  display: block;
+  max-width: min(100%, 30rem);
+  margin: 0 auto;
+  &.wide {
+    max-width: min(100%, 44rem);
+  }
+}

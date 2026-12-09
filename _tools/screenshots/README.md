@@ -1,0 +1,45 @@
+# Screenshots
+
+Scripts that capture the screenshots of the documentation from a running
+_Sharly Chess_ instance, in English and French, with the dark admin theme.
+
+`pairings_shots.py` replays a tournament on a copy of an example event and
+captures the screenshots of the pairings pages (`docs/running-an-event/`).
+
+## Requirements
+
+- Python with `playwright` (and `playwright install chromium`) and `Pillow`.
+- A checkout of the released version being documented (for instance with
+  `git worktree add --detach app v5.3.5` in the application repository), with
+  its virtual environment.
+
+## Running
+
+1. Start the application on its own data folder, so that your usual data is
+   left alone:
+
+   ```
+   venv/bin/python src/sharly_chess.py --path /tmp/sc-data --cli \
+       --example-events --locale en --federation FRA --theme dark --port 8099
+   ```
+
+2. Copy the example event `liffre-2025-norme` to an event named `demo` in that
+   data folder. The script duplicates it, with its players only, before each
+   run.
+
+3. Capture the screenshots, once per language:
+
+   ```
+   SC_APP=/path/to/app SC_URL=http://127.0.0.1:8099 python pairings_shots.py en
+   SC_APP=/path/to/app SC_URL=http://127.0.0.1:8099 python pairings_shots.py fr
+   ```
+
+   `SC_APP` is used to read the French labels of the interface. A run that
+   stops can be resumed at a stage with `pairings_shots.py LANG EVENT_UID STAGE`,
+   where `STAGE` is `round1`, `finish1`, `round2` or `results2`.
+
+4. Crop, scale and convert the raw shots (in `out/`) to WebP:
+
+   ```
+   python export.py out ../../assets/images/pairings
+   ```

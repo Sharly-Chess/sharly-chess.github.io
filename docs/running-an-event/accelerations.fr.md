@@ -3,8 +3,9 @@ layout: page
 title: Accélérations
 permalink: /appariements-acceleres/
 page_id: accelerations
-parent: Événements individuels
-nav_order: 460
+parent: Systèmes d'appariement
+grand_parent: Événements individuels
+nav_order: 10
 ---
 
 # Appariements accélérés

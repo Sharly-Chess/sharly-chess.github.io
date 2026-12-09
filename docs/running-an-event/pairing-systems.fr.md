@@ -4,7 +4,7 @@ title: Systèmes d'appariement
 permalink: /systemes-appariement-individuels/
 page_id: individual-pairing-systems
 parent: Événements individuels
-nav_order: 450
+nav_order: 400
 ---
 
 # Systèmes d'appariement individuels
@@ -52,7 +52,7 @@ _Variations :_
 
 ---
 
-## Toutes‑rondes
+## Toutes‑rondes {#round-robin}
 
 Chaque joueur·euse rencontre tous les autres. Le calendrier complet, qui
 rencontre qui et avec quelles couleurs à chaque ronde, est fixé avant le début
@@ -143,7 +143,7 @@ qui devait être exempte ; sinon, toutes les parties encore valables sont
 conservées, et seules les nouvelles places et rondes restent à remplir.
 
 Toutes les rondes sont appariées d'un coup, et le passage à la ronde suivante
-est une étape explicite : [publier]({% link docs/running-an-event/managing-pairings.fr.md %}#publier-les-appariements)
+est une étape explicite : [publier]({% link docs/running-an-event/pairing-a-round.fr.md %}#publishing-the-pairings)
 la ronde suivante en fait la ronde en cours et l'affiche sur les écrans et les
 services en ligne.
 
@@ -153,7 +153,7 @@ avoir disputé **moins de la moitié** de ses parties est retiré·e du classeme
 final et ses parties sont annulées — elles ne comptent plus dans les scores et
 départages de ses adversaires (les résultats restent dans la grille américaine).
 
-### Remplacer un·e joueur·euse
+### Remplacer un·e joueur·euse {#replacing-a-player}
 
 Une fois un toutes‑rondes fermé aux nouvelles entrées, un·e joueur·euse qui s'en
 va peut encore être remplacé·e. Ajoutez le·la remplaçant·e depuis l'onglet des

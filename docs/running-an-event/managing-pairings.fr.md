@@ -1,141 +1,90 @@
 ---
 layout: page
-title: Gérer les appariements
+title: L'onglet Appariements
 permalink: /gerer-les-appariements/
 page_id: managing-pairings
 parent: Événements individuels
 nav_order: 500
 ---
 
-# Gérer les appariements
+# L'onglet Appariements
 
-## L’interface d’appariement
+L'onglet **Appariements** est celui où se joue un tournoi, ronde après ronde : vous appariez la ronde, la publiez, saisissez les résultats au fil des parties, et gérez les joueur·euses qui arrivent en retard, prennent un bye ou quittent le tournoi. Cette page décrit l'onglet lui-même ; les pages suivantes décrivent chaque étape :
 
-L’interface d’appariement est divisée en deux parties :
-- **À gauche** : les joueur·euses non apparié·es et ceux·celles ayant reçu un bye (demi-point joker).
-- **À droite** : les appariements confirmés pour la ronde.
+- **[Apparier une ronde]({% link docs/running-an-event/pairing-a-round.fr.md %})** : générer, vérifier, publier et désapparier les appariements, d'un tournoi ou de tous à la fois.
+- **[Saisir les résultats]({% link docs/running-an-event/entering-results.fr.md %})** : la fenêtre de l'échiquier, le clavier, les parties ajournées et les corrections.
+- **[Byes, absences et retards]({% link docs/running-an-event/byes-and-late-arrivals.fr.md %})** : les joueur·euses qui ne sont pas apparié·es comme les autres, l'historique d'un·e joueur·euse et les points de bonus ou de pénalité.
 
-Des contrôles de navigation permettent de changer de tournoi ou de ronde.
-Vous pouvez aussi filtrer pour n’afficher que les parties en cours.
+---
+
+## L'onglet en un coup d'œil {#the-tab-at-a-glance}
+
+![L'onglet Appariements pendant une ronde](/assets/images/pairings/pairings-tab.fr.webp)
+
+1. **Recherche de joueur·euse** : tapez un nom pour trouver l'échiquier d'un·e joueur·euse.
+2. **Rondes** : la première, la précédente, la suivante et la dernière ronde, et une liste pour aller directement à l'une d'elles. Une fois le tournoi terminé, la liste propose aussi son **Classement**.
+3. **Tournois** : le tournoi précédent et le suivant de l'évènement, et une liste pour aller directement à l'un d'eux.
+4. **Tous les tournois** : apparie ou publie d'un coup les tournois de l'évènement. Son badge indique combien sont prêts (voir [Apparier tous les tournois à la fois]({% link docs/running-an-event/pairing-a-round.fr.md %}#pairing-all-the-tournaments-at-once)).
+5. **La barre d'outils de la ronde** :
+   - **Info** ouvre les [informations d'appariement](#the-pairing-information) de la ronde.
+   - **Protections** ouvre les [appariements interdits]({% link docs/running-an-event/prohibited-pairings.fr.md %}) du tournoi.
+   - **Écarts** apparaît, avec un compteur, dès que le tournoi comporte une modification sortant des règles ou des recommandations de la _FIDE_ (voir [Mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#le-journal)).
+   - Le bouton qui porte le nom du système d'appariement ouvre les **paramètres d'appariements** du tournoi.
+   - **Apparier**, **Désapparier**, **Publier** et **Dépublier** apparaissent quand ils peuvent servir (voir [Apparier une ronde]({% link docs/running-an-event/pairing-a-round.fr.md %})).
+6. **Tous / En jeu** : affiche tous les échiquiers, ou seulement les parties encore en cours. Le nombre de parties en cours est indiqué dans l'en-tête **Échiquier**.
+7. **Saisie / Contrôle** : le comportement des [raccourcis clavier]({% link docs/running-an-event/entering-results.fr.md %}#entering-results-from-the-keyboard).
+8. **Les joueur·euses qui ne sont pas sur un échiquier** : les joueur·euses **à apparier**, les **absent·es** et celles et ceux qui ont un **forfait ou un bye** à cette ronde, avec leur classement et leur état de pointage. Cliquez sur un·e joueur·euse pour lui donner un bye, le·la marquer absent·e ou l'apparier à la main (voir [Byes, absences et retards]({% link docs/running-an-event/byes-and-late-arrivals.fr.md %})). La colonne disparaît une fois tous les joueur·euses placé·es sur un échiquier.
+9. **Les points** de chaque joueur·euse avant la ronde. Dans un [système accéléré]({% link docs/running-an-event/accelerations.fr.md %}), la colonne **Pts** inclut les points virtuels utilisés par l'appariement, et les points réels sont donnés entre crochets.
+10. **Le résultat de chaque échiquier** : cliquez dessus pour ouvrir la [fenêtre de l'échiquier]({% link docs/running-an-event/entering-results.fr.md %}#the-board-window).
+
+Cliquez sur le nom d'un·e joueur·euse, sur un échiquier ou dans la colonne de gauche, pour ouvrir son [historique]({% link docs/running-an-event/byes-and-late-arrivals.fr.md %}#the-players-record).
+
+Quelques détails du tableau :
+
+- Un numéro d'échiquier encadré est une **table fixe** : l'échiquier sur lequel un·e joueur·euse joue toujours.
+- Un échiquier dont la partie ne compte pas pour le classement final, parce qu'un·e de ses joueur·euses n'a pas joué la moitié de ses parties (règle _FIDE_ 6.6), l'indique au survol.
+- Une partie ajournée affiche **adj.** à la place du résultat.
 
 {: .note }
-> :information_source: L'interface s'adapte au [système d'appariement]({% link docs/running-an-event/pairing-systems.fr.md %}) : un toutes-rondes n'a pas de liste de non-apparié·es, et un [système coupe]({% link docs/running-an-event/knockout.fr.md %}) affiche à la place qui est encore en lice dans le tableau.
-
-L'interface d'administration s'adapte aussi aux **écrans de téléphone** : les résultats peuvent être saisis — et les appariements vérifiés — depuis un smartphone dans la salle de jeu.
+> :information_source: L'onglet s'adapte au [système d'appariement]({% link docs/running-an-event/pairing-systems.fr.md %}) : un toutes-rondes n'a pas de liste de joueur·euses à apparier, et un [système coupe]({% link docs/running-an-event/knockout.fr.md %}) affiche à la place qui est encore en lice dans le tableau. Les tournois par équipes affichent chaque match avec ses échiquiers (voir [Les rondes par équipes]({% link docs/team-tournaments/running-team-rounds.fr.md %})).
 
 ---
 
-## Appariement automatique
+## Les mises à jour en direct {#live-updates}
 
-Vous pouvez utiliser le bouton « Appariement » dans l’interface d’appariement pour appairer automatiquement les joueur·euses.
+L'onglet suit ce qui se passe ailleurs sans être rechargé. Un résultat saisi sur un autre ordinateur, sur un téléphone ou sur un [écran de saisie des résultats]({% link docs/screens/single-screens.fr.md %}#accepting-input), et un pointage fait à l'accueil ou sur un écran de pointage, apparaissent aussitôt : les échiquiers dont le résultat change s'illuminent brièvement, et les joueur·euses qui se pointent passent d'une liste à l'autre. Une fois le dernier résultat de la ronde saisi, le bouton vers la ronde suivante apparaît.
 
-Dans un **toutes-rondes**, toutes les rondes sont appariées d'un coup avec le bouton « Apparier le tournoi », et la ronde en cours est la dernière que vous avez [publiée](#publier-les-appariements).
+Rien ne bouge sous vos yeux : tant que vous tapez, choisissez dans une liste ou avez une fenêtre ouverte, la mise à jour attend que vous ayez terminé.
 
----
-
-## Publier les appariements
-
-Une ronde que vous venez d'apparier n'est pas immédiatement publique : les écrans continuent d'afficher la ronde précédente, et les services en ligne (_Sharly-Chess.com_, _Chess-Results_, le site de la _FFE_, les envois personnalisés) ne la reçoivent pas. Vous pouvez vérifier les appariements, les modifier et les imprimer avant que quiconque ne les voie.
-
-Dans les systèmes dont les appariements sont connus d'avance — Toutes-rondes, Toutes-rondes par équipes, Molter et Scheveningen — chaque ronde appariée est envoyée aux services en ligne dès qu'elle l'est, publiée ou non, et peut être imprimée. Publier une ronde fait alors passer les écrans à cette ronde et envoie ses résultats.
-
-Quand les appariements sont prêts, cliquez sur le bouton **Publier** : les écrans affichent la nouvelle ronde, et les services en ligne la reçoivent lors de leur prochain envoi.
-
-- Une ronde peut être publiée lorsque toutes les rondes précédentes sont terminées (tous leurs résultats saisis ; une partie ajournée est considérée saisie), et pas pendant qu'elle est appariée manuellement.
-- Publier une ronde publie aussi les rondes précédentes qui ne le sont pas encore : dans un toutes-rondes, vous pouvez passer directement à la ronde qui va commencer.
-- La dernière ronde publiée peut être **dépubliée** tant qu'aucune de ses parties n'a de résultat, pour masquer à nouveau ses appariements le temps de les corriger.
-- Désapparier une ronde publiée la dépublie : l'apparier à nouveau ne l'affiche pas avant que vous ne la publiiez.
-- Les résultats des rondes qui suivent la dernière ronde publiée ne sont pas publics : les écrans et les services en ligne les affichent comme non joués. Les byes, qui font partie des appariements, sont affichés.
-
-Lorsque la ronde affichée dans l'onglet des appariements est appariée mais pas publiée, et que le tournoi est affiché sur un écran ou configuré pour un service en ligne, un bandeau le signale. Lorsqu'une ronde précédente n'est pas terminée, le bandeau indique la ronde qui retient la publication.
-
-Dans un **toutes-rondes**, c'est la publication de la ronde suivante qui fait avancer le tournoi : une fois la ronde précédente terminée, elle devient la ronde en cours.
+L'administration fonctionne aussi sur **téléphone** : les résultats peuvent être saisis, et les appariements vérifiés, depuis la salle de jeu.
 
 ---
 
-## Apparier manuellement
+## Les informations d'appariement {#the-pairing-information}
 
-Pour apparier manuellement un·e joueur·euse (souvent une arrivée tardive), cliquez sur le bouton d’appariement à côté de son nom dans la liste à gauche.
-- S’il y a un·e joueur·euse déjà affecté·e à un bye, vous pouvez les appairer directement ensemble.
-- Sinon, le·la joueur·euse recevra un bye jusqu’à ce qu’un·e adversaire compatible soit ajouté·e.
+Le bouton **Info** ouvre les informations d'appariement de la ronde : les joueur·euses regroupé·es par score, avec ce que le moteur d'appariement prend en compte pour chacun·e.
 
-{: .note }
-> :information_source: En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#appariement-manuel), la première modification manuelle ouvre un appariement manuel de la ronde, qui se termine quand vous validez les appariements face à ceux du moteur, ou annulez vos modifications.
+![Les informations d'appariement d'une ronde](/assets/images/pairings/pairing-info.fr.webp)
 
----
+| Colonne | Signification |
+|---|---|
+| **N°** | Le numéro d'appariement du·de la joueur·euse. |
+| **Préf.** | La couleur que le·la joueur·euse devrait recevoir : en minuscule pour une préférence faible, en majuscule pour une préférence forte, et soulignée pour une préférence absolue (une couleur qu'il ou elle doit recevoir). Survolez-la pour lire laquelle. |
+| **Flotteurs** | Si le·la joueur·euse a été déplacé·e vers un groupe de score supérieur ou inférieur il y a deux rondes et à la dernière ronde. |
+| **C2** | Si le·la joueur·euse peut encore être exempt·e (critère _FIDE_ C2) : on ne peut l'être qu'une seule fois. |
+| **Adversaires** | Les numéros d'appariement des adversaires déjà rencontré·es. |
+| **Couleurs** | Les couleurs jouées jusqu'ici. |
 
-## Gérer les absences et les demi-points joker
-
-Pour attribuer un bye, cliquez sur le bouton correspondant à côté du nom du·de la joueur·euse. Vous pouvez :
-- marquer le·la joueur·euse **absent·e** pour la ronde en cours (bye à 0 point) ;
-- donner un **demi-point joker** (bye à 0,5 point, si autorisé) ;
-- marquer le·la joueur·euse comme ayant **abandonné** le tournoi, ce qui le·la marque absent·e pour toutes les rondes restantes.
-
-{: .note }
-> :information_source: Selon les paramètres du tournoi, il se peut que vous ne puissiez pas attribuer un demi-point joker si le·la joueur·euse a déjà atteint la limite autorisée, ou si le tournoi est dans ses dernières rondes.
-
-{: .note }
-> :information_source: Les byes à 1 point sont déconseillés par la _FIDE_ et ne peuvent pas être attribués depuis l’onglet d’appariement.
-> Si nécessaire, vous pouvez encore les ajouter depuis l'onglet **Joueur·euses** via l'historique du·de la joueur·euse.
+Servez-vous-en pour comprendre un appariement, ou pour vérifier un appariement fait à la main.
 
 ---
 
-## Entrer les résultats
+## Le classement {#the-ranking}
 
-Chaque ligne d’appariement comprend un bouton permettant de :
-- saisir ou modifier un résultat ;
-- permuter les couleurs si les joueur·euses ont joué du mauvais côté ;
-- supprimer un appariement en cas d’erreur d’adversaire.
+Une fois un tournoi terminé, son **Classement** est proposé à la fin de la liste des rondes, après la dernière ronde.
 
-{: .tip }
-> :point_right: Si vous avez un vidéoprojecteur, vous pouvez afficher les résultats en direct. Cela permet aux joueur·euses de vérifier que leur score a bien été pris en compte.
+![Le classement d'un tournoi terminé](/assets/images/pairings/ranking.fr.webp)
 
----
+Le classement donne pour chaque joueur·euse son rang, son classement Elo, sa catégorie, son genre, sa fédération, ses points, ses départages et sa performance. Survolez l'icône à côté d'un nom pour voir les parties du·de la joueur·euse. Un·e joueur·euse qui a déclaré forfait définitif est signalé·e par **Forfait définitif**, et les joueur·euses retiré·es du classement, parce qu'ils ou elles n'ont pas joué la moitié de leurs parties (règle _FIDE_ 6.6), sont listé·es à part sous **Non classé·es**.
 
-### Saisie rapide
-
-Parfaite pour saisir de nombreux résultats rapidement, notamment depuis une feuille imprimée. Pour l’utiliser :
-
-1. Activez le mode **Remplacement** dans les raccourcis clavier.
-2. Cliquez sur une ligne d’appariement (hors du bouton) pour la sélectionner.
-3. Utilisez les raccourcis suivants :
-   - **1** : victoire des Blancs
-   - **2** : victoire des Noirs
-   - **3** : partie nulle
-   - **0** : effacer le résultat
-
-Le tableau passera automatiquement à la ligne suivante après chaque saisie.
-
----
-
-### Vérification rapide
-
-Pour valider les résultats après les avoir saisis :
-
-1. Activez le mode **Surbrillance**.
-2. Cliquez sur une ligne d’appariement pour la sélectionner.
-3. Ré-entrez les résultats avec les mêmes raccourcis.
-
-Si la saisie correspond, le tableau passe à la ligne suivante. En cas d’erreur, la ligne est surlignée en rouge et la saisie est bloquée jusqu’à ce que vous cliquiez manuellement sur une nouvelle ligne.
-
----
-
-## Saisie par les joueur·euses
-
-Plutôt que d’entrer vous-même les résultats, vous pouvez fournir une tablette ou un ordinateur aux joueur·euses pour qu’ils·elles les saisissent directement.
-Cela réduit la charge de travail et les erreurs. Tout écran d'appariements peut accepter la saisie des résultats : voir [Saisie sur l'écran]({% link docs/screens/single-screens.fr.md %}#accepting-input).
-
-Les résultats saisis sur un écran, ou sur l'écran d'appariement d'un·e autre arbitre, apparaissent immédiatement sur votre propre écran.
-
----
-
-## Corriger un résultat
-
-Vous pouvez corriger un résultat à tout moment via le bouton d’édition dans la ligne d’appariement.
-
-Pour éviter les modifications involontaires, _Sharly Chess_ vous alertera en cas de changement sur une ronde précédente.
-Vous aurez la possibilité d’activer le **mode non sécurisé** afin de désactiver les alertes pour les autres modifications sur la même ronde.
-
-Ce mode sera automatiquement désactivé dès que vous changerez de ronde.
-
-En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#corriger-la-ronde-précédente), il n'y a pas de mode non sécurisé : chaque modification de la ronde précédente est confirmée et consignée, et les rondes antérieures ne peuvent pas être modifiées sans quitter le mode FIDE.
+Quand le tournoi utilise le départage **Manuel**, les joueur·euses encore à égalité peuvent être déplacé·es à la souris pour fixer leur ordre, et **Réinitialiser le départage manuel** les remet en place. Le classement d'un tournoi en cours est donné par les [documents]({% link docs/documents/index.fr.md %}) et les [écrans de classement]({% link docs/screens/single-screens.fr.md %}).
