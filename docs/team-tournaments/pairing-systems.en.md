@@ -18,7 +18,7 @@ aggregate of its individual boards.
 | **Team Swiss** | Larger fields, few rounds | Pairs teams by standings each round, like an individual Swiss |
 | **Team Round-Robin** | Small fields, every team meets every other | A fixed all-play-all schedule generated up front |
 | **[Team Knock-out]({% link docs/running-an-event/knockout.en.md %})** | Cups and play-offs where the losing team is out | A seeded bracket; the winning team moves on |
-| **Two-game team match** | A single head-to-head between two teams | Two games with the colours reversed |
+| **[Scheveningen](#scheveningen)** | A match between two teams | Every player meets every player of the other team |
 | **[Molter]({% link docs/team-tournaments/molter-tables.en.md %})** | Small fields over a few rounds, no byes | A fixed cross-team board table |
 
 ---
@@ -57,15 +57,15 @@ _Variations:_
 - **Double-round custom schedule** — double round-robin on a schedule you build
   yourself.
 
-A Berger tournament follows the Berger tables; once a round is paired, **Edit
-schedule** on the pairings tab lets you change its schedule. A custom
+A Berger tournament follows the Berger tables; once a round is paired, **Manual
+pairing** on the pairings tab lets you change its schedule. A custom
 tournament's pairings tab opens directly on its schedule until it is saved;
-**Edit schedule** then lets you change it. The schedule is set round by round,
+**Manual pairing** then lets you change it. The schedule is set round by round,
 with a list for each team of each match, and is edited and checked as for
 individual round-robins (see
 [The schedule]({% link docs/running-an-event/pairing-systems.en.md %}#the-schedule)),
 except that a round whose matches are paired is locked as a whole: unpair it to
-change it. Once every round is paired, **Edit schedule** is unavailable until a
+change it. Once every round is paired, **Manual pairing** is unavailable until a
 round is unpaired. **Pair** then pairs each round from the saved schedule.
 When a team joins or leaves a custom tournament before it is paired, its
 schedule goes back to its editing, keeping what still fits.
@@ -103,13 +103,27 @@ _Variations:_
 
 ---
 
-## Two-game team match
+## Scheveningen {#scheveningen}
 
-A single match between **two teams**, played as two games with the colours
-reversed between them. Use it for a one-off head-to-head (a friendly, a play-off
-leg, …) rather than a multi-team event.
+A match between **two teams** in which every player of one team meets every
+player of the other: on _n_ boards, it takes _n_ rounds. Board 1 always seats
+the first player of the first team, and the players of the other team rotate
+from board to board.
 
-_Variation:_ Standard.
+The tables are those recommended by Otto Milvang (2022): every player meets
+each opponent once, and the colours are balanced over each team, each player's
+match, and consecutive games. On 6, 10, 14… boards no perfect table exists, and
+the best compromise is used.
+
+_Variations:_
+
+- **Scheveningen** — each player meets each opponent once, over _n_ rounds.
+- **Double-round Scheveningen** — each pair meets twice, over 2_n_ rounds: the
+  second half repeats the first in reverse order with the colours swapped.
+
+The tournament must have exactly two teams, on two boards at least, and its
+number of rounds must be the one the system needs. The match is decided on game
+points: a Scheveningen has no match points.
 
 ---
 
@@ -132,5 +146,5 @@ _Variation:_ Standard Molter.
 - **Many teams, a handful of rounds** → Team Swiss.
 - **Few teams and you want everyone to meet everyone** → Team Round-Robin.
 - **A cup or play-off where the losing team is out** → [Team Knock-out]({% link docs/running-an-event/knockout.en.md %}).
-- **Just two teams** → Two-game team match.
+- **Just two teams, everyone meeting everyone** → Scheveningen.
 - **Few teams, few rounds, no byes, everyone plays every round** → Molter.

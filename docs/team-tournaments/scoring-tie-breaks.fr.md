@@ -17,9 +17,9 @@ individuels. Deux scores peuvent être tenus.
 - **Points de partie (PP)** — la somme des résultats individuels des échiquiers
   (1 / ½ / 0). Toujours disponibles, sur tous les systèmes.
 - **Points de match (PM)** — attribués selon l'issue du match entier. Disponibles
-  sur le **Suisse par équipes**, le **Toutes‑rondes par équipes** et le **Match en
-  deux parties**. Le **Molter** se décompte **uniquement en points de partie** — il
-  n'a pas de volet points de match.
+  sur le **Suisse par équipes**, le **Toutes‑rondes par équipes** et la **Coupe par
+  équipes**. Le **Molter** et le **Scheveningen** se décomptent **uniquement en
+  points de partie** — ils n'ont pas de volet points de match.
 
 Les valeurs des points de match sont configurables par tournoi. Les valeurs par
 défaut sont **2 / 1 / 0** pour gain / nul / perte. La valeur d'un **exempt
@@ -52,6 +52,20 @@ configurés, dans l'ordre choisi. Deux familles sont disponibles.
 - **Scores + force du calendrier (SSSC)** — combine le score d'une équipe et la
   force de son calendrier.
 - **Confrontation directe étendue** — les résultats entre les équipes à égalité.
+- **Nombre d'échiquiers** — pour chaque échiquier, son numéro multiplié par les
+  points de partie qui y ont été marqués, le tout additionné : plus c'est bas,
+  mieux c'est. Il récompense les points marqués sur les premiers échiquiers.
+- **Résultats des premiers échiquiers** — les points de partie marqués à
+  l'échiquier 1, puis à l'échiquier 2 en cas d'égalité, et ainsi de suite.
+- **Élimination du dernier échiquier** — les points de partie marqués sur tous
+  les échiquiers, puis sans le dernier en cas d'égalité, puis sans les deux
+  derniers, et ainsi de suite.
+
+Ces trois départages comptent les points marqués à chaque échiquier sur tout le
+tournoi, quel que soit le·la joueur·euse qui y a joué. Ce sont les départages de
+qualification d'une [coupe par équipes]({% link docs/running-an-event/knockout.fr.md %}),
+et ils peuvent suivre la confrontation directe étendue dans un suisse ou un
+toutes‑rondes, comme le prévoient les règlements _FIDE_.
 
 **Départages standards** — beaucoup des départages individuels s'appliquent aussi
 aux équipes : Buchholz (et ses variantes), Sonneborn‑Berger, Koya, confrontation

@@ -30,7 +30,10 @@ Each script works on a fresh copy of an example event:
   (`assets/images/plugins/`);
 - `prizes_shots.py` captures the Prizes tab and its windows from the prizes of
   the demo event, in an event left by `pairings_shots.py`
-  (`assets/images/prizes/`). Nothing is saved.
+  (`assets/images/prizes/`). Nothing is saved;
+- `team_shots.py` captures the Teams tab, the team form, a round of a team Swiss
+  and the Lineups window from the Coupe JCL 35 2027 example event
+  (`assets/images/teams/`). Nothing is saved.
 
 ## Requirements
 

@@ -23,6 +23,20 @@ joueur·euses occupent les échiquiers — l'échiquier 1 est le premier échiqu
 - Vous pouvez **modifier** la composition pour une ronde donnée — par exemple pour
   reposer un·e joueur·euse ou aligner un·e remplaçant·e. Les trous sont permis.
 
+Dans l'onglet **Appariements**, chaque match affiche les deux équipes, avec un
+bouton <i class="bi-list-ol"></i> à côté de chacune, et les échiquiers en
+dessous.
+
+![Une ronde d'un suisse par équipes](/assets/images/teams/team-pairings.fr.webp)
+
+Le bouton <i class="bi-list-ol"></i> ouvre les **Compositions** de l'équipe :
+
+![La fenêtre Compositions d'une équipe](/assets/images/teams/lineup-window.fr.webp){: .window}
+
+Choisissez la **Ronde**, puis faites glisser les joueur·euses entre les
+**Échiquiers** et le **Banc des remplaçant·es** : un échiquier laissé vide est un
+trou dans la composition. **Rétablir l'ordre** revient à l'ordre de la liste.
+
 ## Pointage
 
 Les équipes **pointent en tant qu'unité** avant de pouvoir être appariées : pointer
