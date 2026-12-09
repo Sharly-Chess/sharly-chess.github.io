@@ -43,7 +43,7 @@ Il existe plusieurs façons de créer ou de rejoindre un réseau :
 
 ## L’adresse IP du serveur
 
-Depuis la fenêtre principale de _Sharly Chess_, cliquez sur **Afficher les réseaux** pour afficher la liste des adresses du serveur sur chacun des différents réseaux détectés (Wi-Fi, Ethernet, etc.).
+L'onglet **Réseaux** de la [fenêtre de l'application]({% link docs/getting-started/accessing-ui.fr.md %}#networks) liste l'adresse du serveur sur chacun des réseaux détectés (Wi-Fi, Ethernet, etc.), avec un QR code pour chacun.
 
 {: .note }
 > :information_source: Une adresse IP est simplement un numéro qui identifie votre serveur sur le réseau, par exemple :
