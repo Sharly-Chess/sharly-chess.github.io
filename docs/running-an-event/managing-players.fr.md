@@ -13,6 +13,26 @@ La liste des joueur·euses, accessible sur l'onglet **Joueur·euses**, affiche t
 
 Vous pouvez trier et filtrer le tableau en utilisant les en-têtes de colonnes, ce qui facilite la gestion des participant·es dans les évènements à forte affluence.
 
+## Le tableau des joueur·euses {#the-players-table}
+
+![L'onglet Joueur·euses](/assets/images/players/players-tab.fr.webp)
+
+- Le champ de **recherche**, au-dessus du tableau, trouve les joueur·euses par nom, club, identifiant… ; le compteur à côté indique combien sont affiché·es.
+- Cliquez sur un en-tête pour trier selon cette colonne, et utilisez les filtres sous les en-têtes pour n'afficher que certain·es joueur·euses : un tournoi, une fédération, un club, les joueur·euses non pointé·es…
+- **Colonnes** choisit les colonnes affichées : les classements, la catégorie d'âge, les coordonnées, les identifiants, les colonnes des plug-ins comme la ligue _FFE_…
+- Les icônes de chaque ligne indiquent le pointage du·de la joueur·euse (cliquez pour le·la [pointer ou dépointer]({% link docs/running-an-event/check-in-process.fr.md %})), si une adresse mél ou un téléphone est connu (cliquez pour le copier), et les identifiants, liés à la page du·de la joueur·euse sur le site _FIDE_ ou national.
+- Les boutons en haut de l'onglet permettent d'**Ajouter** un·e joueur·euse, d'**Importer** et d'**Exporter** des joueur·euses (voir [Importer et exporter des joueur·euses]({% link docs/running-an-event/importing-players.fr.md %})), de les **Mettre à jour** depuis les [sources de données](#updating-players-from-the-latest-databases), et d'ouvrir le **Pointage**.
+
+Le tableau s'utilise aussi au clavier (voir [Raccourcis clavier]({% link docs/getting-started/keyboard-shortcuts.fr.md %}#in-the-players-table)).
+
+<i class="bi-pencil"></i> ouvre la [fiche du·de la joueur·euse](#the-player-form), et le menu <i class="bi-three-dots"></i> d'une ligne propose :
+
+![Le menu d'une ligne](/assets/images/players/row-menu.fr.webp){: .window}
+
+- **Historique** : l'[historique](#the-tournament-record) du·de la joueur·euse dans le tournoi.
+- **Remplacer** : remplace le·la joueur·euse par un·e autre, en gardant ses parties, quand la mauvaise personne a été ajoutée par erreur.
+- **Supprimer** : retire le·la joueur·euse de l'évènement. Un·e joueur·euse déjà apparié·e ne peut pas être supprimé·e : déclarez plutôt son [forfait définitif]({% link docs/running-an-event/byes-and-late-arrivals.fr.md %}#players-who-leave-the-tournament).
+
 ## Ajouter des joueur·euses
 
 Les joueur·euses peuvent être ajouté·es en cliquant sur le bouton **Ajouter un·e joueur·euse**.
@@ -24,12 +44,36 @@ La recherche peut être **affinée** grâce au bouton de filtre à côté du cha
 
 Pour ajouter de nombreux·ses joueur·euses d'un coup depuis un fichier CSV, voir [Importer et exporter des joueur·euses]({% link docs/running-an-event/importing-players.fr.md %}).
 
+## La fiche du·de la joueur·euse {#the-player-form}
+
+![La fenêtre Modifier le·la joueur·euse](/assets/images/players/player-window.fr.webp)
+
+| Section | Champs |
+|---|---|
+| **Identité** | Le nom et le prénom, la date de naissance (ou seulement l'année), le genre, le mél et le téléphone, le club et la fédération, l'identifiant et le titre _FIDE_. Les identifiants trouvés dans une source de données sont verrouillés : c'est la source qui les donne. Les [plug-ins]({% link docs/plugins/index.fr.md %}) ajoutent leurs propres champs, comme le numéro de licence et la ligue avec le plug-in _FFE_. |
+| **Tournoi** | Le **Tournoi** du·de la joueur·euse. **Échiquier fixe** : l'échiquier toujours attribué au·à la joueur·euse, pour une personne en situation de handicap par exemple. **Éligible aux byes** : désactivé, aucun bye d'un demi-point ne peut lui être donné. **Dû** et **Payé** : le droit d'inscription. **Commentaire** : une note à vous, qui peut aussi composer une [catégorie de prix]({% link docs/running-an-event/prize-list.fr.md %}#criteria). |
+| **Classements** | Le classement utilisé dans le tournoi, et le classement _FIDE_ officiel avec le coefficient K du·de la joueur·euse (voir [Classements]({% link docs/running-an-event/ratings.fr.md %})). |
+
+Une fois le tournoi commencé, un·e joueur·euse qui y est ajouté·e peut **remplacer** un·e joueur·euse qui part, à partir d'une ronde donnée : il·elle reprend sa place et ses adversaires.
+
+## L'historique {#the-tournament-record}
+
+L'historique d'un·e joueur·euse liste ses rondes : le résultat, la couleur et l'adversaire de chaque partie, avec la variation Elo qu'elle entraîne, et le nouveau classement _FIDE_ qui en résulte.
+
+![L'historique d'un·e joueur·euse](/assets/images/players/record-window.fr.webp)
+
+Les rondes pas encore appariées peuvent recevoir un bye depuis l'historique ; les rondes déjà appariées se modifient dans l'[onglet Appariements]({% link docs/running-an-event/managing-pairings.fr.md %}). **Forfait définitif** retire le·la joueur·euse des rondes à venir (voir [Forfaits, absences et retards]({% link docs/running-an-event/byes-and-late-arrivals.fr.md %})).
+
 ## Changer de tournoi ou d’équipe
 
 Au début d’un événement, il est courant que certain·es joueur·euses souhaitent changer de tournoi — par exemple, passer de la section Open à celle des moins de 1600 Elo.
 Vous pouvez faire passer les joueur·euses d’un tournoi à un autre directement dans la colonne **Tournoi** du tableau des joueur·euses.
 
 Dans un **événement par équipes**, ce même tableau propose à la place une colonne **Équipe**, ce qui permet de déplacer un·e joueur·euse d’une équipe à une autre de la même façon.
+
+### Joueur·euses dans plusieurs tournois {#players-in-several-tournaments}
+
+Quand l'évènement **autorise les joueur·euses multi-tournois** (voir [Créer un évènement]({% link docs/running-an-event/creating-an-event.fr.md %}#creating-an-event)), un·e même joueur·euse peut être ajouté·e à plusieurs tournois de l'évènement, pour un rapide et un blitz le même week-end par exemple : ajoutez-le·la de nouveau, en choisissant l'autre tournoi. Un·e joueur·euse ne peut être inscrit·e qu'une fois dans chaque tournoi.
 
 ## Mettre à jour les joueur·euses depuis les bases récentes {#updating-players-from-the-latest-databases}
 
