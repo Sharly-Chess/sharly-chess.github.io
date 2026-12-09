@@ -8,7 +8,7 @@ nav_order: 450
 
 # _Sharly-Chess.com_
 
-Notre intégration avec [_Sharly-Chess.com_](https://events.sharly-chess.com) vous permet de créer et de gérer vos événements en ligne.
+Notre intégration avec [_Sharly-Chess.com_](https://sharly-chess.com) vous permet de créer et de gérer vos événements en ligne.
 
 La plateforme réunit organisateur·ices, joueur·euses et arbitres dans une interface unique et moderne — couvrant tout, de la création d'événements et l'inscription des joueur·euses à l'affichage des résultats en direct.
 
