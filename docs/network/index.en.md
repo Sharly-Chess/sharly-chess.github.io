@@ -43,7 +43,7 @@ There are several ways to create or join a network:
 
 ## The server’s IP address
 
-From the _Sharly Chess_ main window, click **See Networks** to display the list of the server's address on each of the different networks detected (Wifi, Ethernet, etc).
+The **Networks** tab of the [application window]({% link docs/getting-started/accessing-ui.en.md %}#networks) lists the address of the server on each of the networks detected (Wi-Fi, Ethernet, etc.), with a QR code for each.
 
 {: .note }
 > :information_source: An IP address is just a number that identifies your server on the network, for example:

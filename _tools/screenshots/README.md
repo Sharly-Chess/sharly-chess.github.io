@@ -33,7 +33,11 @@ Each script works on a fresh copy of an example event:
   (`assets/images/prizes/`). Nothing is saved;
 - `team_shots.py` captures the Teams tab, the team form, a round of a team Swiss
   and the Lineups window from the Coupe JCL 35 2027 example event
-  (`assets/images/teams/`). Nothing is saved.
+  (`assets/images/teams/`). Nothing is saved;
+- `staff_shots.py` creates a staff account in an event left by
+  `pairings_shots.py`, and captures the Staff tab, the account and permission
+  windows, and the Profile window opened from the network address of the
+  computer (`assets/images/staff/`).
 
 ## Requirements
 
