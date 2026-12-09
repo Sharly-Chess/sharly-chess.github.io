@@ -10,6 +10,7 @@ ONLY = set(sys.argv[3].split(',')) if len(sys.argv) > 3 else None
 os.makedirs(dst, exist_ok=True)
 CROPS = {  # in CSS pixels; the shots are at 2x
     'pair-menu': (760, 0, 1440, 170),
+    'winners-window': (0, 0, 1296, 560),
     'unpublished': (262, 0, 1440, 520),
     'in-play': (262, 0, 1440, 340),
     'manual-pairing': (262, 0, 1440, 340),

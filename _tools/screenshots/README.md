@@ -27,7 +27,10 @@ Each script works on a fresh copy of an example event:
   (`assets/images/custom-upload/`). The plugin must be installed first;
 - `plugins_shots.py` installs the Chess960 plugin, turns it on in an event left
   by `pairings_shots.py`, and captures the window of a new Chess960 screen
-  (`assets/images/plugins/`).
+  (`assets/images/plugins/`);
+- `prizes_shots.py` captures the Prizes tab and its windows from the prizes of
+  the demo event, in an event left by `pairings_shots.py`
+  (`assets/images/prizes/`). Nothing is saved.
 
 ## Requirements
 
