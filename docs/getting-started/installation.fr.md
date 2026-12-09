@@ -44,7 +44,7 @@ L'installeur est signé. Si _Microsoft Defender SmartScreen_ indique malgré tou
 
 ### Le premier démarrage {#the-first-start-on-windows}
 
-Au premier démarrage, _Sharly Chess_ ouvre sa fenêtre et vous demande de confirmer vos paramètres (langue, fédération, format des dates et format des noms), puis **Démarrer Sharly Chess** (voir [La fenêtre de l'application]({% link docs/getting-started/accessing-ui.fr.md %}#the-main-application-window)).
+Au premier démarrage, _Sharly Chess_ ouvre sa fenêtre et vous demande de confirmer vos paramètres (langue, fédération, format des dates et format des noms), puis **Démarrer Sharly Chess** (voir [La fenêtre de l'application]({% link docs/getting-started/accessing-ui.fr.md %}#the-first-start)).
 
 Windows peut alors demander si _Sharly Chess_ peut communiquer sur le réseau. Autorisez-le sur les réseaux privés, pour que les autres appareils du [réseau]({% link docs/network/index.fr.md %}) puissent l'atteindre : les écrans, le staff et les joueur·euses qui saisissent leurs résultats.
 
@@ -96,7 +96,7 @@ Vos évènements, championnats et paramètres sont copiés dans la nouvelle vers
 | **Données** | `%LOCALAPPDATA%\Sharly Chess\data` | `~/Library/Application Support/com.sharlychess.thp/data` |
 | **Sauvegardes** | `%LOCALAPPDATA%\Sharly Chess\snapshots` | `~/Library/Application Support/com.sharlychess.thp/snapshots` |
 
-Les deux dossiers peuvent être déplacés depuis l'onglet **Paramètres** de la fenêtre de l'application (voir [La fenêtre de l'application]({% link docs/getting-started/accessing-ui.fr.md %}#the-main-application-window)). Les [sauvegardes]({% link docs/running-an-event/backups.fr.md %}) sont conservées à côté des données, et non dedans, pour que la perte d'un dossier n'entraîne pas celle de l'autre.
+Les deux dossiers peuvent être déplacés depuis l'onglet **Paramètres** de la fenêtre de l'application (voir [La fenêtre de l'application]({% link docs/getting-started/accessing-ui.fr.md %}#settings)). Les [sauvegardes]({% link docs/running-an-event/backups.fr.md %}) sont conservées à côté des données, et non dedans, pour que la perte d'un dossier n'entraîne pas celle de l'autre.
 
 Le dossier des données contient un dossier par version, avec les évènements de cette version :
 
