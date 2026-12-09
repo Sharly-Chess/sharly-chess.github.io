@@ -51,7 +51,7 @@ Les réseaux auxquels votre ordinateur est connecté, chacun avec l'adresse de _
 
 ### Plug-ins {#plugins}
 
-Les [plug-ins]({% link docs/plugins/index.fr.md %}) de _Sharly Chess_, pour les installer et les désinstaller. C'est la même page que **Plug-ins** dans l'interface web.
+Les [plug-ins]({% link docs/plugins/index.fr.md %}) de _Sharly Chess_, pour les installer et les désinstaller.
 
 ### Logs {#logs}
 
