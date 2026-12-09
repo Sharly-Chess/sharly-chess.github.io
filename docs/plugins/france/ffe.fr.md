@@ -17,9 +17,8 @@ Le plug-in _FFE_ fournit des fonctionnalités utiles pour organiser des tournois
 L’activation de ce plugin ajoute plusieurs fonctionnalités à _Sharly Chess_ :
 
 - Possibilité de définir le numéro d’homologation _FFE_ du tournoi et le mot de passe associé.
-- Envoi automatique des résultats du tournoi sur le site de la _FFE_.
-- Envoi manuel des résultats sur le site de la _FFE_.
-- Import et export de fichiers PAPI.
+- Envoi des résultats du tournoi sur le site de la _FFE_, à la demande ou automatiquement.
+- Trois imports de tournoi, dans **Importer un tournoi** de l'onglet **Tournois** : **Fichier Papi**, **Fichier JSON (format papi-converter)** et **Tournoi FFE en ligne** (un tournoi publié sur le site de la _FFE_, à partir de son numéro d'homologation), et l'export vers _Papi_.
 - Recherche de joueur·euses depuis la base de données en ligne fournie par la _FFE_.
 - Téléchargement et recherche locale dans la base de données joueur·euses de la _FFE_.
 - Informations supplémentaires sur les joueur·euses : numéro de licence _FFE_, statut de licence, ligue d’appartenance.
@@ -27,6 +26,7 @@ L’activation de ce plugin ajoute plusieurs fonctionnalités à _Sharly Chess_�
 - Les catégories d’âge sont mises à jour le 1er septembre (au lieu du 1er janvier). Le calcul reste basé sur l’âge du·de la joueur·euse au 1er janvier de l’année en cours.
 - Accès facile aux actions sur le site de la _FFE_ : dépôt du règlement, gestion de la visibilité du tournoi et téléchargement des droits.
 - Calculs de départages spécifiques à la _FFE_, pour assurer la compatibilité avec _Papi_ et les départages affichés sur le site fédéral.
+- Le **Système accéléré niçois**, utilisé dans de nombreux opens français : les joueur·euses sont réparti·es par numéro d'appariement en trois groupes, A, B et C. Jusqu'à l'antépénultième ronde, le groupe A reçoit le plus de points virtuels ; le groupe B en reçoit moins au départ, et en gagne à mesure qu'il marque des points ; le groupe C part sans point virtuel et en gagne à mesure qu'il marque. Les valeurs exactes sont détaillées dans les règles de l'[accélération]({% link docs/running-an-event/accelerations.fr.md %}) du tournoi.
 - Critères de prix supplémentaires pour les ligues.
 - Génération des formulaires de la _FFE_ nécessaires à la gestion des tournois en France.
 - Jeux de règles pour les compétitions **par équipes** françaises, avec leurs règles de composition et la fiche d'appariement _Loubatière_.
@@ -77,7 +77,9 @@ Pour le configurer, ouvrez les propriétés du tournoi et remplissez la section 
 
 Les listes sont récupérées sur le site de la _FFE_ une fois les identifiants acceptés.
 
-Les résultats sont ensuite mis en ligne depuis l'onglet **Mettre en ligne**, ou automatiquement, comme pour les tournois individuels. Les autres actions sur le site de la _FFE_ (règlement, visibilité, droits d'homologation) ne s'appliquent pas aux tournois par équipes. Une fois configuré, la carte du tournoi propose un lien vers la page du groupe sur le site de la _FFE_.
+Les compétitions par équipes sont mises en ligne **seulement à votre demande**, depuis le menu **Transfert de données** : contrairement aux tournois individuels, elles ne le sont jamais automatiquement, car une mise en ligne réécrit tout le groupe sur le site, en supprimant les feuilles de match et les équipes que le tournoi n'a pas. Les autres actions sur le site de la _FFE_ (règlement, visibilité, droits d'homologation) ne s'appliquent pas aux tournois par équipes. Une fois configuré, la carte du tournoi propose un lien vers la page du groupe sur le site de la _FFE_.
+
+Avant la mise en ligne, _Sharly Chess_ lit le groupe sur le site de la _FFE_, et demande une confirmation quand la mise en ligne le viderait (le tournoi n'a aucun match à envoyer alors que le groupe contient des feuilles de match remplies, ou aucune équipe alors que le groupe en liste), ou quand un groupe vers lequel ce tournoi n'a encore rien envoyé ressemble à une autre compétition (moins de la moitié de ses équipes portent le nom d'une équipe du tournoi). La fenêtre de confirmation nomme la compétition, la division et le groupe, indique ce qui sera supprimé, et ne met en ligne qu'une fois le nom du groupe saisi.
 
 Chaque joueur·euse doit avoir un numéro de licence _FFE_ et chaque équipe doit avoir des joueur·euses : sinon le tournoi est affiché **Incompatible**, et son info-bulle en donne la raison.
 
