@@ -23,7 +23,7 @@ Cela ouvrira votre navigateur par défaut et affichera l’interface de _Sharly 
 
 Il est également possible d’accéder à l’interface _Sharly Chess_ depuis d’autres appareils du réseau. Vous trouverez plus d’informations à ce sujet dans la section [Réseau]({% link docs/network/index.fr.md %}).
 
-## La fenêtre principale de l’application
+## La fenêtre principale de l’application {#the-main-application-window}
 
 La fenêtre qui s’ouvre au lancement de _Sharly Chess_ est le serveur lui-même : la fermer arrête _Sharly Chess_. Outre l’ouverture du navigateur, elle regroupe tout ce qui concerne l’application dans son ensemble plutôt qu’un évènement en particulier :
 

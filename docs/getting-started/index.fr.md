@@ -24,6 +24,11 @@ contrairement à de nombreuses autres solutions, **aucune connexion à internet 
     {% include thp_download_button.html platform='windows' %}
     {% include thp_download_button.html platform='macos' %}
     <div>
+        <a class="btn" href="/installation/">
+            Guide d'installation (Windows et macOS)
+        </a>
+    </div>
+    <div>
         <a class="btn" href="/installation-linux/">
             Guide d'installation (Linux)
         </a>

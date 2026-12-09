@@ -54,15 +54,8 @@ Ceci est encore plus important si vous utilisez un départage basé sur les clas
 
 ## Problèmes sous Windows
 
+Pour l'installation elle-même, y compris _Microsoft Defender SmartScreen_ et les antivirus, voir le [guide d'installation]({% link docs/getting-started/installation.fr.md %}).
 
-{% details _Microsoft Defender Smartscreen_ a empêché le démarrage d'une application non reconnue %}
-  {: .text-center}
-  ![Message d'erreur de _Microsoft Defender SmartScreen_](/assets/faq/faq-system-defender-smartscreen.jpg)
-
-  Dans la version actuelle de _Sharly Chess_, _Microsoft Defender SmartScreen_ affiche l'erreur ci-dessus.
-
-  Le seul moyen de contourner cette erreur est de cliquer sur **Informations complémentaires** puis **Exécuter quand même**.
-{% enddetails %}
 
 {% details Blocage du serveur web par le pare-feu du serveur %}
   Par défaut, il est possible que le serveur web ne soit pas autorisé par le pare-feu du serveur, comme par exemple ici avec _Microsoft Defender_ :
@@ -75,33 +68,6 @@ Ceci est encore plus important si vous utilisez un départage basé sur les clas
 
   {: .text-center}
   ![Exemple d'autorisation du pare-feu _Microsoft Defender_ pour _Sharly Chess_](/assets/faq/faq-system-defender-firewall-2.jpg)
-{% enddetails %}
-
-{% details Avast refuse l'installation de _Sharly Chess_ %}
-  Lors de l'extraction de l'archive `sharly-chess-<x.y.z>.zip`, Avast refuse d'installer l'exécutable `sharly-chess-<x.y.z>.exe` dans le répertoire `bin` avec le message suivant :
-
-  {: .text-center}
-  ![Message de _Avast_ à l'extraction de `sharly-chess-<x.y.z>.zip`](/assets/faq/faq-system-avast-1.jpg)
-
-  Il s'agit d'un faux positif, que vous pouvez signaler à la société _Avast_ en cliquant sur le lien **Signaler en tant que faux positif** .
-
-  En cliquant sur le lien **Ouvrir la quarantaine**, vous devez voir le fichier exécutable :
-
-  {: .text-center}
-  ![Fichier exécutable en quarantaine](/assets/faq/faq-system-avast-2.jpg)
-
-  Cliquez sur le menu contextuel (`···`) puis sur **Restaurer et ajouter une exception** :
-
-  {: .text-center}
-  ![Restaurer et ajouter une exception](/assets/faq/faq-system-avast-3.jpg)
-
-  {: .text-center}
-  ![Demande de confirmation pour la sortie de quarantaine](/assets/faq/faq-system-avast-4.jpg)
-
-  {: .text-center}
-  ![Confirmation de la sortie de quarantaine](/assets/faq/faq-system-avast-5.jpg)
-
-  Vérifiez que le fichier a bien été restauré à la racine du répertoire de _Sharly Chess_.
 {% enddetails %}
 
 {% details Tous les ports candidats [`80`, `81`, `8080`, `8081`] sont déjà utilisés, impossible de démarrer le serveur web %}
