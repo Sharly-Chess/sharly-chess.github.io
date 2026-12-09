@@ -7,36 +7,55 @@ page_id: chessevent-plugin
 nav_order: 500
 ---
 
-# The _ChessEvent_ Plugin
+# The _ChessEvent_ plugin
 
-{: .note }
-> :information_source: Dependencies: _FFE_
+_ChessEvent_ is the online registration platform used for many tournaments organised in France, run by the Brittany Chess League. The **ChessEvent** plugin imports the players registered there into your tournaments, with their registration and their check-in, and imports them again at any time to pick up the late registrations.
 
-The **ChessEvent** plugin allows you to interface with the _ChessEvent_ registration platform operated by the Brittany Chess League.
-Activating this plugin allows you to import tournament registrations from the _ChessEvent_ platform.
+The plugin needs the [FFE plugin]({% link docs/plugins/france/ffe.en.md %}), installed with it, and works for individual events whose federation is FRA. [Install it]({% link docs/plugins/index.en.md %}), then turn it on in the **Plugins** section of the event's configuration.
 
-## Usage
+---
 
-To retrieve tournament registrations from the _ChessEvent_ platform, you must specify the following information in the _Event_ configuration:
+## The ChessEvent account {#the-chessevent-account}
 
-- the username used to log in to the _ChessEvent_ platform
-- the password used to log in to the _ChessEvent_ platform
-- the _ChessEvent_ event ID (on the _ChessEvent_ platform)
+When the plugin is turned on, the event's configuration asks for the credentials used for all its tournaments:
 
-## Example
+- **ChessEvent user name** and **ChessEvent password**: those of your account on the platform;
+- **ChessEvent event**: the identifier of the event on the platform, found in the address of its page.
 
-{% figure [caption: "Example event on the _ChessEvent_ platform"] %}
-![Example event on the _ChessEvent_ platform](/assets/images/chessevent/chessevent-example.jpg)
+{% figure [caption: "An event on the _ChessEvent_ platform"] %}
+![An event on the _ChessEvent_ platform](/assets/images/chessevent/chessevent-example.jpg)
 {% endfigure %}
 
-For this tournament the _ChessEvent_ ID is in the page URL (here `BRE_35_Bretagnejeunes2025`);
+Here, the identifier of the event is `BRE_35_Bretagnejeunes2025`, and that of one of its tournaments `Tournoi U12`.
 
-Once set up, you can import a tournament via the **Import a Tournament** button on the _Tournaments_ page.
-But default the username, password and _ChessEvent_ event will be those that you just configured at the _Event_ level, although you can override them if necessary.  You'll also be asked for the tournament ID (`Tournoi U12` in the example above).
+---
 
-This will create a new tournament with the players from the _ChessEvent_ platform.
+## Importing a tournament {#importing-a-tournament}
 
-Once all the tournaments have been imported, the option **Synchronize with ChessEvent** of the _Actions_ menu on the tournaments page allows you to update your tournaments with the latest data from _ChessEvent_.
+On the **Tournaments** tab, choose **Import a tournament** › **ChessEvent**. The user name, password and event are those of the event, shown as _defined in the event_: fill them in only to use others for this tournament. Give the **ChessEvent tournament**, the name of the tournament on the platform, such as `Tournoi U12`.
+
+A new tournament is created with the players registered on _ChessEvent_, and their check-in.
+
+---
+
+## Synchronising the tournaments {#synchronising-the-tournaments}
+
+**Data transfer** › **ChessEvent**, in the sidebar of the event, opens **Synchronize tournaments with ChessEvent**. Each tournament has a line, with its **ChessEvent tournament**, its **Status** and the date of its **Last synchronisation**.
 
 {: .warning }
-> :warning: Synchronizing a tournament will delete all existing players and replace them with the new list.
+> :warning: Synchronising a tournament **overwrites all of its player data** with that of _ChessEvent_: the players are deleted and imported again. Changes made to the players in _Sharly Chess_ are lost. Tick **I confirm that I have read and acknowledged the warning** to synchronise.
+
+The button of a line synchronises that tournament, and **Synchronize all tournaments** all of them. Once a tournament has started, it can no longer be synchronised: its status becomes **Started**.
+
+| Status | |
+|---|---|
+| **Never synchronized** | The tournament has not been synchronised yet. |
+| **Success** | The last synchronisation succeeded. |
+| **Not configured**, **Settings error** | The user name, the password, the event or the tournament is missing: hover over the status to see which. |
+| **Started** | The tournament has started: the plugin no longer changes it. |
+| **Connection failed**, **Authentication failed**, **Unauthorized access** | _ChessEvent_ could not be reached, or refused the user name and password. |
+| **Event not found**, **Tournament not found** | The identifier of the event or the name of the tournament is not that of the platform. |
+| **Unexpected error** | Something else went wrong: the logs say what. |
+
+{: .tip }
+> :point_right: Correct the players' details on _ChessEvent_ rather than in _Sharly Chess_ until the tournament starts: the next synchronisation would undo the corrections made in _Sharly Chess_.
