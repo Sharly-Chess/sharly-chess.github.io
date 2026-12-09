@@ -69,12 +69,12 @@ Un canal n'est pas un moyen de connecter un appareil : un vidéoprojecteur bran
 
 Avant l'appariement de la première ronde, un écran d'appariements ou de classement n'a rien à afficher, ce qui rend difficile le choix de ses colonnes, de sa taille de police ou de son nombre de pages.
 
-Le bouton **Données fictives**, dans la barre d'onglets, résout ce problème. Tant qu'il est activé, chaque tournoi individuel qui a des joueur·euses mais pas encore d'appariements est affiché sur les écrans avec une première ronde inventée : les joueur·euses sont apparié·es comme le ferait le système d'appariement du tournoi — moitié haute contre moitié basse pour un système suisse, premier·ère contre dernier·ère pour un toutes-rondes ou une élimination directe, voisin·es au classement pour un Keizer — et chaque échiquier a un résultat, pour que le classement et les derniers résultats aient eux aussi quelque chose à afficher.
+Le bouton **Données fictives**, dans la barre d'onglets, résout ce problème. Tant qu'il est activé, chaque tournoi qui a au moins deux joueur·euses (ou deux équipes) mais pas encore d'appariements est affiché sur les écrans avec une première ronde inventée : les joueur·euses, ou les équipes avec leur composition de la première ronde, sont apparié·es comme le ferait le système d'appariement du tournoi — moitié haute contre moitié basse pour un système suisse, premier·ère contre dernier·ère pour un toutes-rondes ou une élimination directe, voisin·es au classement pour un Keizer — et chaque échiquier a un résultat, pour que le classement et les derniers résultats aient eux aussi quelque chose à afficher.
 
 - Les données fictives s'affichent sur **tous les appareils**, y compris les appareils publics, pour que vous puissiez vérifier les écrans là où ils seront réellement vus.
 - Chaque écran affichant des données fictives porte la mention **Données fictives** en son centre, et les onglets **Affichage** montrent un bandeau jaune avec un bouton **Désactiver**.
 - **Rien n'est enregistré** : la ronde inventée n'existe que le temps d'afficher l'écran, et aucun résultat ne peut y être saisi.
-- Les tournois déjà appariés gardent leurs vraies données, et les tournois par équipes ne sont pas concernés.
+- Les tournois déjà appariés gardent leurs vraies données.
 
 Le bouton n'apparaît que lorsqu'un tournoi peut en profiter, ou tant qu'il est activé. Pensez à le désactiver avant l'arrivée des joueur·euses.
 
