@@ -13,7 +13,11 @@ Each script works on a fresh copy of an example event:
   (`assets/images/tie-breaks/`); it also needs an event whose tournament has
   started in FIDE mode, such as one left by `pairings_shots.py`;
 - `import_shots.py` imports two sample files and captures the screenshots of
-  the players import page (`assets/images/players-import/`).
+  the players import page (`assets/images/players-import/`);
+- `tournament_io_shots.py` exports a tournament under way, imports its TRF
+  file and captures the screenshots of the tournament import and export page
+  (`assets/images/tournament-io/`); it needs an event left by
+  `pairings_shots.py`.
 
 ## Requirements
 

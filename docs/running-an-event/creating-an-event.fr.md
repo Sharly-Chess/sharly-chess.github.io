@@ -42,4 +42,4 @@ Les évènements peuvent ainsi être :
 - exportés avec le bouton **Exporter**, soit depuis la carte de l'évènement sur la page d'accueil, soit depuis la fenêtre de configuration de l'évènement (icône crayon sur la carte) ;
 - importés depuis la page d'accueil (Créer un évènement > Importer un fichier SCE).
 
-Lors de l'export, vous choisissez d'inclure ou non les joueur·euses, leurs données privées (e-mails, numéros de téléphone…) et les identifiants utilisés pour l'envoi des résultats.
+Lors de l'export, vous choisissez d'inclure ou non les joueur·euses, leurs données privées (e-mails, numéros de téléphone…), les identifiants utilisés pour l'envoi des résultats et le journal. Voir [Importer et exporter des tournois]({% link docs/running-an-event/importing-tournaments.fr.md %}#exporting-and-importing-an-event).
