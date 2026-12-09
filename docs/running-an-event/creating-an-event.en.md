@@ -41,4 +41,4 @@ Events can be:
 - exported with the **Export** button, either on the event card of the home page or in the event's configuration window (the pencil icon on the event card)
 - imported from the homepage (Create an event > Import an SCE file)
 
-When exporting, you choose whether to include the players, their private data (emails, phone numbers…) and the credentials used to upload results.
+When exporting, you choose whether to include the players, their private data (emails, phone numbers…), the credentials used to upload results and the journal. See [Importing and exporting tournaments]({% link docs/running-an-event/importing-tournaments.en.md %}#exporting-and-importing-an-event).
