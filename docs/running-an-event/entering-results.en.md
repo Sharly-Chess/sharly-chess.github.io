@@ -54,7 +54,7 @@ With a printed list of results, the keyboard is the fastest way to enter them:
 | **Shift** + **←** / **→** | The previous or next round |
 | **Shift** + **↑** / **↓** | The previous or next tournament |
 
-The number keys of the numeric keypad work too. The shortcuts are listed in the tooltip of **Keyboard shortcuts**, above the buttons. In [FIDE mode]({% link docs/running-an-event/fide-mode.en.md %}#correcting-the-previous-round), a result changed in the previous round is confirmed board by board.
+The number keys of the numeric keypad work too. The shortcuts are listed in the tooltip of **Keyboard shortcuts**, above the buttons. See [Keyboard shortcuts]({% link docs/getting-started/keyboard-shortcuts.en.md %}) for all the others. In [FIDE mode]({% link docs/running-an-event/fide-mode.en.md %}#correcting-the-previous-round), a result changed in the previous round is confirmed board by board.
 
 ---
 
