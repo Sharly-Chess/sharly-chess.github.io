@@ -15,8 +15,8 @@ The pages here cover the individual-specific work:
 
 - **[Pairing systems]({% link docs/running-an-event/pairing-systems.en.md %})** — Swiss, Round-Robin, Knock-out and Keizer, and which to pick.
   - **[Accelerations]({% link docs/running-an-event/accelerations.en.md %})** — the accelerated Swiss variations.
-  - **[Keizer]({% link docs/running-an-event/keizer.en.md %})** — the ranking-value system for club events.
   - **[Knock-out]({% link docs/running-an-event/knockout.en.md %})** — elimination brackets.
+  - **[Keizer]({% link docs/running-an-event/keizer.en.md %})** — the ranking-value system for club events.
   - **[Prohibited pairings]({% link docs/running-an-event/prohibited-pairings.en.md %})** — players who must not meet.
 - **[Check-in Process]({% link docs/running-an-event/check-in-process.en.md %})** — mark players present before pairing.
 - **[The Pairings tab]({% link docs/running-an-event/managing-pairings.en.md %})** — where the rounds are run.

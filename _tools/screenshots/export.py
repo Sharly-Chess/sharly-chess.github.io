@@ -1,9 +1,12 @@
 """Crops, scales and converts the raw shots to WebP.
 
-Usage: export.py out ../../assets/images/pairings"""
+Usage: export.py out ../../assets/images/pairings [NAME,NAME...]
+
+With a list of names, only those shots are exported."""
 import os, sys
 from PIL import Image
 src, dst = sys.argv[1], sys.argv[2]
+ONLY = set(sys.argv[3].split(',')) if len(sys.argv) > 3 else None
 os.makedirs(dst, exist_ok=True)
 CROPS = {  # in CSS pixels; the shots are at 2x
     'pair-menu': (760, 0, 1440, 170),
@@ -13,13 +16,15 @@ CROPS = {  # in CSS pixels; the shots are at 2x
     'verify-mismatch': (262, 0, 1440, 420),
     'ranking': (262, 0, 1440, 560),
     'round-to-pair': (262, 0, 1440, 560),
+    'players-check-in': (262, 0, 1010, 640),
+    'check-in-screen': (0, 0, 1440, 400),
 }
 SKIP = {'unpair-button'}
 SCALE = 2 / 3
 for lang in ('en', 'fr'):
     for f in sorted(os.listdir(os.path.join(src, lang))):
         name = f[:-4]
-        if name in SKIP: continue
+        if name in SKIP or (ONLY and name not in ONLY): continue
         im = Image.open(os.path.join(src, lang, f)).convert('RGB')
         if name in CROPS:
             im = im.crop(tuple(v * 2 for v in CROPS[name]))

@@ -16,7 +16,7 @@ Les joueur·euses d’un événement lié à _Sharly-Chess.com_ peuvent se point
 
 ---
 
-## Ouvrir le pointage en ligne
+## Ouvrir le pointage en ligne {#opening-the-online-check-in}
 
 Le pointage en ligne de chaque tournoi s’ouvre et se ferme à l’un ou l’autre endroit :
 
