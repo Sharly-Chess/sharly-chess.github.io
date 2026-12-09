@@ -7,37 +7,55 @@ page_id: chessevent-plugin
 nav_order: 500
 ---
 
-# Le plugin _ChessEvent_
+# Le plug-in _ChessEvent_
 
-{: .note }
-> :information_source: Dépendances : _FFE_
+_ChessEvent_ est la plateforme d'inscription en ligne utilisée par de nombreux tournois organisés en France, gérée par la Ligue de Bretagne des Échecs. Le plug-in **ChessEvent** importe dans vos tournois les joueur·euses qui y sont inscrit·es, avec leur inscription et leur pointage, et les importe de nouveau à tout moment pour récupérer les inscriptions tardives.
 
-Le plug-in **ChessEvent** permet d’interfacer _Sharly Chess_ avec la plateforme d’inscription _ChessEvent_ opérée par la Ligue de Bretagne des Échecs.
-En activant ce plug-in, vous pouvez importer les inscriptions de tournois depuis la plateforme _ChessEvent_.
+Le plug-in nécessite le [plug-in FFE]({% link docs/plugins/france/ffe.fr.md %}), installé avec lui, et fonctionne pour les évènements individuels dont la fédération est FRA. [Installez-le]({% link docs/plugins/index.fr.md %}), puis activez-le dans la section **Plug-ins** de la configuration de l'évènement.
 
-## Utilisation
+---
 
-Pour récupérer les inscriptions d’un tournoi depuis la plateforme _ChessEvent_, vous devez renseigner les informations suivantes dans la configuration de l’_Événement_ :
+## Le compte ChessEvent {#the-chessevent-account}
 
-- le nom d’utilisateur utilisé pour se connecter à la plateforme _ChessEvent_ ;
-- le mot de passe utilisé pour se connecter à la plateforme _ChessEvent_ ;
-- l’ID de l’événement _ChessEvent_ (sur la plateforme _ChessEvent_).
+Quand le plug-in est activé, la configuration de l'évènement demande les identifiants utilisés pour tous ses tournois :
 
-## Exemple
+- **Identifiant ChessEvent** et **Mot de passe ChessEvent** : ceux de votre compte sur la plateforme ;
+- **Évènement ChessEvent** : l'identifiant de l'évènement sur la plateforme, qui figure dans l'adresse de sa page.
 
-{% figure [caption: "Exemple d’événement sur la plateforme _ChessEvent_"] %}
-![Exemple d’événement sur la plateforme _ChessEvent_](/assets/images/chessevent/chessevent-example.jpg)
+{% figure [caption: "Un évènement sur la plateforme _ChessEvent_"] %}
+![Un évènement sur la plateforme _ChessEvent_](/assets/images/chessevent/chessevent-example.jpg)
 {% endfigure %}
 
-Pour ce tournoi, l’ID _ChessEvent_ se trouve dans l’URL de la page (ici `BRE_35_Bretagnejeunes2025`).
+Ici, l'identifiant de l'évènement est `BRE_35_Bretagnejeunes2025`, et celui de l'un de ses tournois `Tournoi U12`.
 
-Une fois la configuration effectuée, vous pouvez importer un tournoi via le bouton **Importer un tournoi** sur la page _Tournois_.
-Par défaut, le nom d’utilisateur, le mot de passe et l’événement _ChessEvent_ seront ceux que vous avez définis au niveau de l’_Événement_, mais vous pouvez les modifier si nécessaire.
-Il vous sera également demandé l’ID du tournoi (`Tournoi U12` dans l’exemple ci-dessus).
+---
 
-Cela créera un nouveau tournoi avec les joueur·euses de la plateforme _ChessEvent_.
+## Importer un tournoi {#importing-a-tournament}
 
-Une fois tous les tournois importés, l'option **Synchroniser avec ChessEvent** du menu _Actions_ de la page des tournois vous permet de mettre à jour vos tournois avec les dernières données de _ChessEvent_.
+Dans l'onglet **Tournois**, choisissez **Importer un tournoi** › **ChessEvent**. L'identifiant, le mot de passe et l'évènement sont ceux de l'évènement, indiqués comme _défini dans l'évènement_ : ne les remplissez que pour en utiliser d'autres pour ce tournoi. Donnez le **Tournoi ChessEvent**, le nom du tournoi sur la plateforme, comme `Tournoi U12`.
+
+Un nouveau tournoi est créé avec les joueur·euses inscrit·es sur _ChessEvent_, et leur pointage.
+
+---
+
+## Synchroniser les tournois {#synchronising-the-tournaments}
+
+**Transfert de données** › **ChessEvent**, dans le menu latéral de l'évènement, ouvre **Synchroniser les tournois avec ChessEvent**. Chaque tournoi a une ligne, avec son **Tournoi ChessEvent**, son **Statut** et la date de sa **Dernière synchronisation**.
 
 {: .warning }
-> :warning: Synchroniser un tournoi supprimera tous les joueur·euses existant·es et les remplacera par la nouvelle liste.
+> :warning: Synchroniser un tournoi **écrase toutes les données de ses joueur·euses** avec celles de _ChessEvent_ : les joueur·euses sont supprimé·es puis importé·es de nouveau. Les modifications faites aux joueur·euses dans _Sharly Chess_ sont perdues. Cochez **Je confirme avoir pris connaissance de l'avertissement** pour synchroniser.
+
+Le bouton d'une ligne synchronise ce tournoi, et **Synchroniser tous les tournois** tous les tournois. Une fois un tournoi commencé, il ne peut plus être synchronisé : son statut devient **Démarré**.
+
+| Statut | |
+|---|---|
+| **Jamais synchronisé** | Le tournoi n'a pas encore été synchronisé. |
+| **Succès** | La dernière synchronisation a réussi. |
+| **Non configuré**, **Erreur de configuration** | L'identifiant, le mot de passe, l'évènement ou le tournoi manque : survolez le statut pour savoir lequel. |
+| **Démarré** | Le tournoi a commencé : le plug-in ne le modifie plus. |
+| **Connexion échouée**, **Authentification échouée**, **Accès non-autorisé** | _ChessEvent_ n'a pas pu être joint, ou a refusé l'identifiant et le mot de passe. |
+| **Évènement introuvable**, **Tournoi introuvable** | L'identifiant de l'évènement ou le nom du tournoi n'est pas celui de la plateforme. |
+| **Erreur inattendue** | Autre chose s'est mal passé : les logs disent quoi. |
+
+{: .tip }
+> :point_right: Corrigez les données des joueur·euses sur _ChessEvent_ plutôt que dans _Sharly Chess_ jusqu'au début du tournoi : la synchronisation suivante effacerait les corrections faites dans _Sharly Chess_.
