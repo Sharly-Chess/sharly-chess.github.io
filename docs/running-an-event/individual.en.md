@@ -18,6 +18,7 @@ The pages here cover the individual-specific work:
   - **[Knock-out]({% link docs/running-an-event/knockout.en.md %})** — elimination brackets.
   - **[Keizer]({% link docs/running-an-event/keizer.en.md %})** — the ranking-value system for club events.
   - **[Prohibited pairings]({% link docs/running-an-event/prohibited-pairings.en.md %})** — players who must not meet.
+- **[Tie-breaks]({% link docs/running-an-event/tie-breaks.en.md %})** — rank the players level on points.
 - **[Check-in Process]({% link docs/running-an-event/check-in-process.en.md %})** — mark players present before pairing.
 - **[The Pairings tab]({% link docs/running-an-event/managing-pairings.en.md %})** — where the rounds are run.
   - **[Pairing a round]({% link docs/running-an-event/pairing-a-round.en.md %})** — pair, publish, unpair, all tournaments at once.
