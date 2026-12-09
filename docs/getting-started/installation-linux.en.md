@@ -114,9 +114,7 @@ You'll find _Sharly Chess_ in the start menu. Alternatively, from the terminal:
 flatpak run com.sharlychess.SharlyChess
 ```
 
-When run for the first time it will open your default web browser to display the _Sharly Chess_ interface with the opportunity to configure your preferences.
-
-On subsequent runs, _Sharly Chess_ will open the admin interface in your default web browser.
+The first time it runs, _Sharly Chess_ opens its window and asks you to confirm your settings (language, federation, date format and name format), then **Start Sharly Chess** (see [The application window]({% link docs/getting-started/accessing-ui.en.md %}#the-first-start)). Then, and on the next runs, **Open application (browser)** opens the web interface in your default browser.
 
 ---
 
@@ -162,17 +160,22 @@ flatpak pin --user --remove com.sharlychess.SharlyChess
 
 ## Data storage
 
-Application data is stored in an isolated directory, with a sub-folder per version:
+Application data is stored in the sandbox of the application, with a folder for each version:
 
 ```
 ~/.var/app/com.sharlychess.SharlyChess/data/
-└── sharly-chess-X.Y.Z/
-    ├── events/          # Tournaments (.sce) and configuration (.scc)
-    │   └── archives/    # Archived tournaments (.sca)
-    ├── logs/            # Activity log
-    ├── tmp/             # Temporary databases (FIDE, FFE, sessions)
-    └── custom/          # Custom files
+├── v5.3.5/
+│   ├── events/          # The events (.sce)
+│   ├── championships/   # The championships
+│   ├── logs/            # The log of the application
+│   └── tmp/             # Temporary files
+├── archives/            # The archived events
+├── custom/              # Your own files, such as place card templates
+├── data_sources/        # The player databases
+└── snapshots/           # The backups
 ```
+
+As on Windows and macOS, the events of the previous version are copied to the new version when it first starts (see [Updates]({% link docs/getting-started/installation.en.md %}#updates)).
 
 ---
 
