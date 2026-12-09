@@ -53,7 +53,7 @@ Avec une liste de résultats imprimée, le clavier est le moyen le plus rapide d
 | **Maj** + **←** / **→** | La ronde précédente ou suivante |
 | **Maj** + **↑** / **↓** | Le tournoi précédent ou suivant |
 
-Les chiffres du pavé numérique fonctionnent aussi. Les raccourcis sont rappelés dans l'infobulle de **Raccourcis clavier**, au-dessus des boutons. En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#corriger-la-ronde-précédente), un résultat modifié dans la ronde précédente est confirmé échiquier par échiquier.
+Les chiffres du pavé numérique fonctionnent aussi. Les raccourcis sont rappelés dans l'infobulle de **Raccourcis clavier**, au-dessus des boutons. Voir [Raccourcis clavier]({% link docs/getting-started/keyboard-shortcuts.fr.md %}) pour tous les autres. En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#corriger-la-ronde-précédente), un résultat modifié dans la ronde précédente est confirmé échiquier par échiquier.
 
 ---
 
