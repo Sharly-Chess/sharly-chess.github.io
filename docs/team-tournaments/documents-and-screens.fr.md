@@ -37,7 +37,7 @@ Les affichages à l'écran pour les événements par équipes sont :
 - **Pointage des équipes** — les équipes se marquent présentes pour la ronde.
 - **Matchs par équipes** — les appariements de la ronde affichés en blocs d'échiquiers
   équipe contre équipe. Comme tout écran d'appariements, il peut [accepter la saisie des
-  résultats]({% link docs/screens/single-screens.fr.md %}#accepting-input), échiquier par échiquier.
+  résultats]({% link docs/screens/screens.fr.md %}#accepting-input), échiquier par échiquier.
 - **Classement par équipes** — le classement des équipes en direct.
 
 {: .note }

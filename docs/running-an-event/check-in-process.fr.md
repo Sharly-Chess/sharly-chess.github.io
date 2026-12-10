@@ -73,7 +73,7 @@ Ouvrir et fermer le pointage, et pointer les joueur·euses, sont deux actions di
 
 ## Les écrans de pointage {#check-in-screens}
 
-Un écran de pointage liste les joueur·euses d'un ou plusieurs tournois. Pour que les joueur·euses puissent s'y pointer, créez un écran **Pointage** dans l'onglet **Affichage → Écrans**, avec **Les joueur·euses peuvent se pointer sur cet écran** activé (voir [Écrans]({% link docs/screens/single-screens.fr.md %}#accepting-input)). Plusieurs colonnes, ou une police plus petite, font tenir une longue liste de joueur·euses sur l'écran.
+Un écran de pointage liste les joueur·euses d'un ou plusieurs tournois. Pour que les joueur·euses puissent s'y pointer, créez un écran **Pointage** dans l'onglet **Affichage → Écrans**, avec **Les joueur·euses peuvent se pointer sur cet écran** activé (voir [Écrans]({% link docs/screens/screens.fr.md %}#accepting-input)). Plusieurs colonnes, ou une police plus petite, font tenir une longue liste de joueur·euses sur l'écran.
 
 ![Un écran de pointage](/assets/images/check-in/check-in-screen.fr.webp)
 

@@ -175,6 +175,6 @@ A snapshot of the tournament is taken before the change, and the change is writt
 
 ## In the ranking, documents and screens {#in-the-ranking-documents-and-screens}
 
-The ranking, the printed rankings and the cross-tables have a column for each criterion, headed by its acronym; hover over it to read the full name. On [ranking screens]({% link docs/screens/single-screens.en.md %}#columns-displayed) and documents, **First tie-break** and **Other tie-breaks** hide the tie-break columns to save room.
+The ranking, the printed rankings and the cross-tables have a column for each criterion, headed by its acronym; hover over it to read the full name. On [ranking screens]({% link docs/screens/screens.en.md %}#columns-displayed) and documents, **First tie-break** and **Other tie-breaks** hide the tie-break columns to save room.
 
 Some sites show fewer tie-breaks than _Sharly Chess_: _Chess-Results_ shows the first six, and the _FFE_ website those that _Papi_ knows. The tournament then shows a warning, but the order of the ranking stays the same.

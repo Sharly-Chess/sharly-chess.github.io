@@ -41,7 +41,7 @@ In _FIDE_ tournaments, it is mandatory to display a full list of players. This d
 Sharly Chess offers several ways to check players in before the start of a tournament. Arbiters can:
 
 - Manually check players in using the _Sharly Chess_ interface
-- Allow players to check themselves in via a [Screen]({% link docs/screens/single-screens.en.md %}) using a tablet or computer
+- Allow players to check themselves in via a [Screen]({% link docs/screens/screens.en.md %}) using a tablet or computer
 
 Alternatively, you can opt for a more traditional approach with a printed check-in list. It includes:
 

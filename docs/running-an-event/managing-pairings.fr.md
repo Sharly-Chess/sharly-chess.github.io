@@ -52,7 +52,7 @@ Quelques détails du tableau :
 
 ## Les mises à jour en direct {#live-updates}
 
-L'onglet suit ce qui se passe ailleurs sans être rechargé. Un résultat saisi sur un autre ordinateur, sur un téléphone ou sur un [écran de saisie des résultats]({% link docs/screens/single-screens.fr.md %}#accepting-input), et un pointage fait à l'accueil ou sur un écran de pointage, apparaissent aussitôt : les échiquiers dont le résultat change s'illuminent brièvement, et les joueur·euses qui se pointent passent d'une liste à l'autre. Une fois le dernier résultat de la ronde saisi, le bouton vers la ronde suivante apparaît.
+L'onglet suit ce qui se passe ailleurs sans être rechargé. Un résultat saisi sur un autre ordinateur, sur un téléphone ou sur un [écran de saisie des résultats]({% link docs/screens/screens.fr.md %}#accepting-input), et un pointage fait à l'accueil ou sur un écran de pointage, apparaissent aussitôt : les échiquiers dont le résultat change s'illuminent brièvement, et les joueur·euses qui se pointent passent d'une liste à l'autre. Une fois le dernier résultat de la ronde saisi, le bouton vers la ronde suivante apparaît.
 
 Rien ne bouge sous vos yeux : tant que vous tapez, choisissez dans une liste ou avez une fenêtre ouverte, la mise à jour attend que vous ayez terminé.
 
@@ -87,4 +87,4 @@ Une fois un tournoi terminé, son **Classement** est proposé à la fin de la li
 
 Le classement donne pour chaque joueur·euse son rang, son classement Elo, sa catégorie, son genre, sa fédération, ses points, ses départages et sa performance. Survolez l'icône à côté d'un nom pour voir les parties du·de la joueur·euse. Un·e joueur·euse qui a déclaré forfait définitif est signalé·e par **Forfait définitif**, et les joueur·euses retiré·es du classement, parce qu'ils ou elles n'ont pas joué la moitié de leurs parties (règle _FIDE_ 6.6), sont listé·es à part sous **Non classé·es**.
 
-Quand le tournoi utilise le [départage **Manuel**]({% link docs/running-an-event/tie-breaks.fr.md %}#the-manual-tie-break), les joueur·euses encore à égalité peuvent être déplacé·es à la souris pour fixer leur ordre, et **Réinitialiser le départage manuel** les remet en place. Le classement d'un tournoi en cours est donné par les [documents]({% link docs/documents/index.fr.md %}) et les [écrans de classement]({% link docs/screens/single-screens.fr.md %}).
+Quand le tournoi utilise le [départage **Manuel**]({% link docs/running-an-event/tie-breaks.fr.md %}#the-manual-tie-break), les joueur·euses encore à égalité peuvent être déplacé·es à la souris pour fixer leur ordre, et **Réinitialiser le départage manuel** les remet en place. Le classement d'un tournoi en cours est donné par les [documents]({% link docs/documents/index.fr.md %}) et les [écrans de classement]({% link docs/screens/screens.fr.md %}).

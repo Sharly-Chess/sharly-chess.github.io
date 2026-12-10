@@ -19,7 +19,7 @@ Tout se configure depuis l'entrée **Affichage** du menu latéral de l'évèneme
 {: .icon-list }
 > - <i class="bi-signpost-split"></i> **Guide** – un exemple interactif de la façon dont tout s'articule, avec l'[assistant de création]({% link docs/screens/setup-assistant.fr.md %}) et un bouton pour créer chaque type d'élément.
 > - <i class="bi-box-arrow-in-right"></i> **[Canaux]({% link docs/screens/display-controllers.fr.md %})** – facultatifs : des appareils dont vous changez le contenu depuis l'ordinateur de l'arbitre.
-> - <i class="bi-window"></i> **[Écrans]({% link docs/screens/single-screens.fr.md %})** – ce qui est affiché : appariements, résultats, classements, pointage, grille toutes-rondes ou image, sur une page ou sur plusieurs pages.
+> - <i class="bi-window"></i> **[Écrans]({% link docs/screens/screens.fr.md %})** – ce qui est affiché : appariements, résultats, classements, pointage, grille toutes-rondes ou image, sur une page ou sur plusieurs pages.
 > - <i class="bi-repeat"></i> **[Écrans rotatifs]({% link docs/screens/rotators.fr.md %})** – facultatifs : plusieurs écrans affichés à tour de rôle, automatiquement.
 > - <i class="bi-list-nested"></i> **[Menus]({% link docs/screens/menus.fr.md %})** – facultatifs : des écrans entre lesquels on navigue en touchant l'écran.
 > - <i class="bi-clock"></i> **[Chronomètres]({% link docs/screens/timers.fr.md %})** – facultatifs : des comptes à rebours affichés sur les écrans et les écrans rotatifs.

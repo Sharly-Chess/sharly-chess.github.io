@@ -76,7 +76,7 @@ Tant que le résultat tapé correspond à celui qui a été saisi, l'échiquier 
 
 ## Les résultats saisis par les joueur·euses {#results-entered-by-the-players}
 
-Plutôt que de saisir les résultats vous-même, vous pouvez laisser les joueur·euses saisir le leur sur une tablette ou un ordinateur dans la salle de jeu : tout écran d'appariements peut accepter la saisie des résultats (voir [Saisie sur l'écran]({% link docs/screens/single-screens.fr.md %}#accepting-input)). Cela fait gagner du temps à la table d'arbitrage et évite les erreurs, chacun·e vérifiant le résultat de sa propre partie.
+Plutôt que de saisir les résultats vous-même, vous pouvez laisser les joueur·euses saisir le leur sur une tablette ou un ordinateur dans la salle de jeu : tout écran d'appariements peut accepter la saisie des résultats (voir [Saisie sur l'écran]({% link docs/screens/screens.fr.md %}#accepting-input)). Cela fait gagner du temps à la table d'arbitrage et évite les erreurs, chacun·e vérifiant le résultat de sa propre partie.
 
 Les résultats saisis sur un écran, ou par un·e autre arbitre, apparaissent aussitôt dans votre onglet.
 

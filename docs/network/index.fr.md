@@ -61,7 +61,7 @@ Même dans ce cas, les appareils ne verront du contenu que si vous créez un **�
 
 {: .tip }
 > :point_right: Les Écrans publics sont visibles par tous les appareils du réseau.
-> Si un Écran [accepte la saisie]({% link docs/screens/single-screens.fr.md %}#accepting-input), les joueur·euses pourront l’utiliser pour **enregistrer leurs résultats ou confirmer leur présence**.
+> Si un Écran [accepte la saisie]({% link docs/screens/screens.fr.md %}#accepting-input), les joueur·euses pourront l’utiliser pour **enregistrer leurs résultats ou confirmer leur présence**.
 
 Un accès supplémentaire peut être donné aux membres du staff via des [Comptes]({% link docs/network/staff.fr.md %}).
 

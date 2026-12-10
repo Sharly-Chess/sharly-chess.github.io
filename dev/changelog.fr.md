@@ -42,12 +42,12 @@ separator: true
 - Un seul onglet [Affichage]({% link docs/screens/index.fr.md %}), avec un guide qui explique comment tout s'articule
 - Les pilotes d'afficheur sont renommés [canaux]({% link docs/screens/display-controllers.fr.md %}), et peuvent afficher tout écran, page, écran rotatif ou menu, pilotés depuis l'ordinateur de l'arbitre
 - Un [assistant de création]({% link docs/screens/setup-assistant.fr.md %}) qui crée les écrans, les menus et les canaux en une seule fois
-- Les écrans et les écrans multiples sont [réunis]({% link docs/screens/single-screens.fr.md %}#one-page-or-several-pages) : une page avec plusieurs tournois, ou un tournoi sur plusieurs pages
-- La [saisie des résultats]({% link docs/screens/single-screens.fr.md %}#accepting-input) devient une option des écrans d'appariements, y compris par ordre alphabétique, à la place des écrans de saisie
+- Les écrans et les écrans multiples sont [réunis]({% link docs/screens/screens.fr.md %}#one-page-or-several-pages) : une page avec plusieurs tournois, ou un tournoi sur plusieurs pages
+- La [saisie des résultats]({% link docs/screens/screens.fr.md %}#accepting-input) devient une option des écrans d'appariements, y compris par ordre alphabétique, à la place des écrans de saisie
 - Des [données fictives]({% link docs/screens/index.fr.md %}#fake-data) pour préparer les écrans avant la première ronde
-- Un écran de [grille toutes-rondes]({% link docs/screens/single-screens.fr.md %}#round-robin-grids)
+- Un écran de [grille toutes-rondes]({% link docs/screens/screens.fr.md %}#round-robin-grids)
 - Une seule [page Affichage]({% link docs/screens/index.fr.md %}#visitors) pour les visiteur·euses
-- Les écrans de classement peuvent [masquer des colonnes]({% link docs/screens/single-screens.fr.md %}#columns-displayed)
+- Les écrans de classement peuvent [masquer des colonnes]({% link docs/screens/screens.fr.md %}#columns-displayed)
 - Des [chronomètres]({% link docs/screens/timers.fr.md %}) plus simples, qui peuvent reprendre le calendrier d'un tournoi
 - Les écrans se mettent à jour en temps-réel sans délai, et gardent toujours leurs couleurs claires
 

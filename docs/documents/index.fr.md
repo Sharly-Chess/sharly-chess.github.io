@@ -42,7 +42,7 @@ Ce document inclut le nom, le classement, la catégorie d’âge, le genre, la f
 _Sharly Chess_ propose plusieurs façons de pointer les joueur·euses avant le début du tournoi. L’arbitre·e peut :
 
 - Pointer les joueur·euses manuellement dans l’interface de _Sharly Chess_
-- Permettre aux joueur·euses de s’auto-pointer via un [Écran]({% link docs/screens/single-screens.fr.md %}) sur tablette ou ordinateur
+- Permettre aux joueur·euses de s’auto-pointer via un [Écran]({% link docs/screens/screens.fr.md %}) sur tablette ou ordinateur
 
 Vous pouvez également utiliser une méthode plus traditionnelle avec une liste de pointage imprimée. Celle-ci inclut :
 

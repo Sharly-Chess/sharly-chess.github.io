@@ -175,6 +175,6 @@ Un instantané du tournoi est pris avant la modification, et la modification est
 
 ## Dans le classement, les documents et les écrans {#in-the-ranking-documents-and-screens}
 
-Le classement, les classements imprimés et les grilles américaines ont une colonne par critère, avec son acronyme en en-tête ; survolez-le pour lire le nom complet. Sur les [écrans de classement]({% link docs/screens/single-screens.fr.md %}#columns-displayed) et les documents, **Premier départage** et **Autres départages** masquent les colonnes des départages pour gagner de la place.
+Le classement, les classements imprimés et les grilles américaines ont une colonne par critère, avec son acronyme en en-tête ; survolez-le pour lire le nom complet. Sur les [écrans de classement]({% link docs/screens/screens.fr.md %}#columns-displayed) et les documents, **Premier départage** et **Autres départages** masquent les colonnes des départages pour gagner de la place.
 
 Certains sites affichent moins de départages que _Sharly Chess_ : _Chess-Results_ affiche les six premiers, et le site de la _FFE_ ceux que connaît _Papi_. Le tournoi affiche alors un avertissement, mais l'ordre du classement reste le même.

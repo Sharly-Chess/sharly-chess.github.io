@@ -73,7 +73,7 @@ Opening and closing the check-in, and checking players in, are two separate acti
 
 ## Check-in screens {#check-in-screens}
 
-A check-in screen lists the players of one or more tournaments. To let players check in on it, create a **Check-in** screen on the **Display → Screens** tab, with **Players can check in on this screen** turned on (see [Screens]({% link docs/screens/single-screens.en.md %}#accepting-input)). Several columns, or a smaller font, fit a long list of players on the screen.
+A check-in screen lists the players of one or more tournaments. To let players check in on it, create a **Check-in** screen on the **Display → Screens** tab, with **Players can check in on this screen** turned on (see [Screens]({% link docs/screens/screens.en.md %}#accepting-input)). Several columns, or a smaller font, fit a long list of players on the screen.
 
 ![A check-in screen](/assets/images/check-in/check-in-screen.en.webp)
 
