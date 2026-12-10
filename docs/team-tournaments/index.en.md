@@ -31,19 +31,35 @@ roster, their average rating and their affiliation.
 - **Fixed table**: the table number the team is always given, for a player with a
   disability for instance. Changing it renumbers only the rounds paired
   afterwards.
-- **Affiliation (club, league…)**: see below.
+- **Affiliation (club, league…)**: the club or the league the team belongs to (see [Affiliations](#affiliations)).
 - **Captain**: a player of the team, or a name typed in for a captain who does not
   play.
 
-- **Teams** belong to an event and are assigned to a tournament. Each team has a
-  name, an ordered **roster**, and an optional **captain** (a playing member or a
-  free-typed non-playing name).
-- Each team can carry an optional **affiliation** (club, league, …), used by
-  **Team Swiss** to avoid pairing teams from the same club or league against each
-  other.
-- A team's **line-up** for a round is, by default, the first _N_ players of the
-  roster (where _N_ is the number of boards); you can override it per round.
-- Teams **check in** as a unit before they can be paired.
+A team's **roster** is its ordered list of players. Its **line-up** for a round is
+the first players of the roster, one per board, unless you change it for that
+round; teams are **checked in** as a whole before they can be paired (see
+[Running team rounds]({% link docs/team-tournaments/running-team-rounds.en.md %})).
+
+### Affiliations {#affiliations}
+
+The affiliation of a team is the club, the league or the school it represents.
+It is shown on the Teams tab, can be searched there, and is used by **Team Swiss**
+to keep apart the teams of the same affiliation (see
+[Team pairing systems]({% link docs/team-tournaments/pairing-systems.en.md %}#team-swiss)).
+
+Rather than typing it team by team, **Set affiliations**, at the top of the Teams
+tab, sets the affiliation of every team of the event from its players:
+
+- **Club of the players**: the club of the players;
+- **League**, with the [FFE plugin]({% link docs/plugins/france/ffe.en.md %}): the
+  league of the players;
+- **School**, with the [French schools plugin]({% link docs/plugins/france/french-schools.en.md %}):
+  the school of the players.
+
+A team gets an affiliation only when all its players share the same value: a team
+with no players, a player without a club, or players from two clubs leave the
+team unchanged. A message says how many teams were set, and how many were left
+unchanged; the change is written in the [journal]({% link docs/running-an-event/journal.en.md %}).
 
 ---
 

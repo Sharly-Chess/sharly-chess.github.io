@@ -61,6 +61,8 @@ For [team events]({% link docs/team-tournaments/index.en.md %}), the _FFE_ plugi
 - **FFE Women championship (N1F / N2F)** — the same 4-board format and 5-player roster, but with no Elo cap; instead the roster must consist of women players only (a warning if not).
 - **Mixed Cup** (_Coupe de la Parité_) — each match fields **2 men and 2 women**; the roster holds up to 6 players (max 3 of each), with the team's Elo capped at 8000.
 
+The league of the players can also be set as the [affiliation of their team]({% link docs/team-tournaments/index.en.md %}#affiliations), with **Set affiliations** › **League** on the **Teams** tab.
+
 ### Loubatière pairing sheet
 
 When a team tournament uses the **Jean-Claude Loubatière Cup** rule set, the plugin adds the **Loubatière pairing sheet** document — one page per team, laid out as the FFE's _fiche d'appariement_ for the arbiter to fill in.

@@ -24,7 +24,7 @@ aggregate of its individual boards.
 
 ---
 
-## Team Swiss
+## Team Swiss {#team-swiss}
 
 Teams are paired round by round according to their current standings, the same
 way individual Swiss works. It handles any number of teams and is the usual
@@ -33,7 +33,7 @@ choice when there are more teams than rounds.
 - With an **odd number of teams**, one team receives a **pairing-allocated bye**
   (PAB) each round.
 - It is the only team system that honours **affiliation protection**: teams that
-  share an affiliation (club, league, …) are kept apart where possible. See
+  share an [affiliation]({% link docs/team-tournaments/index.en.md %}#affiliations) (club, league, …) are kept apart where possible. See
   **[Prohibited pairings]({% link docs/running-an-event/prohibited-pairings.en.md %})**.
 
 _Variation:_ Standard.
