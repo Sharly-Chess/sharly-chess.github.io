@@ -5,7 +5,7 @@ permalink: /importer-des-tournois/
 page_id: importing-tournaments
 parent: Gérer les tournois
 grand_parent: Gérer un événement
-nav_order: 10
+nav_order: 40
 ---
 
 # Importer et exporter des tournois

@@ -17,7 +17,7 @@ _Sharly Chess_ calls those slices **periods**. You mark the round each one start
 
 ## Splitting a tournament
 
-The **Split for FIDE (max 30 days)** switch sits under the dates of the [tournament form]({% link docs/running-an-event/managing-tournaments.en.md %}), and appears only once those dates span more than 30 days.
+The **Split for FIDE (max 30 days)** switch sits under the dates of the [tournament form]({% link docs/running-an-event/creating-a-tournament.en.md %}), and appears only once those dates span more than 30 days.
 
 With it on, the **Schedule** section shows one card per period, giving its rounds, its dates and its length. Each round carries the controls that move the boundaries:
 

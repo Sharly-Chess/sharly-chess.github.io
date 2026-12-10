@@ -5,7 +5,7 @@ permalink: /importing-players/
 page_id: importing-players
 parent: Managing Players
 grand_parent: Running an Event
-nav_order: 10
+nav_order: 40
 ---
 
 # Importing and exporting players
@@ -95,7 +95,7 @@ A file of players is only as good as the data typed into it: names spelt differe
 - **Player data from:** a data source compares the players with that source, **using their identifiers**: the _FIDE_ database by `fide_id`, a national database by `national_id`. It corrects the name, the title, the gender, the federation, the club… of the players it finds.
 - **Player ratings** checks their ratings against the lists (see [Ratings]({% link docs/running-an-event/ratings.en.md %}#checking-the-ratings-against-the-lists)).
 
-The differences found are listed for you to accept or reject before anything is changed (see [Updating Players from the Latest Databases]({% link docs/running-an-event/managing-players.en.md %}#updating-players-from-the-latest-databases)). This works only for the players whose identifier is in the file: include the `fide_id` or `national_id` column whenever you can.
+The differences found are listed for you to accept or reject before anything is changed (see [Updating Players from the Latest Databases]({% link docs/running-an-event/updating-players.en.md %})). This works only for the players whose identifier is in the file: include the `fide_id` or `national_id` column whenever you can.
 
 ---
 

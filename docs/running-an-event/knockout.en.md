@@ -23,7 +23,7 @@ standing wins the tournament. It is available for both **individual** and
 | **Double elimination — two-game matches** | Two games, colours reversed | Two lost matches |
 
 The knock-out is chosen as the **pairing system** on the tournament form (see
-[Managing Tournaments]({% link docs/running-an-event/managing-tournaments.en.md %})),
+[Creating a tournament]({% link docs/running-an-event/creating-a-tournament.en.md %})),
 and the variation as the **pairing variation**.
 
 ---

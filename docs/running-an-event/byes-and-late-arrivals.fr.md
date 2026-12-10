@@ -19,7 +19,7 @@ Les joueur·euses ne jouent pas toutes et tous chaque ronde : certain·es demand
 | Dans _Sharly Chess_ | Points | Quand |
 |---|---|---|
 | **Forfait** (bye à zéro point) | 0 | Le·la joueur·euse n'est pas apparié·e à cette ronde, par exemple parce qu'il ou elle est absent·e. |
-| **Bye** (bye à un demi-point) | ½ | Le·la joueur·euse a demandé à ne pas être apparié·e à cette ronde. Le tournoi fixe combien un·e joueur·euse peut en prendre, et à quelles rondes (voir [Gérer les tournois]({% link docs/running-an-event/managing-tournaments.fr.md %})). |
+| **Bye** (bye à un demi-point) | ½ | Le·la joueur·euse a demandé à ne pas être apparié·e à cette ronde. Le tournoi fixe combien un·e joueur·euse peut en prendre, et à quelles rondes (voir [Créer un tournoi]({% link docs/running-an-event/creating-a-tournament.fr.md %})). |
 | **Exempt** (bye attribué par l'appariement) | Fixé par le tournoi, en général 1 | Donné par l'appariement au·à la joueur·euse restant quand le nombre de joueur·euses à apparier est impair. On ne peut l'être qu'une seule fois. |
 | **Bye point entier** | 1 | Il n'est plus recommandé par la _FIDE_, et ne se donne que depuis l'historique du·de la joueur·euse. |
 

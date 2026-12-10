@@ -5,7 +5,7 @@ permalink: /importing-tournaments/
 page_id: importing-tournaments
 parent: Managing Tournaments
 grand_parent: Running an Event
-nav_order: 10
+nav_order: 40
 ---
 
 # Importing and exporting tournaments

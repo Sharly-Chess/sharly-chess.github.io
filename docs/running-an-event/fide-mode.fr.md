@@ -21,7 +21,7 @@ Les tournois **suisses par équipes** n'ont pas de mode FIDE, mais conservent le
 
 ## Activer ou quitter le mode FIDE
 
-Le mode FIDE est un interrupteur de la section **Appariements** du [formulaire du tournoi]({% link docs/running-an-event/managing-tournaments.fr.md %}).
+Le mode FIDE est un interrupteur de la section **Appariements** du [formulaire du tournoi]({% link docs/running-an-event/creating-a-tournament.fr.md %}).
 
 - **Avant l'appariement de la première ronde**, vous pouvez l'activer ou le désactiver librement.
 - **Une fois la première ronde appariée**, le désactiver demande une double confirmation, et c'est **définitif** : le tournoi ne pourra plus revenir en mode FIDE. Le TRF indique la ronde à laquelle le mode FIDE a été quitté, à partir de laquelle les données du tournoi ne sont plus fiables.
