@@ -20,7 +20,7 @@ Cette page présente les fonctionnalités de _Sharly Chess_, suite complète de 
 - **Formats de tournoi** — Suisse, Toutes-Rondes, système coupe, Suisse par équipes, Toutes-Rondes par équipes, coupe par équipes, ainsi que les tables fixes (Molter) et les variantes Scheveningen. Voir [Gérer les tournois]({% link docs/running-an-event/managing-tournaments.fr.md %}).
 - **Classements** — par tournoi : cadence (Standard / Rapide / Blitz) et récupération du classement : les classements recherchés, dans l’ordre, chacun désigné par sa liste, sa sorte (_FIDE_ ou national) et sa cadence ; la provenance de chaque classement est affichée, et une vérification compare les classements des joueur·euses avec les dernières listes. Voir [Classements]({% link docs/running-an-event/ratings.fr.md %}).
 - **Programmation des rondes** — dates et heures par ronde.
-- **Ajustements manuels de points** — bonus ou pénalités par joueur·euse et par équipe, chacun avec un motif, pris en compte dans les classements, les départages et l'export TRF.
+- **Ajustements manuels de points** — bonus ou pénalités par joueur·euse et par équipe, chacun avec un motif, pris en compte dans les classements, les départages et l'export TRF. Voir [Points de bonus et de pénalité]({% link docs/running-an-event/bonus-and-penalty-points.fr.md %}).
 - **Byes** — byes à zéro, demi ou un point, exemption, limitation du nombre de byes, et règle « pas de bye lors des N dernières rondes ».
 - **Pointage** — marquez les joueur·euses (ou les équipes) présent·es, absent·es ou parti·es ; possibilité de les laisser pointer en autonomie. Voir [Processus de pointage]({% link docs/running-an-event/check-in-process.fr.md %}).
 - **Enregistrement des coups illégaux** — avec un plafond configurable par partie.

@@ -20,7 +20,7 @@ This page presents the features of _Sharly Chess_, a complete chess competition 
 - **Tournament formats** — Swiss, round robin, knock-out, team Swiss, team round robin, team knock-out, plus fixed-table (Molter) and Scheveningen variations. See [Managing Tournaments]({% link docs/running-an-event/managing-tournaments.en.md %}).
 - **Ratings** — per tournament: cadence (Standard / Rapid / Blitz) and the rating retrieval: the ratings looked for, in order, each named by its list, its kind (_FIDE_ or national) and its cadence; the provenance of each rating is shown, and a consistency check compares the players' ratings with the latest lists. See [Ratings]({% link docs/running-an-event/ratings.en.md %}).
 - **Round scheduling** — per-round dates and times.
-- **Manual point adjustments** — per-player and per-team bonuses or penalties, each with a reason, folded into standings, tie-breaks and the TRF export.
+- **Manual point adjustments** — per-player and per-team bonuses or penalties, each with a reason, folded into standings, tie-breaks and the TRF export. See [Bonus and penalty points]({% link docs/running-an-event/bonus-and-penalty-points.en.md %}).
 - **Byes** — zero / half / full-point byes, pairing-allocated byes, a maximum-byes cap, and a "no byes in the last N rounds" rule.
 - **Check-in** — mark players (or teams) present, absent or withdrawn; optionally let them check themselves in. See [Check-in Process]({% link docs/running-an-event/check-in-process.en.md %}).
 - **Illegal-move recording** — with a configurable per-game cap.

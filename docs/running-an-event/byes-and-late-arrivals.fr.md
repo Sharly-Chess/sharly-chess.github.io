@@ -91,9 +91,7 @@ Pour modifier une ronde déjà appariée, revenez à cette ronde dans l'onglet A
 
 ### Les points de bonus et de pénalité {#bonus-and-penalty-points}
 
-Le bouton **+/-** d'une ronde ouvre les **Points de bonus/pénalité** du·de la joueur·euse pour cette ronde : un nombre de **Points**, positif ou négatif, et un **Motif**.
-
-Ces points comptent pour le classement du tournoi et sont utilisés par l'appariement. Ils ne changent pas les résultats des parties, qui sont transmis à la _FIDE_ tels qu'ils ont été joués.
+Le bouton <i class=\"bi-plus-slash-minus\"></i> d'une ronde donne au·à la joueur·euse des points de bonus ou de pénalité pour cette ronde : voir [Points de bonus et de pénalité]({% link docs/running-an-event/bonus-and-penalty-points.fr.md %}).
 
 ---
 

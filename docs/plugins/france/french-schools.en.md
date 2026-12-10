@@ -49,7 +49,7 @@ The plugin adds the **French School Championship** rule set for the team phases 
 
 The rule set also sets the game points of an exempt team (5–0 on 8 boards, 3–0 on 4), and the rating counted for the pupils without one when the teams are numbered: 799 for primary schools, 999 for middle schools, 1199 for high schools. Its tie-breaks start with the match points, then **Wins by board order**.
 
-The penalties the arbiter decides, such as a missing team shirt, are entered as [bonus and penalty points]({% link docs/running-an-event/managing-pairings.en.md %}) of the round.
+The penalties the arbiter decides, such as a missing team shirt, are entered as [bonus and penalty points]({% link docs/running-an-event/bonus-and-penalty-points.en.md %}) of the round.
 
 ### Wins by board order {#wins-by-board-order}
 

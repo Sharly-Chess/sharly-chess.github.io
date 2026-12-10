@@ -53,7 +53,7 @@ Ces estimations suivent la catégorie du·de la joueur·euse : elles changent a
 
 Les champs **Non classé·es** de l'événement et des tournois sont désactivés ; leur info-bulle rappelle ces règles. La [vérification des classements]({% link docs/running-an-event/ratings.fr.md %}#vérifier-les-classements-avec-les-listes) propose l'estimation de la liste aux joueur·euses qui ne l'ont pas encore. Voir [Classements]({% link docs/running-an-event/ratings.fr.md %}) pour l'affichage des classements.
 
-## Compétitions par équipes
+## Compétitions par équipes {#team-competitions}
 
 Pour les [événements par équipes]({% link docs/team-tournaments/index.fr.md %}), le plug-in _FFE_ ajoute des jeux de règles pour les compétitions officielles françaises par équipes. En sélectionner un sur un tournoi par équipes applique ses règles de composition et de décompte :
 
@@ -61,7 +61,7 @@ Pour les [événements par équipes]({% link docs/team-tournaments/index.fr.md %
 - **Championnat féminin (N1F / N2F)** — même format à 4 échiquiers et liste de 5 joueuses, mais sans plafond Elo ; en revanche la liste doit être composée uniquement de joueuses (avertissement sinon).
 - **Coupe de la Parité** — chaque match aligne **2 hommes et 2 femmes** ; la liste compte jusqu'à 6 joueur·euses (3 de chaque au maximum), avec un Elo d'équipe plafonné à 8000.
 
-La ligue des joueur·euses peut aussi devenir l'[affiliation de leur équipe]({% link docs/team-tournaments/index.fr.md %}#affiliations), avec **Définir les affiliations** › **Ligue** dans l'onglet **Équipes**.
+La ligue des joueur·euses peut aussi devenir l'[affiliation de leur équipe]({% link docs/team-tournaments/index.fr.md %}#affiliations), avec **Définir les affiliations** › **Ligue** dans l'onglet **Équipes**. Les jeux de règles retirent aussi des points de partie pour les échiquiers forfaits : voir [Les points fixés par le jeu de règles]({% link docs/running-an-event/bonus-and-penalty-points.fr.md %}#points-set-by-the-rule-set).
 
 ### Fiche d'appariement Loubatière
 
