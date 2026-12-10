@@ -3,15 +3,15 @@ layout: page
 title: Pairing systems
 permalink: /individual-pairing-systems/
 page_id: individual-pairing-systems
-parent: Individual events
-nav_order: 400
+parent: Rules and rankings
+nav_order: 100
 ---
 
 # Individual pairing systems
 
 An individual tournament uses one of four pairing systems, chosen on the
 tournament form (see [Creating a tournament]({% link docs/running-an-event/creating-a-tournament.en.md %})).
-Each pairs **players** against each other.
+Each pairs **players** against each other. Team tournaments have their own systems: see [Team pairing systems]({% link docs/team-tournaments/pairing-systems.en.md %}).
 
 | System | Best for | How it pairs |
 |---|---|---|

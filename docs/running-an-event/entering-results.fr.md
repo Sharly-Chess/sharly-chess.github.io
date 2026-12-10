@@ -4,7 +4,7 @@ title: Saisir les résultats
 permalink: /saisir-les-resultats/
 page_id: entering-results
 parent: L'onglet Appariements
-grand_parent: Événements individuels
+grand_parent: Gérer un événement
 nav_order: 20
 ---
 

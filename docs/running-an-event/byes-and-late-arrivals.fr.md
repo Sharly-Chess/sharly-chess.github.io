@@ -4,7 +4,7 @@ title: Byes, absences et retards
 permalink: /byes-absences-et-retards/
 page_id: byes-and-late-arrivals
 parent: L'onglet Appariements
-grand_parent: Événements individuels
+grand_parent: Gérer un événement
 nav_order: 30
 ---
 

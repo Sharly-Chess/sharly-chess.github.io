@@ -3,15 +3,15 @@ layout: page
 title: Tie-breaks
 permalink: /tie-breaks/
 page_id: tie-breaks
-parent: Individual events
-nav_order: 420
+parent: Rules and rankings
+nav_order: 200
 ---
 
 # Tie-breaks
 
-Tie-breaks rank the players who finish on the same number of points. _Sharly Chess_ computes them as described in the _FIDE_ tie-break regulations (C.07), including the handling of byes, forfeits and withdrawals, and shows them in the ranking, on the documents and on the screens.
+Tie-breaks rank the players, or the teams, who finish on the same score. _Sharly Chess_ computes them as described in the _FIDE_ tie-break regulations (C.07), including the handling of byes, forfeits and withdrawals, and shows them in the ranking, on the documents and on the screens.
 
-This page covers individual tournaments. Team tournaments have their own tie-breaks: see [Team scoring and tie-breaks]({% link docs/team-tournaments/scoring-tie-breaks.en.md %}).
+The tie-breaks of a team tournament are set in the same window; the [Team tie-breaks](#team-tie-breaks) section lists those specific to teams.
 
 {: .warning }
 > :warning: Set the tie-breaks before the tournament starts: the _FIDE_ regulations require them to be published beforehand. A new tournament has the points as its only criterion, and _Sharly Chess_ reminds you of it when you pair the first round.
@@ -152,6 +152,48 @@ The tie-breaks computed with the rules in force until March 2026 are marked as l
 | **FIDE recommendation (2019)** (round-robin) | PTS, DE, WIN, SB, KS |
 
 Plugins can add their own sets, such as those of the French youth championships with the FFE plugin.
+
+---
+
+## Team tie-breaks {#team-tie-breaks}
+
+When teams are level on the primary score, _Sharly Chess_ applies the tie-breaks
+you have configured, in the order you set. Two families are available.
+
+**Team-specific tie-breaks:**
+
+- **Match points vs game points** — the secondary score (the one not used as
+  primary). Available only on systems that have match points.
+- **Extended Sonneborn-Berger** — a Sonneborn-Berger weighted by opponents'
+  scores, with four variants depending on whether match points or game points are
+  used for your own result and for the weighting.
+- **Scores + Schedule Strength (SSSC)** — combines a team's score with the
+  strength of its schedule.
+- **Extended Direct Encounter** — results between the tied teams.
+- **Board count** — for each board, the board number multiplied by the game
+  points scored on it, added up: the lower, the better. It rewards the points
+  scored on the top boards.
+- **Top board results** — the game points scored on board 1, then on board 2 if
+  still level, and so on down.
+- **Bottom board elimination** — the game points scored on all the boards,
+  then without the last board if still level, then without the last two, and so
+  on.
+
+The three board tie-breaks count the points scored on each board over the whole
+tournament, whoever played on it. They are the advancement tie-breaks of a
+[team knock-out]({% link docs/running-an-event/knockout.en.md %}), and can follow
+the Extended Direct Encounter in a Swiss or a round-robin, as the _FIDE_
+regulations describe.
+
+**Standard tie-breaks** — many of the individual tie-breaks can also be applied to
+teams: Buchholz (and its variants), Sonneborn-Berger, Koya, direct encounter,
+progressive scores, and others.
+
+{: .note }
+
+> :information_source: Which tie-breaks make sense depends on the system: those
+> that reference match points (such as _Match points vs game points_) are offered
+> only where match points exist — so not for Molter.
 
 ---
 

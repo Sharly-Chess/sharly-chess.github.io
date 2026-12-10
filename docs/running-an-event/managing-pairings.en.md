@@ -3,7 +3,7 @@ layout: page
 title: The Pairings tab
 permalink: /managing-pairings/
 page_id: managing-pairings
-parent: Individual events
+parent: Running an Event
 nav_order: 500
 ---
 
@@ -14,6 +14,9 @@ The **Pairings** tab is where a tournament is run, round after round: you pair t
 - **[Pairing a round]({% link docs/running-an-event/pairing-a-round.en.md %})**: generating, checking, publishing and unpairing the pairings, one tournament or all of them at once.
 - **[Entering results]({% link docs/running-an-event/entering-results.en.md %})**: the board window, the keyboard, adjourned games and corrections.
 - **[Byes, absences and late arrivals]({% link docs/running-an-event/byes-and-late-arrivals.en.md %})**: the players who are not paired as usual, the player's record, and bonus or penalty points.
+
+{: .note }
+> :information_source: In a team event, the tab shows the **matches** between the teams, each with its boards, rather than a list of games, except in a [Molter]({% link docs/team-tournaments/molter-tables.en.md %}) tournament, where the boards mix the players of several teams. See [Running team rounds]({% link docs/team-tournaments/running-team-rounds.en.md %}#pairings-and-the-match).
 
 ---
 

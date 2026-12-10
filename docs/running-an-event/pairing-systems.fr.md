@@ -3,15 +3,15 @@ layout: page
 title: Systèmes d'appariement
 permalink: /systemes-appariement-individuels/
 page_id: individual-pairing-systems
-parent: Événements individuels
-nav_order: 400
+parent: Règles et classements
+nav_order: 100
 ---
 
 # Systèmes d'appariement individuels
 
 Un tournoi individuel utilise l'un des quatre systèmes d'appariement, choisi sur le
 formulaire du tournoi (voir [Créer un tournoi]({% link docs/running-an-event/creating-a-tournament.fr.md %})).
-Chacun apparie des **joueur·euses** entre elles.
+Chacun apparie des **joueur·euses** entre elles. Les tournois par équipes ont leurs propres systèmes : voir [Systèmes d'appariement par équipes]({% link docs/team-tournaments/pairing-systems.fr.md %}).
 
 | Système | Idéal pour | Mode d'appariement |
 |---|---|---|

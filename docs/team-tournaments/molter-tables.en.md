@@ -4,6 +4,7 @@ title: Molter tables
 permalink: /molter-tables/
 page_id: molter-tables
 parent: Team events
+grand_parent: Running an Event
 nav_order: 300
 ---
 

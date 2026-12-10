@@ -4,7 +4,8 @@ title: Documents & screens
 permalink: /team-documents-screens/
 page_id: team-documents-screens
 parent: Team events
-nav_order: 500
+grand_parent: Running an Event
+nav_order: 400
 ---
 
 # Team documents & screens

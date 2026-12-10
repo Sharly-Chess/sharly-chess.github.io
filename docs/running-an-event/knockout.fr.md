@@ -4,7 +4,7 @@ title: Système coupe
 permalink: /systeme-coupe/
 page_id: knockout
 parent: Systèmes d'appariement
-grand_parent: Événements individuels
+grand_parent: Règles et classements
 nav_order: 20
 ---
 

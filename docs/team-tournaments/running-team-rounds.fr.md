@@ -4,7 +4,8 @@ title: Dérouler les rondes par équipes
 permalink: /derouler-rondes-equipes/
 page_id: running-team-rounds
 parent: Événements par équipes
-nav_order: 400
+grand_parent: Gérer un événement
+nav_order: 100
 ---
 
 # Dérouler les rondes par équipes
@@ -37,13 +38,13 @@ Choisissez la **Ronde**, puis faites glisser les joueur·euses entre les
 **Échiquiers** et le **Banc des remplaçant·es** : un échiquier laissé vide est un
 trou dans la composition. **Rétablir l'ordre** revient à l'ordre de la liste.
 
-## Pointage
+## Pointage {#check-in}
 
 Les équipes **pointent en tant qu'unité** avant de pouvoir être appariées : pointer
 une équipe la marque présente pour la ronde. Vous pouvez le faire depuis l'écran
 d'administration ou depuis un écran de pointage dédié sur un autre appareil.
 
-## Appariements et match
+## Appariements et match {#pairings-and-the-match}
 
 Générez les appariements de la ronde comme d'habitude. Un appariement d'équipes est
 un **match** : un ensemble d'échiquiers entre deux équipes (ou, en

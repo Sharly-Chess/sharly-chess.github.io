@@ -3,8 +3,8 @@ layout: page
 title: Tournaments over 30 days
 permalink: /rating-periods/
 page_id: rating-periods
-parent: Running an Event
-nav_order: 260
+parent: Rules and rankings
+nav_order: 500
 ---
 
 # Tournaments over 30 days

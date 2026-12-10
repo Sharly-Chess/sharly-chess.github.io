@@ -4,7 +4,8 @@ title: Running team rounds
 permalink: /running-team-rounds/
 page_id: running-team-rounds
 parent: Team events
-nav_order: 400
+grand_parent: Running an Event
+nav_order: 100
 ---
 
 # Running team rounds
@@ -36,13 +37,13 @@ Choose the **Round**, then drag the players between the **Boards** and the
 **Substitutes Bench**: a board left empty is a hole in the line-up. **Reset
 order** goes back to the order of the roster.
 
-## Check-in
+## Check-in {#check-in}
 
 Teams **check in as a unit** before they can be paired — checking in a team marks
 it present for the round. You can do this from the admin screen or from a
 dedicated check-in screen on another device.
 
-## Pairings and the match
+## Pairings and the match {#pairings-and-the-match}
 
 Generate the round's pairings as usual. A team pairing is a **match**: a set of
 boards between two teams (or, under [Molter]({% link docs/team-tournaments/molter-tables.en.md %}),

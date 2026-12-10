@@ -4,7 +4,7 @@ title: Accelerations
 permalink: /accelerations/
 page_id: accelerations
 parent: Pairing systems
-grand_parent: Individual events
+grand_parent: Rules and rankings
 nav_order: 10
 ---
 

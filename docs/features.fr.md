@@ -43,7 +43,7 @@ Cette page présente les fonctionnalités de _Sharly Chess_, suite complète de 
 
 Tous les départages _FIDE_ sont pris en charge, aussi bien pour les tournois individuels que par équipes — Buchholz et ses variantes, Sonneborn-Berger, Koya, confrontation directe, performances, et bien d'autres. Les modes d'écrêtage (aucun, Cut-1, Cut-2, Median-1, Median-2) et des ensembles recommandés prédéfinis (_Sharly Chess_ et _FIDE_) sont disponibles, et vous pouvez composer vos propres ensembles.
 
-Voir [Score et départages par équipes]({% link docs/team-tournaments/scoring-tie-breaks.fr.md %}) pour les spécificités par équipes.
+Voir [Les départages par équipes]({% link docs/running-an-event/tie-breaks.fr.md %}#team-tie-breaks) pour les spécificités par équipes.
 
 ## Championnats et Grand Prix
 

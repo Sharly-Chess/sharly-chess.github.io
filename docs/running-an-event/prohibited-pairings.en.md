@@ -4,7 +4,7 @@ title: Prohibited pairings
 permalink: /prohibited-pairings/
 page_id: prohibited-pairings
 parent: Pairing systems
-grand_parent: Individual events
+grand_parent: Rules and rankings
 nav_order: 40
 ---
 

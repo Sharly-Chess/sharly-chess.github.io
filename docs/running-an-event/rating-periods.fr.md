@@ -3,8 +3,8 @@ layout: page
 title: Tournois de plus de 30 jours
 permalink: /tournois-longs/
 page_id: rating-periods
-parent: Gérer un événement
-nav_order: 260
+parent: Règles et classements
+nav_order: 500
 ---
 
 # Tournois de plus de 30 jours

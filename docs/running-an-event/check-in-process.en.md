@@ -3,13 +3,13 @@ layout: page
 title: Check-in Process
 permalink: /check-ins/
 page_id: check-ins
-parent: Individual events
-nav_order: 450
+parent: Running an Event
+nav_order: 400
 ---
 
 # The Check-in Process
 
-The check-in tells _Sharly Chess_ which players are in the playing hall before a round is paired. When the round is paired, the players who have not checked in are not paired by surprise: _Sharly Chess_ asks what to do with each of them.
+The check-in tells _Sharly Chess_ which players are in the playing hall before a round is paired. When the round is paired, the players who have not checked in are not paired by surprise: _Sharly Chess_ asks what to do with each of them. In a team event, the teams are checked in as a whole (see [Running team rounds]({% link docs/team-tournaments/running-team-rounds.en.md %}#check-in)).
 
 Players can be checked in in several ways, which can be used together:
 

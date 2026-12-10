@@ -3,8 +3,8 @@ layout: page
 title: Classements
 permalink: /classements/
 page_id: ratings
-parent: Gérer un événement
-nav_order: 350
+parent: Règles et classements
+nav_order: 300
 ---
 
 # Classements

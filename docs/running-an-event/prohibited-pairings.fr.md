@@ -4,7 +4,7 @@ title: Protections d'appariement
 permalink: /protections-appariement/
 page_id: prohibited-pairings
 parent: Systèmes d'appariement
-grand_parent: Événements individuels
+grand_parent: Règles et classements
 nav_order: 40
 ---
 

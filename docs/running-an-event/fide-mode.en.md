@@ -3,8 +3,8 @@ layout: page
 title: FIDE mode
 permalink: /fide-mode/
 page_id: fide-mode
-parent: Running an Event
-nav_order: 250
+parent: Rules and rankings
+nav_order: 400
 ---
 
 # FIDE mode

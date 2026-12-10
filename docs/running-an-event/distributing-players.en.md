@@ -5,7 +5,7 @@ permalink: /distributing-players/
 page_id: distributing-players
 parent: Managing Tournaments
 grand_parent: Running an Event
-nav_order: 30
+nav_order: 50
 ---
 
 # Distributing players among tournaments
