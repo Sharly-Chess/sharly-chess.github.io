@@ -25,7 +25,7 @@ To create one yourself, click **Create a menu** on the **Display → Menus** tab
 
 - a **name**, _Menu_ to start with, then _Menu (2)_ and so on. If you clear it, the name is derived from what the menu holds;
 - the [channels]({% link docs/screens/display-controllers.en.md %}) it is **designed for**, which offer it first when choosing what they show;
-- a setting for its **paged screen submenus**: whether each [screen over several pages]({% link docs/screens/single-screens.en.md %}#paged-screens) appears as a single entry opening a dropdown of its pages, or has its pages listed directly in the bar. Left on **Automatic**, these screens appear as dropdowns when the menu holds more than one of them, and are expanded otherwise.
+- a setting for its **paged screen submenus**: whether each [screen over several pages]({% link docs/screens/screens.en.md %}#paged-screens) appears as a single entry opening a dropdown of its pages, or has its pages listed directly in the bar. Left on **Automatic**, these screens appear as dropdowns when the menu holds more than one of them, and are expanded otherwise.
 
 ---
 

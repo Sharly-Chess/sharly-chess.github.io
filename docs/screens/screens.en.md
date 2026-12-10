@@ -2,8 +2,8 @@
 layout: page
 title: Screens
 parent: Display
-permalink: /single-screens/
-page_id: single-screens
+permalink: /screens/
+page_id: screen-types
 nav_order: 200
 ---
 

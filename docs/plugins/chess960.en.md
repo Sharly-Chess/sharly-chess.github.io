@@ -25,6 +25,6 @@ On the **Display** › **Screens** tab, choose **Create a screen** › **Chess96
 - **Randomize** draws a number at random.
 - **See all Chess960 positions** opens the **All Chess960 positions** document, which lists every position with its number: print it to draw the position by hand, with dice or from a list.
 
-The other settings are those of every [screen]({% link docs/screens/single-screens.en.md %}). Until a number is given, the screen says that the position is not set yet.
+The other settings are those of every [screen]({% link docs/screens/screens.en.md %}). Until a number is given, the screen says that the position is not set yet.
 
 Before each round, edit the screen and give it the new number: the screens showing it are updated at once. Add the screen to a [rotator]({% link docs/screens/rotators.en.md %}) to show it in turn with the pairings.

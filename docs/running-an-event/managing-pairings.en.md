@@ -52,7 +52,7 @@ A few details of the table:
 
 ## Live updates
 
-The tab follows what happens elsewhere without being reloaded. A result entered on another computer, on a phone or on a [result entry screen]({% link docs/screens/single-screens.en.md %}#accepting-input), and a check-in made at the desk or on a check-in screen, appear at once: the boards whose result changes light up briefly, and the players who check in move between the lists. Once the last result of the round is in, the button to the next round appears.
+The tab follows what happens elsewhere without being reloaded. A result entered on another computer, on a phone or on a [result entry screen]({% link docs/screens/screens.en.md %}#accepting-input), and a check-in made at the desk or on a check-in screen, appear at once: the boards whose result changes light up briefly, and the players who check in move between the lists. Once the last result of the round is in, the button to the next round appears.
 
 Nothing changes under your feet: while you are typing, choosing in a list or have a window open, the update waits until you have finished.
 
@@ -87,4 +87,4 @@ Once a tournament is finished, its **Ranking** is offered at the end of the roun
 
 The ranking gives each player's rank, rating, category, gender, federation, points, tie-breaks and performance. Hover over the icon next to a name to see the player's games. A player who withdrew is marked **Withdrawn**, and the players dropped from the standings, because they did not play half of their games (_FIDE_ rule 6.6), are listed apart under **Not ranked**.
 
-When the tournament uses the [**Manual** tie-break]({% link docs/running-an-event/tie-breaks.en.md %}#the-manual-tie-break), the players who are still tied can be dragged into their order, and **Reset manual tie-break** puts them back. The ranking of a tournament that is still being played is given by the [documents]({% link docs/documents/index.en.md %}) and the [ranking screens]({% link docs/screens/single-screens.en.md %}).
+When the tournament uses the [**Manual** tie-break]({% link docs/running-an-event/tie-breaks.en.md %}#the-manual-tie-break), the players who are still tied can be dragged into their order, and **Reset manual tie-break** puts them back. The ranking of a tournament that is still being played is given by the [documents]({% link docs/documents/index.en.md %}) and the [ranking screens]({% link docs/screens/screens.en.md %}).

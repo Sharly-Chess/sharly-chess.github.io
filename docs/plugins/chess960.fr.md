@@ -25,6 +25,6 @@ Dans l'onglet **Affichage** › **Écrans**, choisissez **Créer un écran** ›
 - **Tirer au sort** tire un numéro au hasard.
 - **Voir toutes les positions Chess960** ouvre le document **Toutes les positions Chess960**, qui liste chaque position avec son numéro : imprimez-le pour tirer la position à la main, aux dés ou dans une liste.
 
-Les autres réglages sont ceux de tous les [écrans]({% link docs/screens/single-screens.fr.md %}). Tant qu'aucun numéro n'est donné, l'écran indique que la position n'est pas encore choisie.
+Les autres réglages sont ceux de tous les [écrans]({% link docs/screens/screens.fr.md %}). Tant qu'aucun numéro n'est donné, l'écran indique que la position n'est pas encore choisie.
 
 Avant chaque ronde, modifiez l'écran et donnez-lui le nouveau numéro : les écrans qui l'affichent sont mis à jour aussitôt. Ajoutez l'écran à un [écran rotatif]({% link docs/screens/rotators.fr.md %}) pour l'afficher en alternance avec les appariements.

@@ -19,7 +19,7 @@ Everything is set up from the **Display** entry of the event's side menu. While 
 {: .icon-list }
 > - <i class="bi-signpost-split"></i> **Guide** – an interactive example of how it all fits together, with the [setup assistant]({% link docs/screens/setup-assistant.en.md %}) and a button to create each kind of item.
 > - <i class="bi-box-arrow-in-right"></i> **[Channels]({% link docs/screens/display-controllers.en.md %})** – optional: devices whose content you change from the arbiter's computer.
-> - <i class="bi-window"></i> **[Screens]({% link docs/screens/single-screens.en.md %})** – what is shown: pairings, results, rankings, check-in, a round-robin grid or an image, on one page or over several pages.
+> - <i class="bi-window"></i> **[Screens]({% link docs/screens/screens.en.md %})** – what is shown: pairings, results, rankings, check-in, a round-robin grid or an image, on one page or over several pages.
 > - <i class="bi-repeat"></i> **[Rotators]({% link docs/screens/rotators.en.md %})** – optional: several screens shown in turn, automatically.
 > - <i class="bi-list-nested"></i> **[Menus]({% link docs/screens/menus.en.md %})** – optional: screens that people tap between.
 > - <i class="bi-clock"></i> **[Timers]({% link docs/screens/timers.en.md %})** – optional: countdowns shown on the screens and rotators.

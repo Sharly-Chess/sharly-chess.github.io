@@ -25,7 +25,7 @@ Pour en créer un vous-même, cliquez sur **Créer un menu** dans l'onglet **Aff
 
 - un **nom**, d'abord _Menu_, puis _Menu (2)_ et ainsi de suite. Si vous l'effacez, le nom est déduit du contenu du menu ;
 - les [canaux]({% link docs/screens/display-controllers.fr.md %}) pour lesquels il est **conçu**, qui le proposent en premier quand vous choisissez ce qu'ils affichent ;
-- un réglage pour ses **sous-menus des écrans paginés** : chaque [écran sur plusieurs pages]({% link docs/screens/single-screens.fr.md %}#paged-screens) apparaît soit comme une seule entrée ouvrant un menu déroulant de ses pages, soit avec ses pages listées directement dans la barre. En mode **Automatique**, ces écrans apparaissent en menus déroulants quand le menu en contient plusieurs, et sont dépliés sinon.
+- un réglage pour ses **sous-menus des écrans paginés** : chaque [écran sur plusieurs pages]({% link docs/screens/screens.fr.md %}#paged-screens) apparaît soit comme une seule entrée ouvrant un menu déroulant de ses pages, soit avec ses pages listées directement dans la barre. En mode **Automatique**, ces écrans apparaissent en menus déroulants quand le menu en contient plusieurs, et sont dépliés sinon.
 
 ---
 

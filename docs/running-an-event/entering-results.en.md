@@ -77,7 +77,7 @@ As long as the result you type matches the one entered, the next board is select
 
 ## Results entered by the players
 
-Instead of entering the results yourself, you can let the players enter their own on a tablet or a computer in the playing hall: any pairings screen can be set to accept results (see [Accepting input]({% link docs/screens/single-screens.en.md %}#accepting-input)). This saves time at the arbiters' table and avoids errors, as each player checks the result of their own game.
+Instead of entering the results yourself, you can let the players enter their own on a tablet or a computer in the playing hall: any pairings screen can be set to accept results (see [Accepting input]({% link docs/screens/screens.en.md %}#accepting-input)). This saves time at the arbiters' table and avoids errors, as each player checks the result of their own game.
 
 The results entered on a screen, or by another arbiter, appear on your tab at once.
 

@@ -2,8 +2,8 @@
 layout: page
 title: Écrans
 parent: Affichage
-permalink: /ecrans-simples/
-page_id: single-screens
+permalink: /screens/
+page_id: screen-types
 nav_order: 200
 ---
 

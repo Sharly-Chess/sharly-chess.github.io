@@ -1,7 +1,7 @@
 ---
 layout: help-redirect
-permalink: /screens/
-help_url: /display/
+permalink: /single-screens/
+help_url: /screens/
 search_exclude: true
 nav_exclude: true
 ---
