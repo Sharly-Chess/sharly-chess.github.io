@@ -4,7 +4,7 @@ title: Byes, absences and late arrivals
 permalink: /byes-and-late-arrivals/
 page_id: byes-and-late-arrivals
 parent: The Pairings tab
-grand_parent: Individual events
+grand_parent: Running an Event
 nav_order: 30
 ---
 

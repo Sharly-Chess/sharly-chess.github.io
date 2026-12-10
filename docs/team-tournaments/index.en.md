@@ -4,7 +4,7 @@ title: Team events
 permalink: /team-tournaments/
 page_id: team-tournaments
 parent: Running an Event
-nav_order: 500
+nav_order: 600
 ---
 
 # Team events
@@ -49,7 +49,7 @@ roster, their average rating and their affiliation.
 
 ## Pairing systems
 
-Five systems pair teams; pick the one that fits your format:
+Five systems pair teams; pick the one that fits your format (see [Team pairing systems]({% link docs/team-tournaments/pairing-systems.en.md %})):
 
 - **Team Swiss** — pairs whole teams by standings each round; best for larger
   fields. Supports byes and keeping related teams apart.
@@ -81,7 +81,7 @@ Team results aggregate across the boards:
 You choose the **primary score** for the standings. Ties are broken by the
 tie-breaks you configure — these may include the secondary score and a mix of
 **team** tie-breaks and standard ones (Buchholz, Sonneborn-Berger, direct
-encounter, …).
+encounter, …). See [Team scoring]({% link docs/team-tournaments/scoring-tie-breaks.en.md %}) and [Team tie-breaks]({% link docs/running-an-event/tie-breaks.en.md %}#team-tie-breaks).
 
 ---
 

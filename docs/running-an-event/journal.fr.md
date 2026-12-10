@@ -4,7 +4,7 @@ title: Journal
 permalink: /journal/
 page_id: journal
 parent: Gérer un événement
-nav_order: 160
+nav_order: 700
 ---
 
 # Journal

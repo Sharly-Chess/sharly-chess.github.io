@@ -3,8 +3,8 @@ layout: page
 title: Ratings
 permalink: /ratings/
 page_id: ratings
-parent: Running an Event
-nav_order: 350
+parent: Rules and rankings
+nav_order: 300
 ---
 
 # Ratings

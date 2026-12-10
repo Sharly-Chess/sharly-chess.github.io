@@ -4,7 +4,7 @@ title: Pairing a round
 permalink: /pairing-a-round/
 page_id: pairing-a-round
 parent: The Pairings tab
-grand_parent: Individual events
+grand_parent: Running an Event
 nav_order: 10
 ---
 

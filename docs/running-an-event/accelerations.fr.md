@@ -4,7 +4,7 @@ title: Accélérations
 permalink: /appariements-acceleres/
 page_id: accelerations
 parent: Systèmes d'appariement
-grand_parent: Événements individuels
+grand_parent: Règles et classements
 nav_order: 10
 ---
 

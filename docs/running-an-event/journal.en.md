@@ -4,7 +4,7 @@ title: Journal
 permalink: /journal/
 page_id: journal
 parent: Running an Event
-nav_order: 160
+nav_order: 700
 ---
 
 # Journal

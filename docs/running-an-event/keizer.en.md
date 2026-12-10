@@ -4,7 +4,7 @@ title: Keizer
 permalink: /keizer/
 page_id: keizer
 parent: Pairing systems
-grand_parent: Individual events
+grand_parent: Rules and rankings
 nav_order: 30
 ---
 

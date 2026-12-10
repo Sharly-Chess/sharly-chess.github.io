@@ -43,7 +43,7 @@ This page presents the features of _Sharly Chess_, a complete chess competition 
 
 Every _FIDE_ tie-break is supported, for both individual and team tournaments — Buchholz and its variants, Sonneborn-Berger, Koya, direct encounter, performance ratings, and many more. Cutters (No Cut, Cut-1, Cut-2, Median-1, Median-2) and predefined recommended sets (_Sharly Chess_ and _FIDE_) are available, and you can build your own sets.
 
-See [Team scoring & tie-breaks]({% link docs/team-tournaments/scoring-tie-breaks.en.md %}) for the team specifics.
+See [Team tie-breaks]({% link docs/running-an-event/tie-breaks.en.md %}#team-tie-breaks) for the team specifics.
 
 ## Championships & Circuits
 

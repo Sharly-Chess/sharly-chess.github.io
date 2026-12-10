@@ -5,7 +5,7 @@ permalink: /distributing-players/
 page_id: distributing-players
 parent: Gérer les tournois
 grand_parent: Gérer un événement
-nav_order: 30
+nav_order: 50
 ---
 
 # Répartir les joueur·euses dans les tournois

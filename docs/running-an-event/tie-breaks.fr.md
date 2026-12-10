@@ -3,15 +3,15 @@ layout: page
 title: Départages
 permalink: /departages/
 page_id: tie-breaks
-parent: Événements individuels
-nav_order: 420
+parent: Règles et classements
+nav_order: 200
 ---
 
 # Départages
 
-Les départages classent les joueur·euses qui terminent avec le même nombre de points. _Sharly Chess_ les calcule comme le décrit le règlement des départages de la _FIDE_ (C.07), y compris le traitement des byes, des forfaits et des abandons, et les affiche dans le classement, sur les documents et sur les écrans.
+Les départages classent les joueur·euses, ou les équipes, qui terminent avec le même score. _Sharly Chess_ les calcule comme le décrit le règlement des départages de la _FIDE_ (C.07), y compris le traitement des byes, des forfaits et des abandons, et les affiche dans le classement, sur les documents et sur les écrans.
 
-Cette page concerne les tournois individuels. Les tournois par équipes ont leurs propres départages : voir [Score et départages par équipes]({% link docs/team-tournaments/scoring-tie-breaks.fr.md %}).
+Les départages d'un tournoi par équipes se règlent dans la même fenêtre ; la section [Les départages par équipes](#team-tie-breaks) liste ceux qui sont propres aux équipes.
 
 {: .warning }
 > :warning: Définissez les départages avant le début du tournoi : le règlement _FIDE_ impose qu'ils soient publiés à l'avance. Un nouveau tournoi n'a que les points comme critère, et _Sharly Chess_ vous le rappelle au moment d'apparier la première ronde.
@@ -152,6 +152,48 @@ Les départages calculés selon les règles en vigueur jusqu'en mars 2026 sont s
 | **Recommendation FIDE (2019)** (toutes-rondes) | PTS, DE, WIN, SB, KS |
 
 Les plugins peuvent ajouter leurs propres ensembles, comme ceux des championnats de France jeunes avec le plugin FFE.
+
+---
+
+## Les départages par équipes {#team-tie-breaks}
+
+À égalité de score principal, _Sharly Chess_ applique les départages que vous avez
+configurés, dans l'ordre choisi. Deux familles sont disponibles.
+
+**Départages spécifiques aux équipes :**
+
+- **Points de match vs points de partie** — le score secondaire (celui qui n'est
+  pas principal). Disponible uniquement sur les systèmes ayant des points de match.
+- **Sonneborn‑Berger étendu** — un Sonneborn‑Berger pondéré par les scores des
+  adversaires, en quatre variantes selon que l'on utilise les points de match ou de
+  partie pour son propre résultat et pour la pondération.
+- **Scores + force du calendrier (SSSC)** — combine le score d'une équipe et la
+  force de son calendrier.
+- **Confrontation directe étendue** — les résultats entre les équipes à égalité.
+- **Nombre d'échiquiers** — pour chaque échiquier, son numéro multiplié par les
+  points de partie qui y ont été marqués, le tout additionné : plus c'est bas,
+  mieux c'est. Il récompense les points marqués sur les premiers échiquiers.
+- **Résultats des premiers échiquiers** — les points de partie marqués à
+  l'échiquier 1, puis à l'échiquier 2 en cas d'égalité, et ainsi de suite.
+- **Élimination du dernier échiquier** — les points de partie marqués sur tous
+  les échiquiers, puis sans le dernier en cas d'égalité, puis sans les deux
+  derniers, et ainsi de suite.
+
+Ces trois départages comptent les points marqués à chaque échiquier sur tout le
+tournoi, quel que soit le·la joueur·euse qui y a joué. Ce sont les départages de
+qualification d'une [coupe par équipes]({% link docs/running-an-event/knockout.fr.md %}),
+et ils peuvent suivre la confrontation directe étendue dans un suisse ou un
+toutes‑rondes, comme le prévoient les règlements _FIDE_.
+
+**Départages standards** — beaucoup des départages individuels s'appliquent aussi
+aux équipes : Buchholz (et ses variantes), Sonneborn‑Berger, Koya, confrontation
+directe, scores progressifs, et d'autres.
+
+{: .note }
+
+> :information_source: Les départages pertinents dépendent du système : ceux qui
+> font référence aux points de match (comme _Points de match vs points de partie_)
+> ne sont proposés que là où les points de match existent — donc pas pour le Molter.
 
 ---
 

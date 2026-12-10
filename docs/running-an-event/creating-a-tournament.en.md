@@ -62,7 +62,7 @@ _Team events only_ (see [Team events]({% link docs/team-tournaments/index.en.md 
 
 | **Players per team match** | Required. The number of boards in each team match. |
 | **Maximum roster size** | The largest number of players a team may have on its roster, at least the number of players per team match. Leave blank for no limit. |
-| **Primary score** | The score the ranking is based on: match points or game points (see [Scoring and tie-breaks]({% link docs/team-tournaments/scoring-tie-breaks.en.md %})). |
+| **Primary score** | The score the ranking is based on: match points or game points (see [Team scoring]({% link docs/team-tournaments/scoring-tie-breaks.en.md %})). |
 | **Colour pattern** | _Systems that use one._ The colour of the first team on each board. |
 | **Use game points for colour allocation** | _Systems with colour preferences._ When two teams have the same score, the one with the better secondary score has its colour preference applied first. |
 | **Colour rule** | _Systems with colour preferences._ Type A uses simple White/Black preferences, while type B distinguishes between strong and mild preferences. |

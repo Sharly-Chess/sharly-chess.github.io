@@ -62,7 +62,7 @@ _Évènements par équipes uniquement_ (voir [Événements par équipes]({% link
 
 | **Joueur·euses par match d'équipe** | Obligatoire. Le nombre d’échiquiers de chaque match d’équipe. |
 | **Taille maximum de l'effectif** | Le plus grand nombre de joueur·euses qu’une équipe peut avoir dans son effectif, au moins égal au nombre de joueur·euses par match d’équipe. Laisser vide pour ne pas fixer de limite. |
-| **Score principal** | Le score sur lequel se fonde le classement : points de match ou points de partie (voir [Décompte & départages par équipes]({% link docs/team-tournaments/scoring-tie-breaks.fr.md %})). |
+| **Score principal** | Le score sur lequel se fonde le classement : points de match ou points de partie (voir [Décompte par équipes]({% link docs/team-tournaments/scoring-tie-breaks.fr.md %})). |
 | **Motif des couleurs** | _Systèmes qui en utilisent un._ La couleur de la première équipe sur chaque échiquier. |
 | **Utiliser les points de parties pour l'attribution des couleurs** | _Systèmes avec préférences de couleur._ Lorsque deux équipes ont le même score, celle qui a le meilleur score secondaire voit sa préférence de couleur appliquée en premier. |
 | **Règle des couleurs** | _Systèmes avec préférences de couleur._ Le type A utilise de simples préférences Blancs/Noirs, tandis que le type B distingue les préférences fortes et faibles. |

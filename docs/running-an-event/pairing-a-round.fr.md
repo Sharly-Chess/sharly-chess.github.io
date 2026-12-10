@@ -4,7 +4,7 @@ title: Apparier une ronde
 permalink: /apparier-une-ronde/
 page_id: pairing-a-round
 parent: L'onglet Appariements
-grand_parent: Événements individuels
+grand_parent: Gérer un événement
 nav_order: 10
 ---
 

@@ -3,13 +3,13 @@ layout: page
 title: Le processus de pointage
 permalink: /pointage/
 page_id: check-ins
-parent: Événements individuels
-nav_order: 450
+parent: Gérer un événement
+nav_order: 400
 ---
 
 # Le processus de pointage
 
-Le pointage indique à _Sharly Chess_ quels joueur·euses sont dans la salle avant l'appariement d'une ronde. Au moment de l'appariement, les joueur·euses qui ne se sont pas pointé·es ne sont pas apparié·es par surprise : _Sharly Chess_ demande quoi faire de chacun·e.
+Le pointage indique à _Sharly Chess_ quels joueur·euses sont dans la salle avant l'appariement d'une ronde. Au moment de l'appariement, les joueur·euses qui ne se sont pas pointé·es ne sont pas apparié·es par surprise : _Sharly Chess_ demande quoi faire de chacun·e. Dans un évènement par équipes, ce sont les équipes qui sont pointées (voir [Dérouler les rondes par équipes]({% link docs/team-tournaments/running-team-rounds.fr.md %}#check-in)).
 
 Les joueur·euses peuvent être pointé·es de plusieurs façons, utilisables ensemble :
 

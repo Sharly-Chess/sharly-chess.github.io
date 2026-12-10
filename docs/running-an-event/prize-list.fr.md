@@ -3,13 +3,13 @@ layout: page
 title: Prix
 permalink: /liste-des-prix/
 page_id: prize-list
-parent: Événements individuels
+parent: Règles et classements
 nav_order: 600
 ---
 
 # Prix
 
-L'onglet **Prix** contient la dotation de chaque tournoi, et calcule à partir du classement qui gagne quoi, à tout moment du tournoi : avant la dernière ronde, pour voir qui est en course, et après, pour remettre les prix.
+L'onglet **Prix** contient la dotation de chaque tournoi, et calcule à partir du classement qui gagne quoi, à tout moment du tournoi : avant la dernière ronde, pour voir qui est en course, et après, pour remettre les prix. Les prix concernent les évènements individuels : les évènements par équipes n'en ont pas.
 
 La mise en place des prix d'un tournoi se fait en quatre étapes :
 

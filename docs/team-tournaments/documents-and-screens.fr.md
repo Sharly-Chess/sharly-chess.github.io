@@ -4,7 +4,8 @@ title: Documents & écrans
 permalink: /documents-ecrans-equipes/
 page_id: team-documents-screens
 parent: Événements par équipes
-nav_order: 500
+grand_parent: Gérer un événement
+nav_order: 400
 ---
 
 # Documents & écrans par équipes

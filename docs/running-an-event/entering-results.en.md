@@ -4,7 +4,7 @@ title: Entering results
 permalink: /entering-results/
 page_id: entering-results
 parent: The Pairings tab
-grand_parent: Individual events
+grand_parent: Running an Event
 nav_order: 20
 ---
 

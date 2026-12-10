@@ -4,7 +4,7 @@ title: Keizer
 permalink: /keizer-fr/
 page_id: keizer
 parent: Systèmes d'appariement
-grand_parent: Événements individuels
+grand_parent: Règles et classements
 nav_order: 30
 ---
 

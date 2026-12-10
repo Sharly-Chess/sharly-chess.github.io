@@ -3,7 +3,7 @@ layout: page
 title: L'onglet Appariements
 permalink: /gerer-les-appariements/
 page_id: managing-pairings
-parent: Événements individuels
+parent: Gérer un événement
 nav_order: 500
 ---
 
@@ -14,6 +14,9 @@ L'onglet **Appariements** est celui où se joue un tournoi, ronde après ronde :
 - **[Apparier une ronde]({% link docs/running-an-event/pairing-a-round.fr.md %})** : générer, vérifier, publier et désapparier les appariements, d'un tournoi ou de tous à la fois.
 - **[Saisir les résultats]({% link docs/running-an-event/entering-results.fr.md %})** : la fenêtre de l'échiquier, le clavier, les parties ajournées et les corrections.
 - **[Byes, absences et retards]({% link docs/running-an-event/byes-and-late-arrivals.fr.md %})** : les joueur·euses qui ne sont pas apparié·es comme les autres, l'historique d'un·e joueur·euse et les points de bonus ou de pénalité.
+
+{: .note }
+> :information_source: Dans un évènement par équipes, l'onglet affiche les **matchs** entre les équipes, chacun avec ses échiquiers, plutôt qu'une liste de parties, sauf dans un tournoi [Molter]({% link docs/team-tournaments/molter-tables.fr.md %}), où les échiquiers mêlent les joueur·euses de plusieurs équipes. Voir [Dérouler les rondes par équipes]({% link docs/team-tournaments/running-team-rounds.fr.md %}#pairings-and-the-match).
 
 ---
 

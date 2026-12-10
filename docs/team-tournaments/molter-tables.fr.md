@@ -4,6 +4,7 @@ title: Tableaux Molter
 permalink: /tableaux-molter/
 page_id: molter-tables
 parent: Événements par équipes
+grand_parent: Gérer un événement
 nav_order: 300
 ---
 

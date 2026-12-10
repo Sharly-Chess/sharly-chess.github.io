@@ -4,7 +4,7 @@ title: Événements par équipes
 permalink: /tournois-par-equipes/
 page_id: team-tournaments
 parent: Gérer un événement
-nav_order: 500
+nav_order: 600
 ---
 
 # Événements par équipes
@@ -53,7 +53,7 @@ formulaire :
 ## Systèmes d'appariement
 
 Cinq systèmes apparient les équipes ; choisissez celui qui convient à votre
-format :
+format (voir [Systèmes d'appariement par équipes]({% link docs/team-tournaments/pairing-systems.fr.md %})) :
 
 - **Suisse par équipes** — apparie des équipes entières selon le classement à
   chaque ronde ; idéal pour les grands plateaux. Gère les exempts et la protection
@@ -87,7 +87,7 @@ Les résultats d'équipe s'agrègent sur les échiquiers :
 Vous choisissez le **score principal** pour le classement. Les égalités sont
 tranchées par les départages que vous configurez — ceux‑ci peuvent inclure le
 score secondaire ainsi qu'un mélange de départages **par équipes** et de départages
-standards (Buchholz, Sonneborn‑Berger, confrontation directe…).
+standards (Buchholz, Sonneborn‑Berger, confrontation directe…). Voir [Décompte par équipes]({% link docs/team-tournaments/scoring-tie-breaks.fr.md %}) et [Les départages par équipes]({% link docs/running-an-event/tie-breaks.fr.md %}#team-tie-breaks).
 
 ---
 

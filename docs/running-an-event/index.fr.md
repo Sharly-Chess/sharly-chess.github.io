@@ -4,40 +4,22 @@ title: Gérer un événement
 permalink: /gerer-un-evenement/
 page_id: running-an-event
 nav_order: 200
+has_toc: false
 ---
 
 # Gérer un événement
 
-## Vue d’ensemble
+Un **évènement** dans _Sharly Chess_ contient un ou plusieurs **tournois** : les sections d'un open, un rapide et un blitz le même week-end, les rondes d'un championnat… Chaque évènement est soit un **évènement individuel**, où les joueur·euses sont apparié·es et classé·es une par une, soit un **évènement par équipes**, où ce sont les équipes qui le sont : vous le choisissez en le créant.
 
-Un **Événement** dans _Sharly Chess_ regroupe un ou plusieurs **Tournois** — souvent organisés par tranches de classement, mais vous êtes libre d’organiser l’événement comme vous le souhaitez.
+Le travail est le même dans les deux cas, des inscriptions au rapport final :
 
-Tout événement est soit un **événement individuel**, soit un **événement par équipes** — vous le choisissez à la création, et un événement est l’un ou l’autre, jamais les deux :
+1. [Créez l'évènement]({% link docs/running-an-event/creating-an-event.fr.md %}), bien avant qu'il commence.
+2. [Ajoutez ses tournois]({% link docs/running-an-event/managing-tournaments.fr.md %}), avec leur système d'appariement et leurs [départages]({% link docs/running-an-event/tie-breaks.fr.md %}).
+3. [Inscrivez les joueur·euses]({% link docs/running-an-event/managing-players.fr.md %}) au fil des inscriptions, depuis la base _FIDE_, une base nationale ou un fichier.
+4. Le jour venu, [pointez-les]({% link docs/running-an-event/check-in-process.fr.md %}) à leur arrivée, à l'accueil ou par elles·eux-mêmes sur une tablette.
+5. [Appariez les rondes et saisissez les résultats]({% link docs/running-an-event/managing-pairings.fr.md %}) dans l'onglet Appariements, et affichez-les sur des [écrans]({% link docs/screens/index.fr.md %}) ou imprimez-les en [documents]({% link docs/documents/index.fr.md %}). Les joueur·euses peuvent saisir leurs propres résultats.
+6. À la fin, remettez les [prix]({% link docs/running-an-event/prize-list.fr.md %}) et envoyez les résultats à la _FIDE_ ou à votre fédération, en [fichier TRF]({% link docs/running-an-event/importing-tournaments.fr.md %}) ou par un [plug-in]({% link docs/plugins/index.fr.md %}) fédéral.
 
-- **[Événements individuels]({% link docs/running-an-event/individual.fr.md %})** — les joueur·euses concourent et sont classé·es individuellement.
-- **[Événements par équipes]({% link docs/team-tournaments/index.fr.md %})** — les joueur·euses concourent en équipes ; les équipes sont appariées et classées.
+[Événements par équipes]({% link docs/team-tournaments/index.fr.md %}) décrit ce qui est propre aux équipes : les compositions, les matchs, les points de match et de partie. Le [Journal]({% link docs/running-an-event/journal.fr.md %}) consigne ce qui se passe pendant l'évènement, et les [Sauvegardes]({% link docs/running-an-event/backups.fr.md %}) en gardent une copie.
 
-Le déroulé général ci‑dessous est le même pour les deux ; les deux branches ci‑dessus couvrent ce qui est propre à chacun.
-
-Il est conseillé de créer l’événement bien en amont, et d’ajouter les joueur·euses au fur et à mesure des inscriptions.
-_Sharly Chess_ permet d’importer facilement des joueur·euses depuis la base _FIDE_, ou depuis d’autres sources selon les plug-ins activés.
-Une fois ajouté·es, les joueur·euses peuvent être déplacé·es d’un tournoi à un autre en quelques clics.
-
-Le jour de l’événement, vous pouvez utiliser _Sharly Chess_ pour pointer les joueur·euses — ou, dans un événement par équipes, les équipes — à leur arrivée.
-Vous pouvez également installer des tablettes ou ordinateurs pour leur permettre de s’enregistrer en autonomie.
-
-Une fois tout le monde présent, vous pouvez générer les appariements et lancer les tournois.
-Les appariements peuvent être imprimés ou affichés via un vidéoprojecteur si vous en avez un à disposition.
-
-Au fur et à mesure de la ronde, vous pouvez entrer les résultats manuellement — ou laisser les joueur·euses saisir leurs résultats via une tablette ou un ordinateur.
-Si les résultats sont projetés sur un écran, chacun·e peut facilement vérifier que son résultat a été correctement enregistré.
-Cela fait gagner du temps à l’arbitre et limite les erreurs de saisie.
-
-Après chaque ronde, vous pouvez générer le classement ou la grille américaine, à afficher sur écran ou imprimer sur papier selon votre configuration.
-
-En fin de tournoi, _Sharly Chess_ permet de générer un fichier TRF des résultats — le format standard reconnu par la _FIDE_.
-
-{: .note }
-
-> :information_source: Les plug-ins fédération peuvent offrir la possibilité de mettre à jour directement vers un site web approprié.
-> Par exemple, pour les tournois français, le plug-in _FFE_ peut automatiquement convertir votre tournoi en fichier Papi et et l’envoyer sur le site de la Fédération Française des Échecs.
+Les règles que suivent les tournois, des systèmes d'appariement aux départages, aux classements et aux prix, sont décrites dans [Règles et classements]({% link docs/rules/index.fr.md %}).

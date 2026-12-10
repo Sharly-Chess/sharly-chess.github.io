@@ -1,10 +1,11 @@
 ---
 layout: page
-title: Systèmes d'appariement
+title: Systèmes d'appariement par équipes
 permalink: /systemes-appariement-equipes/
 page_id: team-pairing-systems
-parent: Événements par équipes
-nav_order: 100
+parent: Systèmes d'appariement
+grand_parent: Règles et classements
+nav_order: 50
 ---
 
 # Systèmes d'appariement par équipes

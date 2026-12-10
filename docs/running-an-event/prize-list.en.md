@@ -3,13 +3,13 @@ layout: page
 title: Prizes
 permalink: /prize-list/
 page_id: prize-list
-parent: Individual events
+parent: Rules and rankings
 nav_order: 600
 ---
 
 # Prizes
 
-The **Prizes** tab holds the prize fund of each tournament, and works out who wins what from the standings, at any time of the tournament: before the last round, to see who is in the running, and after it, to hand out the prizes.
+The **Prizes** tab holds the prize fund of each tournament, and works out who wins what from the standings, at any time of the tournament: before the last round, to see who is in the running, and after it, to hand out the prizes. Prizes are for individual events: team events have none.
 
 Setting up the prizes of a tournament takes four steps:
 

@@ -1,10 +1,11 @@
 ---
 layout: page
-title: Pairing systems
+title: Team pairing systems
 permalink: /team-pairing-systems/
 page_id: team-pairing-systems
-parent: Team events
-nav_order: 100
+parent: Pairing systems
+grand_parent: Rules and rankings
+nav_order: 50
 ---
 
 # Team pairing systems
