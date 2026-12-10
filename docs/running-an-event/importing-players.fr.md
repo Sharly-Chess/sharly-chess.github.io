@@ -5,7 +5,7 @@ permalink: /importer-des-joueureuses/
 page_id: importing-players
 parent: Gérer les joueur·euses
 grand_parent: Gérer un événement
-nav_order: 10
+nav_order: 40
 ---
 
 # Importer et exporter des joueur·euses
@@ -95,7 +95,7 @@ Un fichier de joueur·euses ne vaut que ce que valent les données qu'on y a tap
 - **Données des joueur·euses depuis :** une source de données compare les joueur·euses avec cette source, **à partir de leurs identifiants** : la base _FIDE_ par `fide_id`, une base nationale par `national_id`. Elle corrige le nom, le titre, le genre, la fédération, le club… des joueur·euses qu'elle trouve.
 - **Classements des joueur·euses** vérifie leurs classements avec les listes (voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#vérifier-les-classements-avec-les-listes)).
 
-Les différences trouvées sont listées pour que vous les acceptiez ou les refusiez avant toute modification (voir [Mettre à jour les joueur·euses depuis les bases récentes]({% link docs/running-an-event/managing-players.fr.md %}#updating-players-from-the-latest-databases)). Cela ne fonctionne que pour les joueur·euses dont l'identifiant est dans le fichier : ajoutez la colonne `fide_id` ou `national_id` chaque fois que possible.
+Les différences trouvées sont listées pour que vous les acceptiez ou les refusiez avant toute modification (voir [Mettre à jour les joueur·euses depuis les bases récentes]({% link docs/running-an-event/updating-players.fr.md %})). Cela ne fonctionne que pour les joueur·euses dont l'identifiant est dans le fichier : ajoutez la colonne `fide_id` ou `national_id` chaque fois que possible.
 
 ---
 

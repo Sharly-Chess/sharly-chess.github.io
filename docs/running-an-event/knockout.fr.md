@@ -24,7 +24,7 @@ nom **Coupe par équipes**), en quatre variantes :
 | **Double élimination — aller-retour** | Deux parties, couleurs inversées | Deux matchs perdus |
 
 Le système coupe se choisit comme **système d'appariement** sur le formulaire du
-tournoi (voir [Gérer les tournois]({% link docs/running-an-event/managing-tournaments.fr.md %})),
+tournoi (voir [Créer un tournoi]({% link docs/running-an-event/creating-a-tournament.fr.md %})),
 et la variante comme **variante d'appariement**.
 
 ---

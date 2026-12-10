@@ -19,7 +19,7 @@ Not every player plays every round: some ask for a bye, some do not turn up, som
 | Bye | Points | When |
 |---|---|---|
 | **Zero-point bye** | 0 | The player is not paired in this round, for instance because they are absent. |
-| **Half-point bye** | ½ | The player asked not to be paired in this round. The tournament sets how many a player may take, and in which rounds (see [Managing tournaments]({% link docs/running-an-event/managing-tournaments.en.md %})). |
+| **Half-point bye** | ½ | The player asked not to be paired in this round. The tournament sets how many a player may take, and in which rounds (see [Creating a tournament]({% link docs/running-an-event/creating-a-tournament.en.md %})). |
 | **Pairing-allocated bye** | Set by the tournament, usually 1 | Given by the pairing to the player left over when the number of players to pair is odd. A player can only ever receive one. |
 | **Full-point bye** | 1 | No longer recommended by _FIDE_. It can only be given from the player's record. |
 

@@ -10,7 +10,7 @@ nav_order: 400
 # Systèmes d'appariement individuels
 
 Un tournoi individuel utilise l'un des quatre systèmes d'appariement, choisi sur le
-formulaire du tournoi (voir [Gérer les tournois]({% link docs/running-an-event/managing-tournaments.fr.md %})).
+formulaire du tournoi (voir [Créer un tournoi]({% link docs/running-an-event/creating-a-tournament.fr.md %})).
 Chacun apparie des **joueur·euses** entre elles.
 
 | Système | Idéal pour | Mode d'appariement |

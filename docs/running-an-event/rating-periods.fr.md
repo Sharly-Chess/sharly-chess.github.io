@@ -17,7 +17,7 @@ _Sharly Chess_ appelle ces tranches des **périodes**. Vous cochez la ronde qui 
 
 ## Découper un tournoi
 
-Le bouton **Découper pour la FIDE (30 jours maximum)** se trouve sous les dates du [formulaire du tournoi]({% link docs/running-an-event/managing-tournaments.fr.md %}), et n'apparaît que lorsque ces dates s'étendent sur plus de 30 jours.
+Le bouton **Découper pour la FIDE (30 jours maximum)** se trouve sous les dates du [formulaire du tournoi]({% link docs/running-an-event/creating-a-tournament.fr.md %}), et n'apparaît que lorsque ces dates s'étendent sur plus de 30 jours.
 
 Une fois activé, la section **Calendrier** affiche une carte par période, avec ses rondes, ses dates et sa durée. Chaque ronde porte les boutons qui déplacent les limites :
 

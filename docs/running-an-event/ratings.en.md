@@ -9,7 +9,7 @@ nav_order: 350
 
 # Ratings
 
-Each tournament ranks its players on a **tournament rating**, the first rating the player holds among those set under **Rating retrieval** in the [tournament settings]({% link docs/running-an-event/managing-tournaments.en.md %}#ratings).
+Each tournament ranks its players on a **tournament rating**, the first rating the player holds among those set under **Rating retrieval** in the [tournament settings]({% link docs/running-an-event/creating-a-tournament.en.md %}#ratings).
 
 ## How a rating is chosen
 

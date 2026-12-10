@@ -9,7 +9,7 @@ nav_order: 350
 
 # Classements
 
-Chaque tournoi range ses joueur·euses selon un **classement du tournoi**, le premier classement que possède le·la joueur·euse parmi ceux définis sous **Récupération du classement** dans les [paramètres du tournoi]({% link docs/running-an-event/managing-tournaments.fr.md %}#classements).
+Chaque tournoi range ses joueur·euses selon un **classement du tournoi**, le premier classement que possède le·la joueur·euse parmi ceux définis sous **Récupération du classement** dans les [paramètres du tournoi]({% link docs/running-an-event/creating-a-tournament.fr.md %}#ratings).
 
 ## Choix du classement
 

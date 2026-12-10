@@ -21,7 +21,7 @@ FIDE mode is available for **Swiss** tournaments, and is on by default. Other pa
 
 ## Turning FIDE mode on or off
 
-FIDE mode is a switch in the **Pairings** section of the [tournament form]({% link docs/running-an-event/managing-tournaments.en.md %}).
+FIDE mode is a switch in the **Pairings** section of the [tournament form]({% link docs/running-an-event/creating-a-tournament.en.md %}).
 
 - **Before the first round is paired**, you can turn it on or off freely.
 - **Once the first round is paired**, turning it off takes a two-step confirmation, and is **final**: the tournament can never return to FIDE mode. The TRF records the round FIDE mode was left at, from which the data of the tournament can no longer be trusted.

@@ -10,7 +10,7 @@ nav_order: 400
 # Individual pairing systems
 
 An individual tournament uses one of four pairing systems, chosen on the
-tournament form (see [Managing Tournaments]({% link docs/running-an-event/managing-tournaments.en.md %})).
+tournament form (see [Creating a tournament]({% link docs/running-an-event/creating-a-tournament.en.md %})).
 Each pairs **players** against each other.
 
 | System | Best for | How it pairs |
