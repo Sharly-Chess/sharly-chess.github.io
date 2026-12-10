@@ -61,6 +61,8 @@ Pour les [événements par équipes]({% link docs/team-tournaments/index.fr.md %
 - **Championnat féminin (N1F / N2F)** — même format à 4 échiquiers et liste de 5 joueuses, mais sans plafond Elo ; en revanche la liste doit être composée uniquement de joueuses (avertissement sinon).
 - **Coupe de la Parité** — chaque match aligne **2 hommes et 2 femmes** ; la liste compte jusqu'à 6 joueur·euses (3 de chaque au maximum), avec un Elo d'équipe plafonné à 8000.
 
+La ligue des joueur·euses peut aussi devenir l'[affiliation de leur équipe]({% link docs/team-tournaments/index.fr.md %}#affiliations), avec **Définir les affiliations** › **Ligue** dans l'onglet **Équipes**.
+
 ### Fiche d'appariement Loubatière
 
 Lorsqu'un tournoi par équipes utilise le jeu de règles **Coupe Jean-Claude Loubatière**, le plug-in ajoute le document **fiche d'appariement Loubatière** — une page par équipe, présentée comme la _fiche d'appariement_ de la FFE, à remplir par l'arbitre.

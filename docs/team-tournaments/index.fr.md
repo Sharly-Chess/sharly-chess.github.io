@@ -33,20 +33,38 @@ formulaire :
 - **Table fixe** : le numéro de table toujours attribué à l'équipe, pour un·e
   joueur·euse en situation de handicap par exemple. Le modifier ne renumérote que
   les rondes appariées ensuite.
-- **Affiliation (club, ligue…)** : voir ci‑dessous.
+- **Affiliation (club, ligue…)** : le club ou la ligue que représente l'équipe (voir [Affiliations](#affiliations)).
 - **Capitaine** : un·e joueur·euse de l'équipe, ou le nom saisi d'un·e capitaine
   qui ne joue pas.
 
-- Les **équipes** appartiennent à un événement et sont affectées à un tournoi.
-  Chaque équipe a un nom, une **liste de joueur·euses** ordonnée et un·e
-  **capitaine** facultatif·ve (un membre joueur ou un nom non‑joueur libre).
-- Chaque équipe peut porter une **affiliation** facultative (club, ligue…),
-  utilisée par le **Suisse par équipes** pour éviter d'apparier entre elles les
-  équipes d'un même club ou d'une même ligue.
-- La **composition** d'une équipe pour une ronde est, par défaut, les _N_
-  premier·ères joueur·euses de la liste (où _N_ est le nombre d'échiquiers) ; vous
-  pouvez la modifier ronde par ronde.
-- Les équipes **pointent** en tant qu'unité avant de pouvoir être appariées.
+La **liste de joueur·euses** d'une équipe est ordonnée. Sa **composition** pour une
+ronde est formée des premier·ères joueur·euses de la liste, un·e par échiquier,
+sauf si vous la modifiez pour cette ronde ; les équipes sont **pointées** en
+bloc avant de pouvoir être appariées (voir
+[Dérouler les rondes par équipes]({% link docs/team-tournaments/running-team-rounds.fr.md %})).
+
+### Affiliations {#affiliations}
+
+L'affiliation d'une équipe est le club, la ligue ou l'établissement qu'elle
+représente. Elle est affichée dans l'onglet Équipes, où l'on peut la rechercher,
+et le **Suisse par équipes** l'utilise pour séparer les équipes de même
+affiliation (voir [Systèmes d'appariement par équipes]({% link docs/team-tournaments/pairing-systems.fr.md %}#team-swiss)).
+
+Plutôt que de la saisir équipe par équipe, **Définir les affiliations**, en haut
+de l'onglet Équipes, fixe l'affiliation de toutes les équipes de l'évènement à
+partir de leurs joueur·euses :
+
+- **Club des joueur·euses** : le club des joueur·euses ;
+- **Ligue**, avec le [plug-in FFE]({% link docs/plugins/france/ffe.fr.md %}) : la
+  ligue des joueur·euses ;
+- **Établissement**, avec le [plug-in Compétitions scolaires françaises]({% link docs/plugins/france/french-schools.fr.md %}) :
+  l'établissement des joueur·euses.
+
+Une équipe ne reçoit une affiliation que si tou·tes ses joueur·euses ont la même
+valeur : une équipe sans joueur·euse, un·e joueur·euse sans club, ou des
+joueur·euses de deux clubs laissent l'équipe inchangée. Un message indique combien
+d'équipes ont été modifiées, et combien sont restées inchangées ; la modification
+est consignée dans le [journal]({% link docs/running-an-event/journal.fr.md %}).
 
 ---
 

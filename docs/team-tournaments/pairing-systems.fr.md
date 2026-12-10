@@ -24,7 +24,7 @@ d'un match est l'agrégat de ses échiquiers individuels.
 
 ---
 
-## Suisse par équipes
+## Suisse par équipes {#team-swiss}
 
 Les équipes sont appariées ronde par ronde selon leur classement, comme un suisse
 individuel. Il gère n'importe quel nombre d'équipes et c'est le choix habituel
@@ -33,7 +33,7 @@ lorsqu'il y a plus d'équipes que de rondes.
 - Avec un **nombre impair d'équipes**, une équipe reçoit un **exempt d'appariement**
   (PAB) à chaque ronde.
 - C'est le seul système par équipes qui applique la **protection par affiliation** :
-  les équipes de même affiliation (club, ligue…) sont séparées dans la mesure du
+  les équipes de même [affiliation]({% link docs/team-tournaments/index.fr.md %}#affiliations) (club, ligue…) sont séparées dans la mesure du
   possible. Voir
   **[Protections d'appariement]({% link docs/running-an-event/prohibited-pairings.fr.md %})**.
 

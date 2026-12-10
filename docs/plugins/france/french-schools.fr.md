@@ -23,6 +23,7 @@ Lorsqu’il est activé pour un évènement, il :
 * Propose le tri **« Par établissement »** dans les documents
 * Fournit un **critère de prix** par établissement scolaire
 * Ajoute un document **Classement par établissement** pour lister les équipes d’établissement par ordre de classement
+* Donne l’établissement des joueur·euses comme [affiliation de leur équipe]({% link docs/team-tournaments/index.fr.md %}#affiliations), avec **Définir les affiliations** › **Établissement** dans l’onglet _Équipes_
 * Exporte l’établissement comme club lors de la génération des fichiers _Papi_
 * Crée les établissements lors de l'import depuis ChessEvent et _Papi_
 * Inclut l’établissement dans les exports vers le site web de la _FFE_

@@ -23,6 +23,7 @@ When enabled for an event, it:
 * Provides a **“Split by school”** option when generating documents
 * Provides a **prize criterion** by school
 * Provides **Schools by rank** document to list the school teams by rank
+* Sets the school of the players as the [affiliation of their team]({% link docs/team-tournaments/index.en.md %}#affiliations), with **Set affiliations** › **School** on the _Teams_ tab
 * Exports the school as the club when generating Papi files
 * Creates the schools when importing from ChessEvent and Papi
 * Includes the school in data sheet exports
