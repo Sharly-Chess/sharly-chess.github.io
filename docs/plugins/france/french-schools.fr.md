@@ -49,7 +49,7 @@ Le module ajoute le jeu de règles **Championnat de France scolaire** pour les p
 
 Le jeu de règles fixe aussi les points de partie d'une équipe exempte (5–0 sur 8 échiquiers, 3–0 sur 4), et l'Elo compté pour les élèves qui n'en ont pas lors de la numérotation des équipes : 799 pour les écoles, 999 pour les collèges, 1199 pour les lycées. Ses départages commencent par les points de match, puis **Gains par ordre d'échiquier**.
 
-Les pénalités que décide l'arbitre, comme un maillot d'équipe manquant, se saisissent en [points de bonus et de pénalité]({% link docs/running-an-event/managing-pairings.fr.md %}) de la ronde.
+Les pénalités que décide l'arbitre, comme un maillot d'équipe manquant, se saisissent en [points de bonus et de pénalité]({% link docs/running-an-event/bonus-and-penalty-points.fr.md %}) de la ronde.
 
 ### Gains par ordre d'échiquier {#wins-by-board-order}
 

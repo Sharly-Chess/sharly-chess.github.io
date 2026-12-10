@@ -18,6 +18,7 @@ How the players and the teams are paired, scored and ranked. These are set for e
   - [Prohibited pairings]({% link docs/running-an-event/prohibited-pairings.en.md %}): players or teams that must not meet.
   - [Team pairing systems]({% link docs/team-tournaments/pairing-systems.en.md %}): team Swiss, team round-robin, Scheveningen, team knock-out and Molter.
 - [Tie-breaks]({% link docs/running-an-event/tie-breaks.en.md %}): ranking the players or the teams level on points.
+- [Bonus and penalty points]({% link docs/running-an-event/bonus-and-penalty-points.en.md %}): points given or taken away by the arbiter, or by a rule set, in a round.
 - [Ratings]({% link docs/running-an-event/ratings.en.md %}): the rating each player is ranked on, and checking the ratings against the lists.
 - [FIDE mode]({% link docs/running-an-event/fide-mode.en.md %}): keeping a Swiss tournament within the _FIDE_ regulations.
 - [Tournaments over 30 days]({% link docs/running-an-event/rating-periods.en.md %}): reporting a long tournament to _FIDE_ over several rating periods.

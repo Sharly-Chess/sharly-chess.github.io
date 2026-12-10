@@ -89,11 +89,9 @@ The record gives, for each round, the player's score, result, colour, opponent, 
 
 To change a round already paired, go back to that round on the Pairings tab, and use the buttons next to the player's name.
 
-### Bonus and penalty points
+### Bonus and penalty points {#bonus-and-penalty-points}
 
-The **+/-** button of a round opens the **Bonus / penalty points** of the player for that round: a number of **Points**, positive or negative, and a **Reason**.
-
-These points count towards the standings and are used for the pairings. They do not change the results of the games, which are reported to _FIDE_ as they were played.
+The <i class=\"bi-plus-slash-minus\"></i> button of a round gives the player bonus or penalty points for that round: see [Bonus and penalty points]({% link docs/running-an-event/bonus-and-penalty-points.en.md %}).
 
 ---
 

@@ -53,7 +53,7 @@ These estimates follow the player's category: they change when the category does
 
 The **Unrated players** fields of the event and the tournaments are disabled; their tooltip recalls these rules. The [rating check]({% link docs/running-an-event/ratings.en.md %}#checking-the-ratings-against-the-lists) proposes the estimate of the list to the players who do not have it yet. See [Ratings]({% link docs/running-an-event/ratings.en.md %}) for how the ratings are shown.
 
-## Team competitions
+## Team competitions {#team-competitions}
 
 For [team events]({% link docs/team-tournaments/index.en.md %}), the _FFE_ plugin adds rule sets for the official French team competitions. Selecting one on a team tournament applies its roster rules and scoring:
 
@@ -61,7 +61,7 @@ For [team events]({% link docs/team-tournaments/index.en.md %}), the _FFE_ plugi
 - **FFE Women championship (N1F / N2F)** — the same 4-board format and 5-player roster, but with no Elo cap; instead the roster must consist of women players only (a warning if not).
 - **Mixed Cup** (_Coupe de la Parité_) — each match fields **2 men and 2 women**; the roster holds up to 6 players (max 3 of each), with the team's Elo capped at 8000.
 
-The league of the players can also be set as the [affiliation of their team]({% link docs/team-tournaments/index.en.md %}#affiliations), with **Set affiliations** › **League** on the **Teams** tab.
+The league of the players can also be set as the [affiliation of their team]({% link docs/team-tournaments/index.en.md %}#affiliations), with **Set affiliations** › **League** on the **Teams** tab. The rule sets also take game points away for forfeited boards: see [Points set by the rule set]({% link docs/running-an-event/bonus-and-penalty-points.en.md %}#points-set-by-the-rule-set).
 
 ### Loubatière pairing sheet
 
