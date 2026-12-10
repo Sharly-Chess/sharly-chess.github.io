@@ -49,7 +49,7 @@ Avant la première ronde, et avant la première ronde de chaque [période de cla
 
 ![Le rappel de mise à jour des classements](/assets/images/pairings/ratings-reminder.fr.webp){: .window}
 
-Voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#vérifier-les-classements-avec-les-listes).
+Voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#checking-the-ratings-against-the-lists).
 
 ### Les joueur·euses absent·es {#the-absent-players}
 

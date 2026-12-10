@@ -17,7 +17,7 @@ les pages filles pour le détail.
 
 ---
 
-## Mettre en place les équipes
+## Mettre en place les équipes {#setting-up-teams}
 
 L'onglet **Équipes** liste les équipes de chaque tournoi, avec leur pointage,
 leur liste de joueur·euses, leur Elo moyen et leur affiliation.

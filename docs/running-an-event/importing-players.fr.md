@@ -93,7 +93,7 @@ Un fichier de joueur·euses ne vaut que ce que valent les données qu'on y a tap
 ![Le menu Mettre à jour de l'onglet Joueur·euses](/assets/images/players-import/update-menu.fr.webp){: .window}
 
 - **Données des joueur·euses depuis :** une source de données compare les joueur·euses avec cette source, **à partir de leurs identifiants** : la base _FIDE_ par `fide_id`, une base nationale par `national_id`. Elle corrige le nom, le titre, le genre, la fédération, le club… des joueur·euses qu'elle trouve.
-- **Classements des joueur·euses** vérifie leurs classements avec les listes (voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#vérifier-les-classements-avec-les-listes)).
+- **Classements des joueur·euses** vérifie leurs classements avec les listes (voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#checking-the-ratings-against-the-lists)).
 
 Les différences trouvées sont listées pour que vous les acceptiez ou les refusiez avant toute modification (voir [Mettre à jour les joueur·euses depuis les bases récentes]({% link docs/running-an-event/updating-players.fr.md %})). Cela ne fonctionne que pour les joueur·euses dont l'identifiant est dans le fichier : ajoutez la colonne `fide_id` ou `national_id` chaque fois que possible.
 

@@ -26,7 +26,7 @@ Un tournoi **dupliqué** a les réglages de l'original, avec ses départages et 
 
 ![Le menu Actions d'un tournoi](/assets/images/tournaments/actions-menu.fr.webp){: .window}
 
-- **Mettre à jour les joueur·euses** : les classements et les données des joueur·euses depuis les dernières listes (voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#vérifier-les-classements-avec-les-listes)).
+- **Mettre à jour les joueur·euses** : les classements et les données des joueur·euses depuis les dernières listes (voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#checking-the-ratings-against-the-lists)).
 - **Documents** : les [documents]({% link docs/documents/index.fr.md %}) du tournoi.
 - **Importer** et **Exporter** : voir [Importer et exporter des tournois]({% link docs/running-an-event/importing-tournaments.fr.md %}).
 - **Supprimer les joueur·euses non apparié·es** : une fois le tournoi commencé, supprime les joueur·euses qui n'ont jamais été apparié·es, comme les inscrit·es qui ne sont pas venu·es.
