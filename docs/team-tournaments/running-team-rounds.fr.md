@@ -14,7 +14,7 @@ Une fois les équipes en place et un [système d'appariement]({% link docs/team-
 choisi, chaque ronde suit la même boucle. L'essentiel reprend le déroulé d'un
 événement individuel ; cette page couvre ce qui est propre aux équipes.
 
-## Compositions
+## Compositions {#line-ups}
 
 La **composition** d'une équipe pour une ronde est l'ordre dans lequel ses
 joueur·euses occupent les échiquiers — l'échiquier 1 est le premier échiquier.

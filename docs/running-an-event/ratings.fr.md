@@ -52,7 +52,7 @@ La section **Classements** de la fiche du·de la joueur·euse affiche :
 {: .note }
 > :information_source: Dans un tournoi déclaré à la _FIDE_ en plusieurs périodes, les classements affichés sont ceux de la période en cours ; le formulaire du·de la joueur·euse liste en dessous les classements des périodes précédentes (voir [Tournois de plus de 30 jours]({% link docs/running-an-event/rating-periods.fr.md %}#classements)).
 
-## Vérifier les classements avec les listes
+## Vérifier les classements avec les listes {#checking-the-ratings-against-the-lists}
 
 Le menu **Mettre à jour** de la page Joueur·euses (également dans le menu **Actions** › **Mettre à jour les joueur·euses** d'un tournoi) commence par **Classements des joueur·euses**, qui compare les classements de chaque joueur·euse, pour la période en cours, avec la liste _FIDE_ (par identifiant _FIDE_) et la liste nationale du·de la joueur·euse (par identifiant national).
 

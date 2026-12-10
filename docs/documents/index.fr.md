@@ -191,7 +191,7 @@ Le document **Chevalets et diplômes** imprime :
 Les chevalets et les diplômes sont construits à partir de **modèles**, que vous pouvez créer et modifier avec l'éditeur intégré — voir le [Guide de personnalisation des chevalets et diplômes]({% link docs/documents/place-cards.fr.md %}).
 
 {: .tip }
-> :point_right: Les chevalets affichent les noms, Elo, clubs… des joueur·euses tels qu'ils figurent dans l'évènement : mettez d'abord à jour les classements des joueur·euses avec **Mettre à jour** › **Classements des joueur·euses** (voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#vérifier-les-classements-avec-les-listes)). La fenêtre des chevalets vous le rappelle.
+> :point_right: Les chevalets affichent les noms, Elo, clubs… des joueur·euses tels qu'ils figurent dans l'évènement : mettez d'abord à jour les classements des joueur·euses avec **Mettre à jour** › **Classements des joueur·euses** (voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#checking-the-ratings-against-the-lists)). La fenêtre des chevalets vous le rappelle.
 
 ---
 

@@ -51,7 +51,7 @@ Sinon, et pour un·e joueur·euse que la liste ne connaît pas encore, par exemp
 
 Ces estimations suivent la catégorie du·de la joueur·euse : elles changent avec elle. La liste peut encore donner l'estimation d'une catégorie plus jeune à un·e joueur·euse qui a changé de catégorie, par exemple 799 en rapide à un·e U12 : _Sharly Chess_ utilise alors l'estimation de sa catégorie actuelle. Une valeur saisie par l'arbitre l'emporte sur toutes ces estimations.
 
-Les champs **Non classé·es** de l'événement et des tournois sont désactivés ; leur info-bulle rappelle ces règles. La [vérification des classements]({% link docs/running-an-event/ratings.fr.md %}#vérifier-les-classements-avec-les-listes) propose l'estimation de la liste aux joueur·euses qui ne l'ont pas encore. Voir [Classements]({% link docs/running-an-event/ratings.fr.md %}) pour l'affichage des classements.
+Les champs **Non classé·es** de l'événement et des tournois sont désactivés ; leur info-bulle rappelle ces règles. La [vérification des classements]({% link docs/running-an-event/ratings.fr.md %}#checking-the-ratings-against-the-lists) propose l'estimation de la liste aux joueur·euses qui ne l'ont pas encore. Voir [Classements]({% link docs/running-an-event/ratings.fr.md %}) pour l'affichage des classements.
 
 ## Compétitions par équipes {#team-competitions}
 
