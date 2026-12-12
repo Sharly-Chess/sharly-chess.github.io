@@ -9,6 +9,16 @@ separator: true
 
 # Changelog
 
+## Version 5.3.6 - December 12, 2026
+- More windows and tabs of the administration link to their page of the documentation
+- In a team Swiss, a round unpaired after absent teams were given a bye can be paired again
+- The profile window says so when no account can be used to log in to an event
+- On Linux with Flatpak, the place card and certificate templates provided can be exported again
+- Choosing France as the federation of an event using _Sharly-Chess.com_ enables the _FFE_ plugin again
+- An event using _Sharly-Chess.com_ but not linked to the site keeps its age categories and multi-tournament players setting editable
+- In the French school competitions, the school of the players replaces their club on _Chess-Results.com_ too
+- The school of the players can be recorded in events that are not school competitions
+
 ## Version 5.3.5 - December 4, 2026 {#v5.3.5}
 - The texts of the place cards and certificates can agree with the player's gender, a number and the ranks
 - The teams uploaded to the _FFE_ team module are registered under the club of their affiliation

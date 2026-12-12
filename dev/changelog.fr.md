@@ -9,6 +9,16 @@ separator: true
 
 # Changelog
 
+## Version 5.3.6 - 12 décembre 2026
+- Davantage de fenêtres et d'onglets de l'administration renvoient à leur page de la documentation
+- Dans un tournoi suisse par équipes, une ronde désappariée après l'attribution d'exemptions aux équipes absentes peut de nouveau être appariée
+- La fenêtre du profil l'indique lorsqu'aucun compte ne permet de se connecter à un évènement
+- Sous Linux avec Flatpak, les modèles de chevalets et de diplômes fournis peuvent de nouveau être exportés
+- Choisir la France comme fédération d'un évènement utilisant _Sharly-Chess.com_ active de nouveau le plugin _FFE_
+- Un évènement utilisant _Sharly-Chess.com_ sans être lié au site garde ses catégories d'âge et son réglage des joueur·euses multi-tournois modifiables
+- Dans les compétitions scolaires françaises, l'établissement scolaire des joueur·euses remplace aussi leur club sur _Chess-Results.com_
+- L'établissement scolaire des joueur·euses peut être enregistré dans des évènements qui ne sont pas des compétitions scolaires
+
 ## Version 5.3.5 - 4 décembre 2026 {#v5.3.5}
 - Les textes des chevalets et des diplômes peuvent s'accorder au genre des joueur·euses, à un nombre et aux classements
 - Les équipes envoyées au module équipes du site de la _FFE_ sont enregistrées sous le club de leur affiliation
