@@ -91,5 +91,5 @@ L'administrateur·ice, et les comptes du staff autorisés à **Voir le journal d
 
 ## Le journal et les copies de l'évènement {#the-journal-and-copies-of-the-event}
 
-- Un [évènement exporté]({% link docs/running-an-event/importing-tournaments.fr.md %}#exporting-an-event) emporte son journal, sauf si **Inclure le journal** est désactivé. Il est aussi laissé de côté avec les joueur·euses, puisqu'il les nomme.
+- Un [évènement exporté]({% link docs/running-an-event/creating-an-event.fr.md %}#exporting-an-event) emporte son journal, sauf si **Inclure le journal** est désactivé. Il est aussi laissé de côté avec les joueur·euses, puisqu'il les nomme.
 - Un évènement **dupliqué** commence avec un journal vide, dont la première entrée dit de quel évènement il est la copie.

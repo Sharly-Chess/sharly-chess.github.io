@@ -36,7 +36,7 @@ La connexion à votre serveur se règle une fois pour l'évènement : cliquez su
 Cliquez sur **Enregistrer**.
 
 {: .note }
-> :information_source: Le mot de passe n'est pas copié quand l'évènement est [dupliqué]({% link docs/running-an-event/creating-an-event.fr.md %}), et la connexion est laissée de côté dans un [évènement exporté]({% link docs/running-an-event/importing-tournaments.fr.md %}#exporting-an-event), sauf si vous choisissez de l'inclure.
+> :information_source: Le mot de passe n'est pas copié quand l'évènement est [dupliqué]({% link docs/running-an-event/creating-an-event.fr.md %}), et la connexion est laissée de côté dans un [évènement exporté]({% link docs/running-an-event/creating-an-event.fr.md %}#exporting-an-event), sauf si vous choisissez de l'inclure.
 
 ---
 

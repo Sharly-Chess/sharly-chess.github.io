@@ -112,7 +112,7 @@ data/
 └── data_sources/        # The player databases
 ```
 
-To open an event on another computer, [export it]({% link docs/running-an-event/importing-tournaments.en.md %}#exporting-and-importing-an-event) rather than copying its file.
+To open an event on another computer, [export it]({% link docs/running-an-event/creating-an-event.en.md %}#exporting-and-importing-an-event) rather than copying its file.
 
 {: .note }
 > :information_source: Up to version 5.1, _Sharly Chess_ for Windows kept its data in `Documents\Sharly Chess`, a folder OneDrive often synchronises. The data is moved from there to `%LOCALAPPDATA%\Sharly Chess\data` the first time a later version starts.

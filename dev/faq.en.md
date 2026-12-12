@@ -56,7 +56,7 @@ nav_order: 800
 {% details id:moving caption:"How do I move my events to another computer?" %}
   Install _Sharly Chess_ on the other computer (see the [installation guide]({% link docs/getting-started/installation.en.md %})), then for each event:
 
-  1. on the first computer, click <i class="bi-box-arrow-right"></i> **Export** on the line of the event, on the home page, and keep the players and the journal (see [Exporting an event]({% link docs/running-an-event/importing-tournaments.en.md %}#exporting-an-event));
+  1. on the first computer, click <i class="bi-box-arrow-right"></i> **Export** on the line of the event, on the home page, and keep the players and the journal (see [Exporting an event]({% link docs/running-an-event/creating-an-event.en.md %}#exporting-an-event));
   2. copy the `.sce` file to the other computer, with a USB key or by email;
   3. on the other computer, choose **Create an event** › **Import an SCE file**.
 

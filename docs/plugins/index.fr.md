@@ -47,4 +47,4 @@ Un plug-in ne peut pas être désinstallé tant qu'un évènement l'utilise, ou 
 
 Un plug-in installé ne fonctionne dans un évènement qu'une fois activé : ouvrez la **Configuration** de l'évènement, et cochez-le dans la section **Plug-ins**. Seuls les plug-ins adaptés à l'évènement sont proposés : un plug-in pour la France, par exemple, seulement dans un évènement dont la fédération est FRA.
 
-Quand vous [importez un évènement]({% link docs/running-an-event/importing-tournaments.fr.md %}#importing-an-event) qui utilise un plug-in, le plug-in est activé automatiquement.
+Quand vous [importez un évènement]({% link docs/running-an-event/creating-an-event.fr.md %}#importing-an-event) qui utilise un plug-in, le plug-in est activé automatiquement.

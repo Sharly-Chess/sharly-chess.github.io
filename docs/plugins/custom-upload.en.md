@@ -36,7 +36,7 @@ The first time you connect to an SFTP server, _Sharly Chess_ does not know it ye
 Click **Save**.
 
 {: .note }
-> :information_source: The password is not copied when the event is [duplicated]({% link docs/running-an-event/creating-an-event.en.md %}), and the connection is left out of an [exported event]({% link docs/running-an-event/importing-tournaments.en.md %}#exporting-an-event) unless you choose to include it.
+> :information_source: The password is not copied when the event is [duplicated]({% link docs/running-an-event/creating-an-event.en.md %}), and the connection is left out of an [exported event]({% link docs/running-an-event/creating-an-event.en.md %}#exporting-an-event) unless you choose to include it.
 
 ---
 

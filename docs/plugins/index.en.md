@@ -47,4 +47,4 @@ A plugin cannot be uninstalled while an event uses it, or while another installe
 
 An installed plugin works in an event only once it is turned on there: open the event's **Configuration**, and tick it in the **Plugins** section. Only the plugins that suit the event are offered: a plugin for France, for instance, only in an event whose federation is FRA.
 
-When you [import an event]({% link docs/running-an-event/importing-tournaments.en.md %}#importing-an-event) that uses a plugin, the plugin is turned on automatically.
+When you [import an event]({% link docs/running-an-event/creating-an-event.en.md %}#importing-an-event) that uses a plugin, the plugin is turned on automatically.

@@ -19,7 +19,7 @@ Chaque ligne donne les dates de l'évènement, ses étiquettes, son nombre de to
 
 ![Un évènement ouvert dans la liste](/assets/images/events/event-open.fr.webp)
 
-Les boutons en bout de ligne [exportent](#sharing-events) l'évènement, affichent ses [sauvegardes]({% link docs/running-an-event/backups.fr.md %}), modifient ses propriétés, le [dupliquent](#duplicating-an-event) et l'[archivent](#archiving-restoring-and-deleting).
+Les boutons en bout de ligne [exportent](#exporting-and-importing-an-event) l'évènement, affichent ses [sauvegardes]({% link docs/running-an-event/backups.fr.md %}), modifient ses propriétés, le [dupliquent](#duplicating-an-event) et l'[archivent](#archiving-restoring-and-deleting).
 
 Un évènement marqué <i class="bi-exclamation-triangle-fill" style="color: #dc3545;"></i> utilise un [plug-in]({% link docs/plugins/index.fr.md %}) qui n'est pas installé : installez le plug-in pour l'ouvrir.
 
@@ -82,17 +82,34 @@ Les autres champs sont ceux de la configuration de l'évènement, pour la copie.
 Dans la liste **Archivés**, chaque évènement affiche la date de son archivage, avec :
 
 - **Restaurer**, qui le remet dans les listes d'évènements ;
-- **Supprimer**, qui le supprime définitivement. C'est irréversible : [exportez](#sharing-events) d'abord l'évènement si vous risquez d'en avoir besoin.
+- **Supprimer**, qui le supprime définitivement. C'est irréversible : [exportez](#exporting-and-importing-an-event) d'abord l'évènement si vous risquez d'en avoir besoin.
 
 ---
 
-## Partage des évènements {#sharing-events}
+## Exporter et importer un évènement {#exporting-and-importing-an-event}
 
-Le format privilégié pour partager des évènements entre utilisateurs de _Sharly Chess_ est le format _SCE_ (**S**harly **C**hess **E**vent).
+Le format SCE (**S**harly **C**hess **E**vent) contient tout un évènement : ses tournois, joueur·euses, appariements, écrans, prix, chronomètres et réglages. C'est le format à utiliser pour déplacer un évènement sur un autre ordinateur, le confier à un·e autre arbitre, ou en garder une copie.
 
-Les évènements peuvent ainsi être :
+### Exporter un évènement {#exporting-an-event}
 
-- exportés avec le bouton **Exporter**, soit depuis la carte de l'évènement sur la page d'accueil, soit depuis la fenêtre de configuration de l'évènement (icône crayon sur la carte) ;
-- importés depuis la page d'accueil (Créer un évènement > Importer un fichier SCE).
+Cliquez sur **Exporter** sur la carte de l'évènement, sur la page d'accueil, ou dans la fenêtre de configuration de l'évènement, ou sur **Exporter l'évènement (format SCE)** dans l'[avertissement de perte de données]({% link docs/running-an-event/importing-tournaments.fr.md %}#the-data-loss-warning).
 
-Lors de l'export, vous choisissez d'inclure ou non les joueur·euses, leurs données privées (e-mails, numéros de téléphone…), les identifiants utilisés pour l'envoi des résultats et le journal. Voir [Importer et exporter des tournois]({% link docs/running-an-event/importing-tournaments.fr.md %}#exporting-and-importing-an-event).
+![La fenêtre Export d'évènement](/assets/images/tournament-io/event-export-window.fr.webp){: .window}
+
+| Option | Quand elle est désactivée |
+|---|---|
+| **Inclure les joueur·euses** | Les joueur·euses (et les équipes) sont laissé·es de côté, avec les appariements et le journal, qui les nomme : seuls les tournois et les réglages sont exportés. Activée par défaut. |
+| **Inclure les données privées des joueur·euses (mél, tél, etc.)** | Les adresses mél et les numéros de téléphone des joueur·euses sont laissés de côté. Désactivée par défaut. |
+| **Inclure les identifiants et mots de passe nécessaires à la mise en ligne des résultats** | Les connexions aux sites où les résultats sont mis en ligne (_FFE_, _Chess-Results_, _ChessEvent_, _Sharly-Chess.com_, votre propre serveur) sont laissées de côté, pour que la personne qui reçoit le fichier ne puisse pas mettre en ligne en votre nom. Désactivée par défaut. |
+| **Inclure le journal (ce qui a été fait, quand et par qui)** | Le [journal]({% link docs/running-an-event/journal.fr.md %}) est laissé de côté. Activée par défaut. |
+
+Les étiquettes de l'évènement ne sont jamais exportées. Le fichier porte le nom de l'évènement : `<identifiant de l'évènement>.sce`.
+
+### Importer un évènement {#importing-an-event}
+
+Sur la page d'accueil, choisissez **Créer un évènement** › **Importer un fichier SCE**, puis le fichier. L'évènement est ajouté à vos évènements : il n'en remplace jamais un existant. Son identifiant est tiré du nom du fichier ; si un évènement l'a déjà, l'évènement importé en reçoit un nouveau, comme `mon-evenement-2`.
+
+Les plugins que l'évènement utilise sont activés si besoin, et un évènement créé avec une version plus récente de _Sharly Chess_ ne peut pas être importé avant la mise à jour.
+
+{: .tip }
+> :point_right: Pour commencer une nouvelle édition d'un évènement sur le même ordinateur, [**Dupliquez**](#duplicating-an-event)-le plutôt que de l'exporter puis l'importer : le duplicata peut garder les joueur·euses, et décaler toutes les dates à la nouvelle date de début.

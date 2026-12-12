@@ -91,5 +91,5 @@ The administrator, and the staff accounts allowed to **View the journal of the e
 
 ## The journal and copies of the event {#the-journal-and-copies-of-the-event}
 
-- An [exported event]({% link docs/running-an-event/importing-tournaments.en.md %}#exporting-an-event) takes its journal along, unless **Include the journal** is turned off. It is also left out with the players, since it names them.
+- An [exported event]({% link docs/running-an-event/creating-an-event.en.md %}#exporting-an-event) takes its journal along, unless **Include the journal** is turned off. It is also left out with the players, since it names them.
 - A **duplicated** event starts with an empty journal, whose first entry says which event it is a copy of.

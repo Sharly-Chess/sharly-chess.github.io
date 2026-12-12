@@ -55,7 +55,7 @@ Ceci est encore plus important si vous utilisez un départage basé sur les clas
 {% details id:moving caption:"Comment déplacer mes évènements sur un autre ordinateur ?" %}
   Installez _Sharly Chess_ sur l'autre ordinateur (voir le [guide d'installation]({% link docs/getting-started/installation.fr.md %})), puis pour chaque évènement :
 
-  1. sur le premier ordinateur, cliquez sur <i class="bi-box-arrow-right"></i> **Exporter** sur la ligne de l'évènement, sur la page d'accueil, en gardant les joueur·euses et le journal (voir [Exporter un évènement]({% link docs/running-an-event/importing-tournaments.fr.md %}#exporting-an-event)) ;
+  1. sur le premier ordinateur, cliquez sur <i class="bi-box-arrow-right"></i> **Exporter** sur la ligne de l'évènement, sur la page d'accueil, en gardant les joueur·euses et le journal (voir [Exporter un évènement]({% link docs/running-an-event/creating-an-event.fr.md %}#exporting-an-event)) ;
   2. copiez le fichier `.sce` sur l'autre ordinateur, avec une clé USB ou par mél ;
   3. sur l'autre ordinateur, choisissez **Créer un évènement** › **Importer un fichier SCE**.
 

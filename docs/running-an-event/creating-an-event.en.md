@@ -19,7 +19,7 @@ Each line gives the dates of the event, its tags, its number of tournaments and 
 
 ![An event opened in the list](/assets/images/events/event-open.en.webp)
 
-The buttons at the end of a line [export](#sharing-events) the event, show its [backups]({% link docs/running-an-event/backups.en.md %}), edit its properties, [duplicate](#duplicating-an-event) it and [archive](#archiving-restoring-and-deleting) it.
+The buttons at the end of a line [export](#exporting-and-importing-an-event) the event, show its [backups]({% link docs/running-an-event/backups.en.md %}), edit its properties, [duplicate](#duplicating-an-event) it and [archive](#archiving-restoring-and-deleting) it.
 
 An event marked <i class="bi-exclamation-triangle-fill" style="color: #dc3545;"></i> uses a [plugin]({% link docs/plugins/index.en.md %}) that is not installed: install the plugin to open it.
 
@@ -82,16 +82,34 @@ The other fields are those of the event's configuration, for the copy. The copy 
 In the **Archived** list, each event shows the date it was archived, with:
 
 - **Restore**, which puts it back in the lists of events;
-- **Delete**, which deletes it for good. This cannot be undone: [export](#sharing-events) the event first if you may need it again.
+- **Delete**, which deletes it for good. This cannot be undone: [export](#exporting-and-importing-an-event) the event first if you may need it again.
 
 ---
 
-## Sharing Events {#sharing-events}
+## Exporting and importing an event {#exporting-and-importing-an-event}
 
-The preferred format for sharing events between _Sharly Chess_ users is the _SCE_ format (**S**harly **C**hess **E**vent).
+The SCE format (**S**harly **C**hess **E**vent) holds a whole event: its tournaments, players, pairings, screens, prizes, timers and settings. It is the format to use to move an event to another computer, to give it to another arbiter, or to keep a copy of it.
 
-Events can be:
-- exported with the **Export** button, either on the event card of the home page or in the event's configuration window (the pencil icon on the event card)
-- imported from the homepage (Create an event > Import an SCE file)
+### Exporting an event {#exporting-an-event}
 
-When exporting, you choose whether to include the players, their private data (emails, phone numbers…), the credentials used to upload results and the journal. See [Importing and exporting tournaments]({% link docs/running-an-event/importing-tournaments.en.md %}#exporting-and-importing-an-event).
+Click **Export** on the event's card, on the home page, or in the event's configuration window, or **Export event (SCE format)** in the [data loss warning]({% link docs/running-an-event/importing-tournaments.en.md %}#the-data-loss-warning).
+
+![The Event export window](/assets/images/tournament-io/event-export-window.en.webp){: .window}
+
+| Option | When it is off |
+|---|---|
+| **Include players** | The players (and teams) are left out, with the pairings and the journal, which names them: only the tournaments and the settings are exported. On by default. |
+| **Include private player data (emails, phone numbers, etc.)** | The players' email addresses and phone numbers are left out. Off by default. |
+| **Include IDs and passwords for uploading results** | The connections to the sites the results are uploaded to (_FFE_, _Chess-Results_, _ChessEvent_, _Sharly-Chess.com_, your own server) are left out, so that whoever receives the file cannot upload in your name. Off by default. |
+| **Include the journal (what was done, when and by whom)** | The [journal]({% link docs/running-an-event/journal.en.md %}) is left out. On by default. |
+
+The tags of the event are never exported. The file is named after the event: `<event id>.sce`.
+
+### Importing an event {#importing-an-event}
+
+On the home page, choose **Create an event** › **Import an SCE file**, then the file. The event is added to your events: it never replaces an existing one. Its identifier is taken from the file name; if an event already has it, the imported one receives a new one, such as `my-event-2`.
+
+The plugins the event uses are turned on if needed, and an event made with a newer version of _Sharly Chess_ cannot be imported until you update.
+
+{: .tip }
+> :point_right: To start a new edition of an event on the same computer, [**Duplicate**](#duplicating-an-event) it rather than exporting and importing it: the duplicate can keep the players, and shift all the dates to the new start date.
