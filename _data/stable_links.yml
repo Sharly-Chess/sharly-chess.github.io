@@ -1,0 +1,4 @@
+# The note shown when the link of a heading is copied (see _includes/stable_links.html).
+copied:
+  en: Link copied
+  fr: Lien copié

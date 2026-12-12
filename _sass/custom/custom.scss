@@ -1643,3 +1643,30 @@ ul.icon-list {
     max-width: min(100%, 44rem);
   }
 }
+
+// The note shown beside the link icon of a heading once its link is copied
+// (see _includes/stable_links.html).
+// FAQ entries (the details tag) take the link icon of the headings.
+.main-content details[id] > summary {
+  position: relative;
+}
+
+.main-content details[id] > summary:hover > .anchor-heading svg {
+  visibility: visible;
+}
+
+.anchor-copied {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  margin-bottom: 0.25rem;
+  padding: 0.125rem 0.5rem;
+  border-radius: 4px;
+  background: $body-heading-color;
+  color: $body-background-color;
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.5;
+  white-space: nowrap;
+  pointer-events: none;
+}

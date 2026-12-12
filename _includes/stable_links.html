@@ -1,0 +1,97 @@
+{%- comment -%}
+The link icon of a heading gives a link that keeps working when the pages move:
+the help name (/h/<name>/) that leads to this section, when there is one, or
+else the address of the page and the section. Clicking the icon copies the link.
+
+The help names are found from their help_url: it is the English address of a
+page, which is the permalink of an English page, and one of the addresses a
+French page redirects from (polyglot adds them).
+{%- endcomment -%}
+{%- assign stable_paths = page.permalink | default: page.url | split: "|" -%}
+{%- if page.redirect_from -%}
+  {%- assign stable_paths = stable_paths | concat: page.redirect_from -%}
+{%- endif -%}
+{%- if site.active_lang == site.default_lang -%}
+  {%- assign stable_site = site.url -%}
+{%- else -%}
+  {%- assign stable_site = site.url | append: "/" | append: site.active_lang -%}
+{%- endif -%}
+{%- assign stable_root = stable_site | append: "/h/" -%}
+{%- capture stable_entries -%}
+  {%- comment -%} When several help names lead to the same place, the first in
+  alphabetical order wins: the last one written in the JSON object. {%- endcomment -%}
+  {%- assign helps = site.help | sort: "slug" | reverse -%}
+  {%- for help in helps -%}
+    {%- assign help_url = help.help_url | remove_first: site.url -%}
+    {%- assign help_parts = help_url | split: "#" -%}
+    {%- assign help_path = help_parts[0] -%}
+    {%- unless help_path contains "." or help_path == "" -%}
+      {%- assign last = help_path | slice: -1 -%}
+      {%- if last != "/" -%}{%- assign help_path = help_path | append: "/" -%}{%- endif -%}
+    {%- endunless -%}
+    {%- assign help_fragment = help_parts[1] | default: "" -%}
+    {%- for stable_path in stable_paths -%}
+      {%- assign path = stable_path -%}
+      {%- assign last = path | slice: -1 -%}
+      {%- unless path contains "." -%}
+        {%- if last != "/" -%}{%- assign path = path | append: "/" -%}{%- endif -%}
+      {%- endunless -%}
+      {%- if path == help_path -%}
+        {{ help_fragment | jsonify }}:{{ stable_root | append: help.slug | append: "/" | jsonify }},
+        {%- break -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endcapture -%}
+<script type="application/json" id="stable-links">{"page":{{ stable_site | append: page.url | jsonify }},"copied":{{ site.data.stable_links.copied[site.active_lang] | jsonify }},"help":{ {{ stable_entries | strip }}"-":null}}</script>
+<script>
+(function () {
+  var data = JSON.parse(document.getElementById('stable-links').textContent);
+  var help = data.help;
+  /* Copies the text, with the older API where the clipboard one is missing. */
+  function copy(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      var area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.select();
+      var done = document.execCommand('copy');
+      area.remove();
+      done ? resolve() : reject();
+    });
+  }
+  /* The FAQ entries are details, not headings: they get the same icon. */
+  document.querySelectorAll('main details[id] > summary').forEach(function (summary) {
+    var anchor = document.createElement('a');
+    anchor.className = 'anchor-heading';
+    anchor.href = '#' + summary.parentElement.id;
+    anchor.setAttribute('aria-label', summary.textContent.trim());
+    anchor.innerHTML = '<svg viewBox="0 0 16 16" aria-hidden="true"><use xlink:href="#svg-link"></use></svg>';
+    summary.prepend(anchor);
+  });
+  document.querySelectorAll('main a.anchor-heading').forEach(function (anchor) {
+    var id = anchor.getAttribute('href').slice(1);
+    var heading = anchor.parentElement;
+    var key = heading && heading.tagName === 'H1' && help[''] ? '' : id;
+    var link = help[key] || data.page + '#' + id;
+    anchor.setAttribute('href', link);
+    anchor.setAttribute('title', link);
+    anchor.addEventListener('click', function (event) {
+      event.preventDefault();
+      copy(link).then(function () {
+        var note = document.createElement('span');
+        note.className = 'anchor-copied';
+        note.textContent = data.copied;
+        anchor.appendChild(note);
+        setTimeout(function () { note.remove(); }, 1500);
+      });
+    });
+  });
+})();
+</script>
