@@ -14,7 +14,7 @@ An event holds one or more tournaments, each with its own players, pairing syste
 
 At the bottom of the window, the menu of the **Create** button offers **Create with default screens**: the tournament is created with a screen of each kind that suits it (pairings by board, pairings by player, ranking…), plus a screen to enter the results, ready to be [shown]({% link docs/screens/index.en.md %}).
 
-## Properties
+## Properties {#properties}
 
 | **Name** | Required, and unique within the event. A user-friendly name used for display purposes (e.g. on [Screens]({% link docs/screens/index.en.md %})). |
 | **Rounds** | The number of rounds. The systems that work out their own number of rounds — a round-robin from its entrants, a knock-out from its bracket — show **Automatic** instead; the field is required for the others. Once the tournament is paired, it can't be set below the last paired round. |
@@ -25,7 +25,7 @@ At the bottom of the window, the menu of the **Create** button offers **Create w
 | **Location** | Left empty, the event's location applies. |
 | **Rule set** | Shown only when a plugin offers rule sets (for example the [_FFE_ plugin]({% link docs/plugins/france/ffe.en.md %})). Optional: it pre-configures the tournament for an official rule set (federation cup, etc.), and may add its own fields. |
 
-## Ratings
+## Ratings {#ratings}
 
 The **Time control**, **Unrated players** and **Rating retrieval** fields decide the rating each player is ranked on.
 
@@ -44,7 +44,7 @@ The tournament card shows the sequence under **Rating retrieval**.
 {: .note }
 > :information_source: Federation plugins may impose their federation's sequences, which then cannot be changed (see for example the [_FFE_ plugin]({% link docs/plugins/france/ffe.en.md %})).
 
-## Pairings
+## Pairings {#pairings}
 
 | **Pairing system** | Choose the tournament's [pairing system]({% link docs/running-an-event/pairing-systems.en.md %}). In a team event these are the [team pairing systems]({% link docs/team-tournaments/pairing-systems.en.md %}) instead of swiss / round-robin. It can't be changed once the tournament is paired. |
 | **Variation** | Required, unless a rule set chooses it. Some variations (for example the [knock-out]({% link docs/running-an-event/knockout.en.md %}) ones) add their own settings below this field. |
@@ -56,7 +56,7 @@ The tournament card shows the sequence under **Rating retrieval**.
 | **Drop players that completed less than 50% of their games (FIDE 6.6)** | _Round-robins only._ A player (or team) who withdrew or was expelled having completed less than half of their games is not ranked, and their games are annulled: they no longer count in the opponents' scores and tie-breaks. |
 | **FIDE mode** | _Swiss only._ Keeps the tournament within the _FIDE_ regulations: see [FIDE mode]({% link docs/running-an-event/fide-mode.en.md %}). On by default; turning it off once the first round is paired is final. |
 
-## Team competition
+## Team competition {#team-competition}
 
 _Team events only_ (see [Team events]({% link docs/team-tournaments/index.en.md %})).
 
@@ -68,18 +68,18 @@ _Team events only_ (see [Team events]({% link docs/team-tournaments/index.en.md 
 | **Colour rule** | _Systems with colour preferences._ Type A uses simple White/Black preferences, while type B distinguishes between strong and mild preferences. |
 | **Warn on lineup out of roster order** | Shows a warning when a lineup places players in a different order than the roster. The lineup can still be reordered freely. |
 
-## Point attribution
+## Point attribution {#point-attribution}
 
 This section is collapsed by default, and absent from Keizer tournaments. It sets the points of a **Win** (1), a **Draw** (0.5), a **Loss** (0), an **Absence** (the loss value) and a **PAB**, the pairing allocated bye (the win value). In a team event, the game points and the match points are set separately; a team's PAB is worth a drawn match by default.
 
 A win must be worth at least a draw, and a draw at least a loss; two draws cannot be worth more than a win and a loss. A PAB cannot be worth more than a win, and with the standard 1-0.5-0 scoring, it is worth 1, 0.5 or 0.
 
-## Criteria
+## Criteria {#criteria}
 
 The **Criteria** section, collapsed by default, describes who is eligible for the tournament: **gender**, **rating** range, age **category**, **club** and **federation**. The criteria are not enforced when adding players, but they drive the [distribution of players]({% link docs/running-an-event/distributing-players.en.md %}) among the tournaments and can fill the [player search]({% link docs/running-an-event/adding-players.en.md %}) filters in one click.
 
 [Plugins]({% link docs/plugins/index.en.md %}) may add extra fields to the tournament form depending on their functionality.
 
-## Schedule
+## Schedule {#schedule}
 
 The **Schedule** section, collapsed by default, sets the date and time of each round once the number of rounds is known. Each round must fall within the dates of the tournament, after the previous one. A tournament split into [rating periods]({% link docs/running-an-event/rating-periods.en.md %}) shows its periods here.

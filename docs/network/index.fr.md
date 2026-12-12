@@ -16,7 +16,7 @@ Cependant, _Sharly Chess_ ne se limite pas à l’ordinateur de l’arbitre. D�
 * Permettre aux joueur·euses de pointer ou saisir leurs propres résultats
 * Donner un accès aux arbitres adjoints ou aux membres du staff
 
-## Qu’est-ce qu’un réseau ?
+## Qu’est-ce qu’un réseau ? {#quest-ce-quun-réseau}
 
 Un **réseau** est simplement un groupe d’appareils capables de communiquer entre eux.
 
@@ -25,7 +25,7 @@ Un **réseau** est simplement un groupe d’appareils capables de communiquer en
 
 Une fois connectés au même réseau, les appareils peuvent « se voir » et échanger des informations — ce dont _Sharly Chess_ a précisément besoin.
 
-## Comment obtenir un réseau
+## Comment obtenir un réseau {#comment-obtenir-un-réseau}
 
 Il existe plusieurs façons de créer ou de rejoindre un réseau :
 
@@ -41,7 +41,7 @@ Il existe plusieurs façons de créer ou de rejoindre un réseau :
 
   Parfois, le lieu dispose déjà d’un Wi-Fi. Vous pouvez y connecter tous vos appareils, mais vous devez alors considérer qui d’autre y a accès (voir les [considérations de sécurité]({% link docs/network/security.fr.md %})).
 
-## L’adresse IP du serveur
+## L’adresse IP du serveur {#ladresse-ip-du-serveur}
 
 L'onglet **Réseaux** de la [fenêtre de l'application]({% link docs/getting-started/accessing-ui.fr.md %}#networks) liste l'adresse du serveur sur chacun des réseaux détectés (Wi-Fi, Ethernet, etc.), avec un QR code pour chacun.
 
@@ -65,7 +65,7 @@ Même dans ce cas, les appareils ne verront du contenu que si vous créez un **�
 
 Un accès supplémentaire peut être donné aux membres du staff via des [Comptes]({% link docs/network/staff.fr.md %}).
 
-## Dépannage
+## Dépannage {#dépannage}
 
 Si vous n’arrivez pas à vous connecter à _Sharly Chess_, voici quelques points à vérifier :
 

@@ -9,45 +9,45 @@ nav_order: 52
 
 # Installing _Sharly Chess_ on Linux
 
-## Requirements
+## Requirements {#requirements}
 
 - An Intel/AMD or ARM computer with a Linux distribution (see below the tested distributions).
 
-## Step 1: Install Flatpak
+## Step 1: Install Flatpak {#step-1-install-flatpak}
 
 The Linux version of _Sharly Chess_ is distributed as a [Flatpak](https://flatpak.org) application. Flatpak may need to be installed first:
 
-###  Fedora / Linux Mint / Pop!_OS
+###  Fedora / Linux Mint / Pop!_OS {#fedora--linux-mint--pop_os}
 
 Flatpak is **already installed** by default. Skip to step 2.
 
-### Ubuntu / Debian
+### Ubuntu / Debian {#ubuntu--debian}
 
 ```bash
 sudo apt update && sudo apt install -y flatpak
 ```
 
-### Arch Linux / Manjaro
+### Arch Linux / Manjaro {#arch-linux--manjaro}
 
 ```bash
 sudo pacman -S flatpak
 ```
 
-### openSUSE
+### openSUSE {#opensuse}
 
 ```bash
 sudo zypper install flatpak
 ```
 
-### Other distributions
+### Other distributions {#other-distributions}
 
 See [flathub.org/setup](https://flathub.org/setup) for your distribution.
 
-## Step 2: Graphical integration (optional)
+## Step 2: Graphical integration (optional) {#step-2-graphical-integration-optional}
 
 To install applications from the software centre and open `.flatpakrepo` files by double-clicking:
 
-### GNOME (Ubuntu, Fedora Workstation)
+### GNOME (Ubuntu, Fedora Workstation) {#gnome-ubuntu-fedora-workstation}
 
 ```bash
 sudo apt install gnome-software-plugin-flatpak    # Ubuntu/Debian
@@ -56,7 +56,7 @@ sudo dnf install gnome-software                   # Fedora (already included)
 
 > On Ubuntu, this adds "Software" (blue/white icon), distinct from "Ubuntu Software" (Snap Store).
 
-### KDE Plasma (Kubuntu, KDE Neon)
+### KDE Plasma (Kubuntu, KDE Neon) {#kde-plasma-kubuntu-kde-neon}
 
 ```bash
 sudo apt install plasma-discover-backend-flatpak   # Ubuntu/Debian
@@ -65,7 +65,7 @@ sudo dnf install discover                          # Fedora (already included)
 
 ---
 
-## Step 3: Enable Flathub
+## Step 3: Enable Flathub {#step-3-enable-flathub}
 
 Flathub is **not configured by default** on most distributions. It must be added manually. _Sharly Chess_ needs it to download its dependencies (GNOME runtime).
 
@@ -85,7 +85,7 @@ flatpak remotes --user
 
 ---
 
-## Step 4: Restart (required)
+## Step 4: Restart (required) {#step-4-restart-required}
 
 If you have just installed Flatpak for the **first time**, you **must restart** your computer. Without this:
 
@@ -95,7 +95,7 @@ If you have just installed Flatpak for the **first time**, you **must restart** 
 
 ---
 
-## Step 5: Install _Sharly Chess_
+## Step 5: Install _Sharly Chess_ {#step-5-install-sharly-chess}
 
 ```bash
 flatpak remote-add --user --if-not-exists sharly-chess \
@@ -106,7 +106,7 @@ flatpak install --user sharly-chess com.sharlychess.SharlyChess
 
 ---
 
-## Running _Sharly Chess_
+## Running _Sharly Chess_ {#running-sharly-chess}
 
 You'll find _Sharly Chess_ in the start menu. Alternatively, from the terminal:
 
@@ -118,7 +118,7 @@ The first time it runs, _Sharly Chess_ opens its window and asks you to confirm 
 
 ---
 
-## Updates
+## Updates {#updates}
 
 _Sharly Chess_ updates automatically alongside your other Flatpak applications. To force an update:
 
@@ -128,7 +128,7 @@ flatpak update --user
 
 ---
 
-## Rolling back to a previous version
+## Rolling back to a previous version {#rolling-back-to-a-previous-version}
 
 ### 1. List available versions
 
@@ -158,7 +158,7 @@ flatpak pin --user --remove com.sharlychess.SharlyChess
 
 ---
 
-## Data storage
+## Data storage {#data-storage}
 
 Application data is stored in the sandbox of the application, with a folder for each version:
 
@@ -179,7 +179,7 @@ As on Windows and macOS, the events of the previous version are copied to the ne
 
 ---
 
-## Complete uninstall
+## Complete uninstall {#complete-uninstall}
 
 ```bash
 # Remove the application (keep data)

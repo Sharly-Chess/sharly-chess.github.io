@@ -28,7 +28,7 @@ and the variation as the **pairing variation**.
 
 ---
 
-## How the bracket is drawn
+## How the bracket is drawn {#how-the-bracket-is-drawn}
 
 - **Seeding** — players are seeded by their **starting rank** (rating, then
   title…); teams by their **pairing number**. The two strongest seeds are
@@ -51,7 +51,7 @@ and the variation as the **pairing variation**.
 
 ---
 
-## Deciding a match
+## Deciding a match {#deciding-a-match}
 
 A **decisive game** sends its winner through. When a game is **drawn** (or a
 two-game match ends level on aggregate, or a team match ends level on game
@@ -83,20 +83,20 @@ for both sides, and which one decided the match.
 
 ---
 
-## Variations
+## Variations {#variations}
 
-### Single elimination
+### Single elimination {#single-elimination}
 
 The classic cup: one game per match, one loss and you are out.
 
-### Single elimination — two-game matches
+### Single elimination — two-game matches {#single-elimination--two-game-matches}
 
 Each match is played over **two games**, with the colours reversed: the stronger
 seed has White in the first game and Black in the second. The match is decided
 on the **aggregate** of the two games; a level aggregate is decided by the
 advancement tie-breaks, as above. The tournament has twice as many rounds.
 
-### Double elimination
+### Double elimination {#double-elimination}
 
 Two brackets run side by side:
 
@@ -112,14 +112,14 @@ Grand Final, a **deciding second game** is played. The extra round is reserved
 in the schedule (so that it can be given a date and time) but is skipped, and
 the tournament ends early, when no reset is needed.
 
-### Double elimination — two-game matches
+### Double elimination — two-game matches {#double-elimination--two-game-matches}
 
 Double elimination with every match played over two games with colours
 reversed.
 
 ---
 
-## Settings
+## Settings {#settings}
 
 The pairing settings depend on the variation:
 
@@ -130,7 +130,7 @@ The pairing settings depend on the variation:
 | **Colour assignment** | One-game variations | How the colours of each match are decided (see below). Two-game matches have forced colours. |
 | **Group by** | All | Seed the bracket by group, so that each group plays itself first (see below). |
 
-### Colour assignment
+### Colour assignment {#colour-assignment}
 
 - **Alternate colours** (default) — each participant takes the opposite colour
   to its previous round; when two participants who need the same colour meet,
@@ -141,7 +141,7 @@ The pairing settings depend on the variation:
 In a team match, the colour is that of the **first board** (the other boards
 alternate as usual).
 
-### Group by
+### Group by {#group-by}
 
 Seeding by group — by **club** or **federation** for individuals, by
 **affiliation** or **federation** for teams (plugins may add other criteria) —
@@ -160,7 +160,7 @@ size — ideally 2, 4, 8 or 16 participants each.
 
 ---
 
-## During the tournament
+## During the tournament {#during-the-tournament}
 
 - The left column of the pairings screen lists who is **still in**, by bracket
   (upper and lower for a double elimination), and folds the eliminated away.
@@ -179,7 +179,7 @@ size — ideally 2, 4, 8 or 16 participants each.
 
 ---
 
-## Documents
+## Documents {#documents}
 
 The **Knock-out Bracket** document, available for knock-out tournaments in the
 [Documents]({% link docs/documents/index.en.md %}) dialog, prints the **bracket
@@ -189,7 +189,7 @@ of each round when they have been set.
 
 ---
 
-## Team knock-out
+## Team knock-out {#team-knock-out}
 
 A team knock-out works the same way, with **teams** in place of players: each
 match is a team match, played on the boards of the two teams with the lineups

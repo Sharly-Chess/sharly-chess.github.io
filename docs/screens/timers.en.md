@@ -15,7 +15,7 @@ A timer holds a list of **hours**. Before each hour it counts down to it ("Round
 
 ---
 
-## Creating a timer
+## Creating a timer {#creating-a-timer}
 
 On the **Display → Timers** tab, or on the **Guide** tab, click **Create a timer**. Its name is _Timer_ to start with, then _Timer (2)_ and so on. The window also lists the screens and rotators of the event: tick those that should show the timer. A screen or rotator shows one timer at a time, so ticking one that showed another timer moves it to this one.
 
@@ -23,7 +23,7 @@ When the event has no timer yet and a tournament has a schedule, the **Timers** 
 
 ---
 
-## Colours and delays
+## Colours and delays {#colours-and-delays}
 
 Around each hour, a timer goes through three colours:
 
@@ -37,11 +37,11 @@ The delays are written in sentences, over a bar coloured as the timer will be, w
 
 ---
 
-## Scheduling the hours
+## Scheduling the hours {#scheduling-the-hours}
 
 Click the number of hours of a timer to see its list of hours, grouped by day. Each row shows the time, what the hour is, and the wording the screens will show before and after it.
 
-### Adding an hour
+### Adding an hour {#adding-an-hour}
 
 Click **Add**. An hour is one of two kinds:
 
@@ -52,7 +52,7 @@ The window previews what the screens will show. To write the texts yourself, ope
 
 While the event is running, a new hour starts at the next quarter of an hour. An hour can be set on any day from today to the last day of the event, so a countdown can run while the event is being set up. Two hours of the same timer cannot share the same time, since a timer shows one hour at a time.
 
-### Copying a tournament's schedule
+### Copying a tournament's schedule {#copying-a-tournaments-schedule}
 
 **Copy a schedule** compares the round times of a tournament with the round hours of the timer, matched by their round number. Each round is marked:
 
@@ -63,13 +63,13 @@ While the event is running, a new hour starts at the next quarter of an hour. An
 
 Untick the rounds you do not want, then click **Copy**. The timer is not linked to the tournament: when the tournament's schedule changes, copy it again to bring the timer up to date. Since rounds are matched by their number, a timer that counts down to several tournaments starting at the same times needs the schedule of only one of them; tournaments played at different times are best given a timer each.
 
-### Postponing
+### Postponing {#postponing}
 
 When a round starts late, click **Postpone** on its hour. Choose 5, 10, 15 or 30 minutes, or type another number. The later hours of the same day are postponed with it unless you untick that box. An hour cannot be postponed onto the time of another hour that stays where it is.
 
 ---
 
-## Quick countdown
+## Quick countdown {#quick-countdown}
 
 To show "Next round in 10 minutes" without preparing anything, click **Quick countdown**, on the **Timers** tab or in the bar of the other Display tabs. Give a label — _Next round_ by default — then choose 5, 10, 15 or 30 minutes, or a time of the day. Tick the timers to add it to: by default, those already shown on a screen or a rotator. **A new timer** creates a timer for it, whose screens are chosen next.
 
@@ -77,7 +77,7 @@ The countdown is an ordinary hour of each timer chosen, which goes back to its o
 
 ---
 
-## Displaying a timer
+## Displaying a timer {#displaying-a-timer}
 
 There are three ways to choose where a timer appears:
 

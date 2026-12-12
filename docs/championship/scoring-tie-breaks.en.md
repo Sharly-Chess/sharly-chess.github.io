@@ -23,7 +23,7 @@ rules**. Add, edit, delete and drag them into order.
 
 ---
 
-## Best stages
+## Best stages {#best-stages}
 
 Most rules can be scoped to a competitor's **best N stages** instead of all of
 them (leave the field empty to count every stage). This is how "best 5 results of
@@ -36,7 +36,7 @@ an *average ranking, best 5* rule keeps the five best-placed ones.
 
 ---
 
-## Stage coefficient
+## Stage coefficient {#stage-coefficient}
 
 Value-type rules (points and tie-break values) can be weighted by each source's
 [coefficient]({% link docs/championship/index.en.md %}). The **Apply tournament's
@@ -46,7 +46,7 @@ not multiplied.
 
 ---
 
-## Rule types
+## Rule types {#rule-types}
 
 **Score-based**
 
@@ -94,7 +94,7 @@ not multiplied.
 
 ---
 
-## How ties are shown
+## How ties are shown {#how-ties-are-shown}
 
 On the **Rankings** tab, each rule is a column. A value is shown in bold when that
 rule actually separated the competitor from the others, and greyed when an earlier

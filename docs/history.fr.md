@@ -3,6 +3,7 @@ layout: page
 title: Historique
 permalink: /history/
 page_id: history
+stable_link: false
 nav_order: 2050
 ---
 
@@ -23,6 +24,6 @@ _Papi-web_ a donc été créé en septembre 2013 pour la 7e édition de l’open
 ![Première utilisation de Papi-web dans une compétition homologuée en 2013](/assets/images/history/input-2013.jpg)
 {% endfigure %}
 
-## _Sharly Chess_
+## _Sharly Chess_ {#sharly-chess}
 
 En 2025, _Papi-web_ a connu une refonte majeure de son code et l’ajout de nombreuses nouvelles fonctionnalités, grâce à une équipe de développement élargie. Dans sa volonté de devenir un outil d’arbitrage autonome à part entière, il était temps de tourner la page de son héritage et d’adopter un nouveau nom : _Sharly Chess_.

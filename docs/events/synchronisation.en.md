@@ -13,7 +13,7 @@ An event created on _Sharly-Chess.com_ is imported into _Sharly Chess_, which th
 
 ---
 
-## Connecting an event
+## Connecting an event {#connecting-an-event}
 
 On the list of events, **Import from Sharly-Chess.com** opens the site in your browser. Sign in, choose the event and authorise _Sharly Chess_: the event is created with its tournaments and their registrations.
 
@@ -80,7 +80,7 @@ The link works for individual events only.
 
 ---
 
-## Several computers on one event
+## Several computers on one event {#several-computers-on-one-event}
 
 Several computers can be connected to the same event at the same time: the organisers handling registrations, the arbiters each running their tournaments. A computer can hold every tournament of the event, or only some of them.
 
@@ -92,7 +92,7 @@ The site is the meeting point: each computer sends what it changed and receives 
 - **The same detail changed on two computers** before they synchronise is a conflict, resolved on the computer that synchronises second.
 - **Only one computer pairs a tournament and uploads its results.** Results uploaded from two computers for the same tournament replace each other on the site.
 
-### A player removed online after playing
+### A player removed online after playing {#a-player-removed-online-after-playing}
 
 A registration may be cancelled or deleted on the site — by a player, or by an organiser on another computer — once the player has already played. The computer that holds the pairings does not drop the player on its own: the player stays in the tournament as they are, and **Players removed on Sharly-Chess.com** lists them in the **Sharly-Chess.com** window. The **Data transfer** menu shows an error badge until each is dealt with:
 
@@ -101,11 +101,11 @@ A registration may be cancelled or deleted on the site — by a player, or by an
 
 Check this list before pairing the next round.
 
-### A player moved to another tournament
+### A player moved to another tournament {#a-player-moved-to-another-tournament}
 
 When a player is moved, online or on another computer, to a tournament this computer does not hold, the player leaves this computer's tournament. A player who has already played stays where they are, and is moved back on the site.
 
-### Changes the site refuses
+### Changes the site refuses {#changes-the-site-refuses}
 
 If the site refuses a change — a value it does not accept, or a momentary error on its side — the last synchronisation shows a failure, the **Data transfer** menu shows an error badge, and the change is sent again at the next synchronisation. The logs say which change was refused and why.
 

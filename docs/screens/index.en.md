@@ -35,7 +35,7 @@ There are two questions to answer: **what to show**, and **how it reaches a devi
 
 {% include display_diagram.html lang="en" %}
 
-### What to show
+### What to show {#what-to-show}
 
 Everything starts with a **screen**. A screen shows one kind of information — the pairings, the last results, the ranking, the check-in, a round-robin grid or an image — in one of two ways:
 
@@ -49,7 +49,7 @@ Screens can then be grouped, but they do not have to be:
 
 A screen can belong to any number of rotators and menus. A **timer** can be added to any screen or rotator.
 
-### How it reaches a device
+### How it reaches a device {#how-it-reaches-a-device}
 
 A device is either:
 

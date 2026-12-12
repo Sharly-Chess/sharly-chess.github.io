@@ -12,7 +12,7 @@ nav_order: 400
 
 Team events add a few document and screen types on top of the usual ones.
 
-## Documents
+## Documents {#documents}
 
 - **Match sheets** — one table per match for the arbiter to record board results
   and collect signatures. (For Molter, where boards are paired across teams, the
@@ -29,7 +29,7 @@ Team events add a few document and screen types on top of the usual ones.
   systems, one row per board and one column per round, available as soon as the
   teams are entered (see [Molter tables]({% link docs/team-tournaments/molter-tables.en.md %})).
 
-## Screens
+## Screens {#screens}
 
 The on-screen displays for team events are:
 

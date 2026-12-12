@@ -15,7 +15,7 @@ Two kinds of sources exist:
 - **local databases**, downloaded on your machine and searched without an internet connection during the event: the _FIDE_ list and the rating lists of national federations;
 - **online sources**, queried live: for example the _FFE_ website, provided by its [plugin]({% link docs/plugins/index.en.md %}).
 
-## Available databases
+## Available databases {#available-databases}
 
 The **_FIDE_ database** is built from the list _FIDE_ publishes every month: every registered player, with their identifier, federation, titles, standard, rapid and blitz ratings and K factors.
 
@@ -44,7 +44,7 @@ When a player found in a national list has a _FIDE_ identifier, their _FIDE_ rat
 
 Names are searched without regard to accents or case, and a list written in Cyrillic is searched from a Latin keyboard as well.
 
-## Choosing your data sources
+## Choosing your data sources {#choosing-your-data-sources}
 
 Only the sources you use are shown in the application. The **Data sources** window, opened from the navigation menu, lists the active ones; the **Add a data source** button offers the others, and the bin button of a source withdraws it (and deletes its database).
 
@@ -54,7 +54,7 @@ Some sources are activated for you:
 - the sources of a federation are activated when you create the first event of that federation (or choose it as your default federation);
 - a plugin activates the sources it needs.
 
-## Keeping the databases up to date
+## Keeping the databases up to date {#keeping-the-databases-up-to-date}
 
 For each local database, the window tells how many players it holds and lets you choose to:
 
@@ -72,6 +72,6 @@ While a database is being installed or updated, its button shows the progress (d
 
 When a federation's file cannot be downloaded by the application (a login is needed), download it yourself and install it with the folder button of the database.
 
-## National identifiers
+## National identifiers {#national-identifiers}
 
 A player found in a national list keeps the identifier of their federation (the _FFE_ licence number, the KNSB relation number…) next to their _FIDE_ identifier. It is shown on the player form, on the player's record with a link to their page on the federation's website when there is one, and it can be printed on [place cards]({% link docs/documents/place-cards.en.md %}), imported and exported in the players' datasheet, and used to update the players from the federation's list.

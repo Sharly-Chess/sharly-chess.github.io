@@ -10,7 +10,7 @@ nav_order: 150
 
 This page presents the features of _Sharly Chess_, a complete chess competition management suite.
 
-## Events & tournaments
+## Events & tournaments {#events--tournaments}
 
 - **Multiple tournaments per event** — group tournaments however you like (for example by rating range) within a single event. See [Creating an Event]({% link docs/running-an-event/creating-an-event.en.md %}).
 - **Individual or team events** — each event is one or the other, chosen at creation.
@@ -27,7 +27,7 @@ This page presents the features of _Sharly Chess_, a complete chess competition 
 - **Statistics** — gender, federation, club, category and rating-type counts, plus min / max / average rating.
 - **Arbiters** — chief, deputy and the aggregated arbiter list.
 
-## Pairings
+## Pairings {#pairings}
 
 - **_FIDE_-compliant Swiss** — Dutch-system pairings via the _BbpPairings_ engine, with a built-in consistency checker.
 - **Round robin & double round robin** — all-play-all, singly or twice with reversed colours, with the _FIDE_ 6.6 participation rule.
@@ -39,19 +39,19 @@ This page presents the features of _Sharly Chess_, a complete chess competition 
 - **Prohibited pairings** — keep players from the same club, federation or team apart; hard rules, or soft rules that relax from the bottom of the field while protecting the top boards.
 - **Safety mode** — actions are classified as safe, unsafe or _FIDE_-incompatible and gated according to each round's status, so you can't accidentally break a paired round.
 
-## Tie-breaks
+## Tie-breaks {#tie-breaks}
 
 Every _FIDE_ tie-break is supported, for both individual and team tournaments — Buchholz and its variants, Sonneborn-Berger, Koya, direct encounter, performance ratings, and many more. Cutters (No Cut, Cut-1, Cut-2, Median-1, Median-2) and predefined recommended sets (_Sharly Chess_ and _FIDE_) are available, and you can build your own sets.
 
 See [Team tie-breaks]({% link docs/running-an-event/tie-breaks.en.md %}#team-tie-breaks) for the team specifics.
 
-## Championships & Circuits
+## Championships & Circuits {#championships--circuits}
 
 Aggregate rankings from several tournaments or events into an overall standing, for both individual and team championships. A wide range of scoring rules is available — total points, scaled points, position-based points, ranking points with bonus, average points or rank, count of places or wins, tie-break based, and manual. Players are matched automatically across the source tournaments.
 
 See [Championships]({% link docs/championship/index.en.md %}) and [Championship scoring & tie-breaks]({% link docs/championship/scoring-tie-breaks.en.md %}).
 
-## Prizes
+## Prizes {#prizes}
 
 A comprehensive prize-management module:
 
@@ -61,11 +61,11 @@ A comprehensive prize-management module:
 
 See [Prize List]({% link docs/running-an-event/prize-list.en.md %}).
 
-## _FIDE_ title norms
+## _FIDE_ title norms {#fide-title-norms}
 
 Automatic detection and calculation of GM, IM, WGM and WIM norms following the full _FIDE_ 1.4 ruleset — minimum games, federation diversity, title-holder shares, minimum score, rating floors and performance margins. Includes a per-round audit trail for the IT1 report, a subset searcher for permitted game drops, and a what-if forecaster showing the results still needed to chase a norm.
 
-## Players & teams
+## Players & teams {#players--teams}
 
 - **Player records** — name, date of birth, gender, contact details, federation, club, _FIDE_ ID and fixed-table number, plus amounts owed and paid.
 - **Dual title system** — open titles (GM/IM/FM/CM) and women's titles (WGM/WIM/WFM/WCM), shown together where relevant.
@@ -74,7 +74,7 @@ Automatic detection and calculation of GM, IM, WGM and WIM norms following the f
 - **Managing players** — sortable, filterable table with _FIDE_ search (narrowed by federation, gender, age category and club) and import-with-diff. See [Managing Players]({% link docs/running-an-event/managing-players.en.md %}).
 - **Teams** — rosters with size caps and reordering, playing or non-playing captains, team groups, per-round lineups, stable board numbering, team byes, and configurable match-point scoring (e.g. Olympiad 2/1/0). See [Team events]({% link docs/team-tournaments/index.en.md %}) and [Running team rounds]({% link docs/team-tournaments/running-team-rounds.en.md %}).
 
-## Screens & public display
+## Screens & public display {#screens--public-display}
 
 _Sharly Chess_ includes a built-in web server offering a full set of screens for public display and result entry.
 
@@ -87,19 +87,19 @@ _Sharly Chess_ includes a built-in web server offering a full set of screens for
 - **Timers** — public countdown timers with configurable colours and delays. See [Timers]({% link docs/screens/timers.en.md %}).
 - **Chess 960** — display start positions to the players.
 
-## Documents & printing
+## Documents & printing {#documents--printing}
 
 A large library of printable documents: player and check-in lists, pairings, round robin schedules, knock-out brackets, Molter and Scheveningen tables, match sheets, results, individual and team rankings, cross-tables, round-robin grids, prize lists and receipts, statistics, norm reports, QR codes and place cards. See [Documents]({% link docs/documents/index.en.md %}) for the full list.
 
 [Place cards]({% link docs/documents/place-cards.en.md %}), available for players, boards, pairings and teams, are built from customisable templates, designed in the built-in visual editor, with optional crop marks.
 
-## Import, export & data sources
+## Import, export & data sources {#import-export--data-sources}
 
 - **Import** — full TRF26 support; direct import of events and players from our [tournament registration platform](https://sharly-chess.com); CSV; and federation-specific formats via plugins.
 - **Export** — TRF26 (_FIDE_ rating report) and PGN; player exports to CSV, ODS, XLSX and vCard.
 - **Data sources** — look players up in the local _FIDE_ database, in the rating lists of fifteen national federations converted on your machine, and, via plugins, in online sources (for example the _FFE_ website). See [Data sources]({% link docs/player-databases/index.en.md %}).
 
-## Network & access control
+## Network & access control {#network--access-control}
 
 _Sharly Chess_ can be accessed by other arbiters over the local network, with fine-grained control over who can do what.
 
@@ -107,7 +107,7 @@ _Sharly Chess_ can be accessed by other arbiters over the local network, with fi
 - **Staff accounts** — Delegate organisational and arbitration tasks. See [Staff Accounts]({% link docs/network/staff.en.md %}).
 - **Security** — password-protected accounts and session-based access. See [Security]({% link docs/network/security.en.md %}).
 
-## Web interface
+## Web interface {#web-interface}
 
 One server serves three audiences at once:
 
@@ -117,7 +117,7 @@ One server serves three audiences at once:
 
 See [Accessing the User Interface]({% link docs/getting-started/accessing-ui.en.md %}).
 
-## Plugins & integrations
+## Plugins & integrations {#plugins--integrations}
 
 _Sharly Chess_ can be extended with plugins for national federations and specialised needs. See [Plugins]({% link docs/plugins/index.en.md %}).
 
@@ -129,7 +129,7 @@ _Sharly Chess_ can be extended with plugins for national federations and special
 - **[Handicap Games]({% link docs/plugins/handicap-games.en.md %})** — stronger players get less time, with per-round clocks derived from the rating difference.
 - **Custom Upload** — upload generated documents to your own FTP location.
 
-## Platform
+## Platform {#platform}
 
 - **Cross-platform** — runs on Windows, macOS and Linux, with a consistent interface across all three.
 - **Works offline** — no internet connection is required to run a tournament.

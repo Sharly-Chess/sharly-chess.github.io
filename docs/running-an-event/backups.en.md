@@ -15,7 +15,7 @@ Nothing has to be set up: backups are on, and each backup is a complete copy of 
 
 ---
 
-## When a backup is taken
+## When a backup is taken {#when-a-backup-is-taken}
 
 **As the event changes.** Every change committed to an event asks for a backup. The changes of a burst are collected into one, and at most one automatic backup is taken every five minutes: entering fifty results in a row leaves one copy, not fifty.
 
@@ -32,7 +32,7 @@ Nothing has to be set up: backups are on, and each backup is a complete copy of 
 
 ---
 
-## Finding and restoring a backup
+## Finding and restoring a backup {#finding-and-restoring-a-backup}
 
 The backups of an event are reached from the clock icon on its card or row in the list of events, and from the **Backups** button in its configuration window.
 
@@ -52,7 +52,7 @@ A backup taken by a more recent version of _Sharly Chess_ cannot be restored by 
 
 ---
 
-## Events linked to a site
+## Events linked to a site {#events-linked-to-a-site}
 
 Restoring rolls back what _Sharly Chess_ holds. It does not roll back what you have already sent elsewhere.
 
@@ -64,7 +64,7 @@ The tournaments uploaded to [_Chess-Results_]({% link docs/plugins/chess-results
 
 ---
 
-## Where the backups are kept, and for how long
+## Where the backups are kept, and for how long {#where-the-backups-are-kept-and-for-how-long}
 
 By default _Sharly Chess_ keeps them in a folder of its own, outside your data folder. That is deliberate: the data folder is often synchronised (OneDrive, Google Drive, Dropbox), and a synchronisation client is free to leave an old file in the cloud rather than on the disk — which is exactly where a backup is of no use, at a venue with no network. In the Flatpak version, the backups are kept inside the data folder, in a `snapshots` folder.
 
@@ -83,7 +83,7 @@ An event that is deleted keeps its backups with its archive, and gets them back 
 
 ---
 
-## When a backup cannot be written
+## When a backup cannot be written {#when-a-backup-cannot-be-written}
 
 A folder that has gone — a memory stick pulled out, a share disconnected, rights changed — is reported where you are working: the page of the event says that it is no longer being backed up, with a link to the panel, and the panel says what went wrong.
 

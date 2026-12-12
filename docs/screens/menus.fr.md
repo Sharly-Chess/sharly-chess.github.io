@@ -17,7 +17,7 @@ Un **menu** permet de naviguer soi-même entre des écrans : une barre de navig
 
 ---
 
-## Créer un menu
+## Créer un menu {#créer-un-menu}
 
 L'[assistant de création]({% link docs/screens/setup-assistant.fr.md %}) crée un menu pour vous quand il en faut un : pour choisir son tournoi sur une tablette de saisie des résultats ou de pointage, ou pour choisir la page d'un écran sur plusieurs pages. Un tel menu porte le nom de ce à quoi il sert, comme _Saisie des résultats_.
 
@@ -29,7 +29,7 @@ Pour en créer un vous-même, cliquez sur **Créer un menu** dans l'onglet **Aff
 
 ---
 
-## Choisir le contenu d'un menu
+## Choisir le contenu d'un menu {#choisir-le-contenu-dun-menu}
 
 Cliquez sur le bouton **Contenu** du menu. Il peut contenir deux sortes d'entrées :
 
@@ -44,7 +44,7 @@ Le libellé de chaque entrée est le **libellé de menu** de l'écran ; s'il es
 
 ---
 
-## Afficher un menu
+## Afficher un menu {#afficher-un-menu}
 
 Un menu a sa propre adresse, qui l'ouvre sur sa première entrée. Ouvrez-le avec son bouton <i class="bi-eye"></i> **voir**, sur cet ordinateur ou sur un appareil du réseau, ou envoyez-le à un [canal]({% link docs/screens/display-controllers.fr.md %}) avec son bouton <i class="bi-box-arrow-in-right"></i>, pour que chaque appareil qui suit le canal affiche le menu — la configuration habituelle pour les tablettes de la salle de jeu.
 

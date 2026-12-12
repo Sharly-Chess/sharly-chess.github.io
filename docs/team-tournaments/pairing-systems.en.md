@@ -40,7 +40,7 @@ _Variation:_ Standard.
 
 ---
 
-## Team Round-Robin
+## Team Round-Robin {#team-round-robin}
 
 Every team meets every other team. The whole schedule, which teams meet in every
 round, is set before the tournament starts, so there are no pairing decisions
@@ -79,7 +79,7 @@ crosstable).
 
 ---
 
-## Team Knock-out
+## Team Knock-out {#team-knock-out}
 
 A **cup** format: the teams are seeded into a **bracket** by pairing number,
 the losing team of each match is out and the winner moves on, until one team is
@@ -128,7 +128,7 @@ points: a Scheveningen has no match points.
 
 ---
 
-## Molter
+## Molter {#molter}
 
 A **fixed-table** system for **small team events over a few rounds** where you
 want everyone playing every round and nobody sitting out. Instead of pairing whole
@@ -142,7 +142,7 @@ _Variation:_ Standard Molter.
 
 ---
 
-## Which one should I use?
+## Which one should I use? {#which-one-should-i-use}
 
 - **Many teams, a handful of rounds** → Team Swiss.
 - **Few teams and you want everyone to meet everyone** → Team Round-Robin.

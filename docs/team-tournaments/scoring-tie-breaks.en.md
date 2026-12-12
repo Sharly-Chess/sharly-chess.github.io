@@ -13,7 +13,7 @@ nav_order: 200
 A team's result in a match is built from its individual boards. Two scores can be
 kept.
 
-## Game points and match points
+## Game points and match points {#game-points-and-match-points}
 
 - **Game points (GP)** — the sum of the individual board results (1 / ½ / 0).
   Always available, on every system.
@@ -27,7 +27,7 @@ configurable (it defaults to a draw under Team Swiss, a win otherwise).
 
 ---
 
-## Primary score
+## Primary score {#primary-score}
 
 You choose the **primary score** for the standings — match points or game points.
 It defaults to **match points** (on systems that have them). The other is the

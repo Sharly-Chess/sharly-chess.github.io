@@ -13,7 +13,7 @@ nav_order: 400
 Les événements par équipes ajoutent quelques types de documents et d'écrans aux
 types habituels.
 
-## Documents
+## Documents {#documents}
 
 - **Feuilles de match** — un tableau par match pour que l'arbitre note les résultats
   des échiquiers et recueille les signatures. (En Molter, où les échiquiers sont
@@ -31,7 +31,7 @@ types habituels.
   systèmes, une ligne par échiquier et une colonne par ronde, disponible dès que les
   équipes sont saisies (voir [Tableaux Molter]({% link docs/team-tournaments/molter-tables.fr.md %})).
 
-## Écrans
+## Écrans {#écrans}
 
 Les affichages à l'écran pour les événements par équipes sont :
 

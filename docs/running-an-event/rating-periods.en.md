@@ -15,7 +15,7 @@ _Sharly Chess_ calls those slices **periods**. You mark the round each one start
 
 ---
 
-## Splitting a tournament
+## Splitting a tournament {#splitting-a-tournament}
 
 The **Split for FIDE (max 30 days)** switch sits under the dates of the [tournament form]({% link docs/running-an-event/creating-a-tournament.en.md %}), and appears only once those dates span more than 30 days.
 
@@ -34,7 +34,7 @@ A period longer than 30 days is refused when you save, and the message names the
 
 ---
 
-## Ratings
+## Ratings {#ratings}
 
 Each slice is rated on the ratings in force when it is played (_FIDE_ handbook `B.01` `1.1.4`: in a tournament lasting longer than 30 days, the opponents' ratings **and titles** are those applying when the games were played).
 
@@ -55,7 +55,7 @@ Norms read each opponent as the round that was played knew them — their rating
 
 ---
 
-## Tie-breaks
+## Tie-breaks {#tie-breaks}
 
 Rule `C.07:10` does not recommend rating-based tie-breaks in a tournament where a player may hold more than one rating, and a tie-break that reads a rating says so on its row in the tie-breaks window.
 
@@ -67,7 +67,7 @@ If you use one anyway, **Rating read by rating-based tie-breaks**, in that same 
 
 ---
 
-## Exporting a slice
+## Exporting a slice {#exporting-a-slice}
 
 The export menu of the tournament lists a **TRF** file per period, below the whole-tournament entry.
 

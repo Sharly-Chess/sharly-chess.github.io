@@ -15,7 +15,7 @@ A screen can be shown on its own, in any number of [rotators]({% link docs/scree
 
 ---
 
-## Screen types
+## Screen types {#screen-types}
 
 _Sharly Chess_ offers seven screen types:
 
@@ -43,7 +43,7 @@ Both are listed together on the **Screens** tab, and both can be used wherever a
 
 ---
 
-## Creating a screen
+## Creating a screen {#creating-a-screen}
 
 To be guided, click **Setup assistant**, beside **Create a screen**: the [setup assistant]({% link docs/screens/setup-assistant.en.md %}) asks what you want to put up and creates the screen, along with a menu, a rotator and a channel if needed.
 
@@ -51,7 +51,7 @@ To set every option yourself, click **Create a screen**, on the **Screens** or *
 
 Most of the options are self-explanatory, but a few deserve more detail.
 
-### Layout
+### Layout {#layout}
 
 - **Designed for** — the [channels]({% link docs/screens/display-controllers.en.md %}) this screen is meant for, such as the projector or the tablets. The screen is then offered first when choosing what these channels show, and carries a badge with the name of each of them wherever it is listed or chosen. Nothing is sent to the channels: it only helps you find the right screen later.
 - **Columns** and **Font size adjustment** — useful when there are just slightly too many players to fit comfortably on the screen: an extra column or a slightly smaller font is often enough.
@@ -78,15 +78,15 @@ Ranking screens, on one page or over several pages, have a checkbox for each col
 
 A ranking screen always says after which round it ranks the players, such as _After round 5_: the last round played, unless you choose a round.
 
-### Menu label
+### Menu label {#menu-label}
 
 The label used for this screen in the [menus]({% link docs/screens/menus.en.md %}) that hold it. If left empty, the name of the tournament is used; a screen over several pages adds the range of each page.
 
-### Timer
+### Timer {#timer}
 
 A [timer]({% link docs/screens/timers.en.md %}) to show on the screen, for example to count down to the next round.
 
-### Alert message
+### Alert message {#alert-message}
 
 An alert message is shown in a yellow band along the bottom of the screen, and scrolls across it if it is too long to fit. It is a powerful tool on a large screen: *"Would players X and Y please enter their result!"*
 
@@ -167,7 +167,7 @@ Tick screens in the list of the **Screens** tab (the box of a type ticks all the
 
 Only the fields you change are applied to the selected screens; the others keep their own values. A field marked **Mixed** has different values on the selected screens. **Delete** deletes all the selected screens.
 
-## The list of screens
+## The list of screens {#the-list-of-screens}
 
 The **Screens** tab shows the screens on one page and the screens over several pages together. The chips above the list filter it by screen type, and the buttons at its top right show it as a **list**, as **cards**, or as **previews** — a live miniature of each screen, which is the quickest way to check them all at a glance. In the previews, a screen over several pages is drawn as a stack of pages, with its number of pages.
 

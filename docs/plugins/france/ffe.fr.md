@@ -31,7 +31,7 @@ L’activation de ce plugin ajoute plusieurs fonctionnalités à _Sharly Chess_�
 - Génération des formulaires de la _FFE_ nécessaires à la gestion des tournois en France.
 - Jeux de règles pour les compétitions **par équipes** françaises, avec leurs règles de composition et la fiche d'appariement _Loubatière_.
 
-## Classements
+## Classements {#classements}
 
 Avec le plug-in _FFE_, les tournois recherchent les classements _FIDE_ d’abord, puis les nationaux, et la **Récupération du classement** est verrouillée sur la séquence _FFE_ de la cadence :
 
@@ -63,11 +63,11 @@ Pour les [événements par équipes]({% link docs/team-tournaments/index.fr.md %
 
 La ligue des joueur·euses peut aussi devenir l'[affiliation de leur équipe]({% link docs/team-tournaments/index.fr.md %}#affiliations), avec **Définir les affiliations** › **Ligue** dans l'onglet **Équipes**. Les jeux de règles retirent aussi des points de partie pour les échiquiers forfaits : voir [Les points fixés par le jeu de règles]({% link docs/running-an-event/bonus-and-penalty-points.fr.md %}#points-set-by-the-rule-set).
 
-### Fiche d'appariement Loubatière
+### Fiche d'appariement Loubatière {#fiche-dappariement-loubatière}
 
 Lorsqu'un tournoi par équipes utilise le jeu de règles **Coupe Jean-Claude Loubatière**, le plug-in ajoute le document **fiche d'appariement Loubatière** — une page par équipe, présentée comme la _fiche d'appariement_ de la FFE, à remplir par l'arbitre.
 
-### Envoi des compétitions par équipes sur le site de la _FFE_
+### Envoi des compétitions par équipes sur le site de la _FFE_ {#envoi-des-compétitions-par-équipes-sur-le-site-de-la-ffe}
 
 Les tournois par équipes ne sont pas envoyés sur le site de la _FFE_ sous forme de fichier _Papi_, mais par le **module Équipes** du site : _Sharly Chess_ se connecte avec le compte de groupe, inscrit les équipes du tournoi et remplit une **feuille de match** par match et par ronde avec les numéros de licence des joueur·euses, les résultats et les scores ajustés. Les feuilles qui ne correspondent plus à un appariement sont supprimées, le classement est recalculé sur le site et la place de chaque équipe est celle de son classement dans _Sharly Chess_. Les feuilles sont enregistrées visibles.
 
@@ -88,11 +88,11 @@ Chaque joueur·euse doit avoir un numéro de licence _FFE_ et chaque équipe doi
 {: .note }
 > :information_source: Pour les rondes [Molter]({% link docs/team-tournaments/molter-tables.fr.md %}), le site attend une feuille par paire d'équipes : _Sharly Chess_ découpe chaque ronde en conséquence, répartit la pénalité de forfait d'une équipe sur ses feuilles pour qu'aucune ne devienne négative, et n'envoie pas de points de match, la coupe classant les phases Molter aux seuls points de partie.
 
-### Export des tournois par équipes au format _Papi_
+### Export des tournois par équipes au format _Papi_ {#export-des-tournois-par-équipes-au-format-papi}
 
 Les tournois par équipes peuvent aussi être exportés dans un fichier _Papi_. Le format _Papi_ ne connaissant pas les compétitions par équipes, le fichier décrit un **tournoi individuel au système suisse**, où chaque échiquier est une partie à part entière et où les joueur·euses sont classé·es aux points de parties. Les équipes, les points de match et les bonus / pénalités ne sont pas exportés, et un·e joueur·euse de la liste qui n'a pas été aligné·e à une ronde reçoit un exempt à zéro point.
 
-## Tournois de plus de 30 jours
+## Tournois de plus de 30 jours {#tournois-de-plus-de-30-jours}
 
 Cette section décrit le côté _FFE_ des [tournois de plus de 30 jours]({% link docs/running-an-event/rating-periods.fr.md %}), découpés en périodes pour la _FIDE_.
 
@@ -109,7 +109,7 @@ Seul le tournoi est rendu visible sur le site de la _FFE_ ; les tranches sont d
 
 Un point à prévoir : la _FFE_ ferme une homologation une fois sa tranche envoyée à la _FIDE_. Demandez à la fédération de rouvrir la première, afin de pouvoir continuer à y publier les résultats complets du tournoi.
 
-## Affichage des tournois sur le site de la _FFE_
+## Affichage des tournois sur le site de la _FFE_ {#affichage-des-tournois-sur-le-site-de-la-ffe}
 
 Les affichages des tournois dans _Sharly Chess_ et sur le site de la _FFE_ peuvent différer :
 - _Sharly Chess_ enregistre les numéros des échiquiers lors de l'appariement des rondes et les appariements manuels ultérieurs, alors que le site de la _FFE_ calcule les numéros des échiquiers à chaque affichage ; de ce fait, les numéros et l'ordre des échiquiers peuvent être différents.
@@ -118,7 +118,7 @@ Les affichages des tournois dans _Sharly Chess_ et sur le site de la _FFE_ peuve
 
 Dans tous les cas, le classement affiché par _Sharly Chess_ et celui du site web de la _FFE_ sont strictement les mêmes. 
 
-## Foire Aux Questions
+## Foire Aux Questions {#foire-aux-questions}
 
 {% details Pourquoi les classements des joueur·euses ne correspondent-ils pas entre la base _FFE_ en ligne et la base _FFE_ locale ? %}
 

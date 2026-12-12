@@ -3,12 +3,13 @@ layout: page
 title: L'association Sharly Chess
 permalink: /association/
 page_id: about-us
+stable_link: false
 nav_order: 2200
 ---
 
 # L'association _Sharly Chess_
 
-## Objet
+## Objet {#objet}
 
 Sharly Chess est une association « Loi 1901 » dont l'objet est de faciliter le développement et promouvoir le logiciel du même nom, ensemble d’outils informatiques permettant la gestion de tournois d’échecs à destination des organisateur·ices et des arbitres.
 
@@ -16,7 +17,7 @@ La gouvernance du projet _Sharly Chess_ (stratégie, orientation, priorisation, 
 
 Voir les [statuts de l'association](/assets/docs/sharly-chess-statuts-20250317-s.pdf).
 
-## Composition
+## Composition {#composition}
 
 Les membres de l'association sont :
 
@@ -31,7 +32,7 @@ Le bureau de l'association est :
 * **Trésorier** : Sammy PLAT
 * **Secrétaire** : Timothy ARMES
 
-## Immatriculation
+## Immatriculation {#immatriculation}
 
 - D-U-N-S® : 285044204
 - RNA : W353025006 (Registre National des Associations)

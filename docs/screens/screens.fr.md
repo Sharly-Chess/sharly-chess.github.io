@@ -15,7 +15,7 @@ Un écran peut être affiché seul, dans autant d'[écrans rotatifs]({% link doc
 
 ---
 
-## Types d'écran
+## Types d'écran {#types-décran}
 
 _Sharly Chess_ propose sept types d'écran :
 
@@ -43,7 +43,7 @@ Les deux sont listés ensemble dans l'onglet **Écrans**, et s'utilisent partout
 
 ---
 
-## Créer un écran
+## Créer un écran {#créer-un-écran}
 
 Pour être guidé·e, cliquez sur **Assistant de création**, à côté de **Créer un écran** : l'[assistant de création]({% link docs/screens/setup-assistant.fr.md %}) vous demande ce que vous voulez mettre en place, et crée l'écran, avec un menu, un écran rotatif et un canal si besoin.
 
@@ -51,7 +51,7 @@ Pour régler vous-même toutes les options, cliquez sur **Créer un écran**, da
 
 La plupart des options sont explicites, mais certaines méritent quelques précisions.
 
-### Présentation
+### Présentation {#présentation}
 
 - **Conçu pour** — les [canaux]({% link docs/screens/display-controllers.fr.md %}) auxquels cet écran est destiné, comme le vidéoprojecteur ou les tablettes. L'écran est alors proposé en premier quand vous choisissez ce qu'affichent ces canaux, et porte un badge au nom de chacun d'eux partout où il est listé ou choisi. Rien n'est envoyé aux canaux : cela vous aide seulement à retrouver le bon écran plus tard.
 - **Colonnes** et **Ajustement de la taille de police** — utiles quand il y a juste un peu trop de joueur·euses pour tout faire tenir confortablement à l'écran : une colonne de plus ou une police un peu plus petite suffit souvent.
@@ -78,15 +78,15 @@ Les écrans de classement, sur une page ou sur plusieurs pages, ont une case par
 
 Un écran de classement indique toujours après quelle ronde il classe les joueur·euses, par exemple _Après la ronde 5_ : la dernière ronde jouée, sauf si vous choisissez une ronde.
 
-### Libellé de menu
+### Libellé de menu {#libellé-de-menu}
 
 Le libellé utilisé pour cet écran dans les [menus]({% link docs/screens/menus.fr.md %}) qui le contiennent. S'il est laissé vide, le nom du tournoi est utilisé ; un écran sur plusieurs pages y ajoute la plage de chaque page.
 
-### Chronomètre
+### Chronomètre {#chronomètre}
 
 Un [chronomètre]({% link docs/screens/timers.fr.md %}) à afficher sur l'écran, par exemple pour le compte à rebours avant la prochaine ronde.
 
-### Message d'alerte
+### Message d'alerte {#message-dalerte}
 
 Un message d'alerte s'affiche dans un bandeau jaune en bas de l'écran, et défile s'il est trop long pour tenir. C'est un outil très efficace sur un grand écran : *« Les joueur·euses X et Y sont prié·es de saisir leur résultat ! »*
 
@@ -167,7 +167,7 @@ Cochez des écrans dans la liste de l'onglet **Écrans** (la case d'un type coch
 
 Seuls les champs modifiés sont appliqués aux écrans sélectionnés ; les autres gardent leurs propres valeurs. Un champ marqué **Valeurs différentes** n'a pas la même valeur sur les écrans sélectionnés. **Supprimer** supprime tous les écrans sélectionnés.
 
-## La liste des écrans
+## La liste des écrans {#la-liste-des-écrans}
 
 L'onglet **Écrans** affiche ensemble les écrans sur une page et les écrans sur plusieurs pages. Les pastilles au-dessus de la liste la filtrent par type d'écran, et les boutons en haut à droite l'affichent sous forme de **liste**, de **cartes** ou d'**aperçus** — une miniature en direct de chaque écran, le moyen le plus rapide de tous les vérifier d'un coup d'œil. Dans les aperçus, un écran sur plusieurs pages apparaît comme une pile de pages, avec son nombre de pages.
 

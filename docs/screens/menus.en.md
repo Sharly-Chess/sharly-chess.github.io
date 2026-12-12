@@ -17,7 +17,7 @@ A **menu** lets people move between screens themselves: a navigation bar at the 
 
 ---
 
-## Creating a menu
+## Creating a menu {#creating-a-menu}
 
 The [setup assistant]({% link docs/screens/setup-assistant.en.md %}) creates a menu for you when people need one: to pick their tournament on a result entry or check-in tablet, or to pick the page of a screen over several pages. Such a menu is named after what it is for, such as _Result entry_.
 
@@ -29,7 +29,7 @@ To create one yourself, click **Create a menu** on the **Display → Menus** tab
 
 ---
 
-## Choosing what a menu holds
+## Choosing what a menu holds {#choosing-what-a-menu-holds}
 
 Click the menu's **Content** button. It can hold two kinds of entries:
 
@@ -44,7 +44,7 @@ The label of each entry is the **menu label** of the screen; if it is empty, a l
 
 ---
 
-## Showing a menu
+## Showing a menu {#showing-a-menu}
 
 A menu has its own address, which opens it on its first entry. Open it with its <i class="bi-eye"></i> **view** button, on this computer or on a device on the network, or send it to a [channel]({% link docs/screens/display-controllers.en.md %}) with its <i class="bi-box-arrow-in-right"></i> button, so that every device following the channel shows the menu — the usual setup for the tablets of the playing hall.
 

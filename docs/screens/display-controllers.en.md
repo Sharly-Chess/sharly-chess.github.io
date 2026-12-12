@@ -19,7 +19,7 @@ Channels are optional, and many events don't need one. When you do use them, it 
 
 ---
 
-## Creating a channel
+## Creating a channel {#creating-a-channel}
 
 On the **Display → Channels** tab, click **Create a channel** and give it a name that will help you recognise the device, such as _iPad_, _Projector_, _Hall_, _Entrance_ or _Arbiters_. The name starts empty, and the examples are shown in the field until you type one.
 
@@ -31,7 +31,7 @@ What is designed for a channel carries a badge with the channel's name wherever 
 
 ---
 
-## Connecting a device
+## Connecting a device {#connecting-a-device}
 
 For a projector or a monitor plugged into this computer, open the channel with its <i class="bi-eye"></i> **Go to the channel** button, then move the window to the projector and show it full screen. No network is needed.
 
@@ -43,7 +43,7 @@ Players and spectators can also find the public channels on the event's [Display
 
 ---
 
-## Choosing what a channel shows
+## Choosing what a channel shows {#choosing-what-a-channel-shows}
 
 A channel shows one thing at a time, and what you send decides how it behaves:
 
@@ -62,7 +62,7 @@ Every device following the channel changes within a few seconds.
 
 ---
 
-## Watching the channels
+## Watching the channels {#watching-the-channels}
 
 The **Channels** tab can show the channels as a **list**, as **cards**, or as **previews**: a live miniature of what each channel is currently showing, which lets you check all the devices of the hall from the arbiter's table.
 

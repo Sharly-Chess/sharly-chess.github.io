@@ -22,7 +22,7 @@ Each pairs **players** against each other. Team tournaments have their own syste
 
 ---
 
-## Swiss
+## Swiss {#swiss}
 
 Players are paired round by round according to their current standings, so that
 players on similar scores meet. It handles any number of players and is the usual
@@ -45,7 +45,7 @@ _Variations:_
 
 ---
 
-## Round-Robin
+## Round-Robin {#round-robin}
 
 Every player meets every other player. The whole schedule, who meets whom and
 with which colours in every round, is set before the tournament starts, so there
@@ -62,7 +62,7 @@ _Variations:_
 - **Double-round custom schedule** — double round-robin on a schedule you build
   yourself.
 
-### The schedule
+### The schedule {#the-schedule}
 
 A Berger tournament is paired with **Pair tournament**, which pairs every round
 from the Berger tables, following the Berger numbers set in the pairing
@@ -134,7 +134,7 @@ than half** of their games is dropped from the final standings and their games
 are annulled — they no longer count in the opponents' scores and tie-breaks
 (the results stay in the crosstable).
 
-### Replacing a player
+### Replacing a player {#replacing-a-player}
 
 Once a round-robin is closed to newcomers, a player who leaves can still be
 replaced. Add the replacement from the players tab as usual: when the
@@ -167,7 +167,7 @@ submitting the tournament.
 
 ---
 
-## Knock-out
+## Knock-out {#knock-out}
 
 A **cup** format: the players are seeded into a **bracket**, the loser of each
 match is out and the winner moves on, until one player is left. The number of
@@ -190,7 +190,7 @@ _Variations:_
 
 ---
 
-## Keizer
+## Keizer {#keizer}
 
 A **ranking-value** system built for **long-running club tournaments** — a weekly
 evening championship over many rounds, where not everyone plays every week. Rather
@@ -204,7 +204,7 @@ _Variation:_ Keizer.
 
 ---
 
-## Which one should I use?
+## Which one should I use? {#which-one-should-i-use}
 
 - **More players than rounds** → Swiss (add an [acceleration]({% link docs/running-an-event/accelerations.en.md %}) for a large field over few rounds).
 - **A small field where everyone should meet everyone** → Round-Robin.

@@ -21,7 +21,7 @@ The **Create a screen** menu still opens the usual screen form, which gives you 
 
 ---
 
-## Choosing what to put up
+## Choosing what to put up {#choosing-what-to-put-up}
 
 The assistant starts with a choice of goals:
 
@@ -37,11 +37,11 @@ The pairings by player screens do not exist in a team event, so that goal is not
 
 ---
 
-## Answering the questions
+## Answering the questions {#answering-the-questions}
 
 The assistant then asks its questions one at a time. On the left, the stage rail — **Content**, **Layout**, **Channel**, **Create** — shows the question being asked under its stage, and gathers the answers given so far: click one to go back to its question, or use **Back**. Back from the first question returns to the goals. The answers are put in words when they would not say what they answer on their own: _Unpaired players hidden_ rather than _No_, _3 pages_ rather than _3_.
 
-### Showing something
+### Showing something {#showing-something}
 
 For the goals that show information on a display, the assistant asks:
 
@@ -52,7 +52,7 @@ For the goals that show information on a display, the assistant asks:
 
 The pairings by player and pairings by board goals add a few questions of their own, such as the display format of the players, or, in a team event, whether to show the team matches only.
 
-### Showing the standings
+### Showing the standings {#showing-the-standings}
 
 The standings goal first asks **what to show**:
 
@@ -61,7 +61,7 @@ The standings goal first asks **what to show**:
 
 With several round robins, the assistant asks **how to show the grids**: all on one page, one above the other; one page per grid, turning by themselves, which creates a [rotator]({% link docs/screens/rotators.en.md %}) showing them in turn; or one page per grid, with a menu to pick the grid.
 
-### Letting the players enter something
+### Letting the players enter something {#letting-the-players-enter-something}
 
 For the goals where players check in or enter their results, the assistant asks:
 
@@ -71,7 +71,7 @@ For the goals where players check in or enter their results, the assistant asks:
 
 When the event has a single tournament, the assistant skips the questions about tournaments, and the goals start directly with one page or several.
 
-### Choosing the channel
+### Choosing the channel {#choosing-the-channel}
 
 Every goal ends with the [channel]({% link docs/screens/display-controllers.en.md %}) the screen is designed for. A channel is an address you open once on a display — a projector, a television, a tablet — after which you choose what the display shows from _Sharly Chess_, without going back to the display. You can:
 
@@ -83,7 +83,7 @@ What the assistant creates is marked as **designed for** the channel: it comes f
 
 ---
 
-## Creating everything
+## Creating everything {#creating-everything}
 
 The last step lists what the answers will create: a new channel first, with its name, then the screens and the tournaments they show, the menu or the rotator with its name, and which of them is designed for the channel. Beside **Back**:
 

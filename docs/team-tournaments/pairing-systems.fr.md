@@ -41,7 +41,7 @@ _Variation :_ Standard.
 
 ---
 
-## Toutes‑rondes par équipes
+## Toutes‑rondes par équipes {#toutesrondes-par-équipes}
 
 Chaque équipe rencontre toutes les autres. Le calendrier complet, quelles équipes
 se rencontrent à chaque ronde, est fixé avant le début du tournoi : aucune
@@ -86,7 +86,7 @@ annulés — ils ne comptent plus dans les scores et départages des autres équ
 
 ---
 
-## Coupe par équipes
+## Coupe par équipes {#coupe-par-équipes}
 
 Un format de **coupe** : les équipes sont réparties dans un **tableau** selon
 leur numéro d'appariement, l'équipe perdante de chaque match est éliminée et la
@@ -143,7 +143,7 @@ points de partie : un Scheveningen n'a pas de points de match.
 
 ---
 
-## Molter
+## Molter {#molter}
 
 Un système à **tableau fixe** pour les **petits tournois par équipes en quelques
 rondes** où l'on veut que tout le monde joue à chaque ronde, sans exempt. Au lieu
@@ -158,7 +158,7 @@ _Variation :_ Molter standard.
 
 ---
 
-## Lequel choisir ?
+## Lequel choisir ? {#lequel-choisir}
 
 - **Beaucoup d'équipes, quelques rondes** → Suisse par équipes.
 - **Peu d'équipes et chacune doit rencontrer toutes les autres** → Toutes‑rondes.

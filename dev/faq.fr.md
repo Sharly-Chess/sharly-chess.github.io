@@ -8,7 +8,7 @@ nav_order: 800
 
 # Foire Aux Questions
 
-## L'application
+## L'application {#lapplication}
 
 {% details Peut-on restreindre l'accès à l'interface d'arbitrage ? %}
   L'interface d'administration, qui permet toutes les opérations sur le serveur, est accessible depuis le serveur seulement, sur l'URL locale (`http://localhost` ou `http://127.0.0.1`).
@@ -69,7 +69,7 @@ Ceci est encore plus important si vous utilisez un départage basé sur les clas
   Vos évènements et vos paramètres sont copiés dans la nouvelle version, et les données de la version précédente sont conservées.
 {% enddetails %}
 
-## Problèmes sous Windows
+## Problèmes sous Windows {#problèmes-sous-windows}
 
 Pour l'installation elle-même, y compris _Microsoft Defender SmartScreen_ et les antivirus, voir le [guide d'installation]({% link docs/getting-started/installation.fr.md %}).
 

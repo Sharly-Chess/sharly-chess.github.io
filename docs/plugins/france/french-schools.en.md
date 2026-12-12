@@ -28,7 +28,7 @@ When enabled for an event, it:
 * Creates the schools when importing from ChessEvent and Papi
 * Includes the school in data sheet exports
 
-## Usage
+## Usage {#usage}
 
 To make full use of this plugin, first download the **schools database** to your local machine via the **_Data sources_** section in the sidebar.
 

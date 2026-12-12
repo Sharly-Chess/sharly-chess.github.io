@@ -16,7 +16,7 @@ The players of an event linked to _Sharly-Chess.com_ can check in from their own
 
 ---
 
-## Opening the online check-in
+## Opening the online check-in {#opening-the-online-check-in}
 
 The online check-in of each tournament is opened and closed in either place:
 
@@ -27,7 +27,7 @@ Players get a personal link to the check-in page, which needs no login, in their
 
 ---
 
-## How players check in
+## How players check in {#how-players-check-in}
 
 Players open the check-in page of the event from:
 
@@ -37,17 +37,17 @@ Players open the check-in page of the event from:
 
 They then check in for each of their tournaments, and can undo it until the check-in closes.
 
-### Proof of presence
+### Proof of presence {#proof-of-presence}
 
 To make sure players check in from the venue, not from home, you can set a **presence code** on the **Check-in** page of the event: players must then type it to check in. Without one, players can check in from anywhere. Display it at the venue; the printed QR code shows it too, and fills it in for the players who scan it.
 
-### Players who must check in at the desk
+### Players who must check in at the desk {#players-who-must-check-in-at-the-desk}
 
 A player's online check-in can be disabled (**Disable online check-in** in the player's details on the site): that player must then check in at the desk.
 
 ---
 
-## In _Sharly Chess_
+## In _Sharly Chess_ {#in-sharly-chess}
 
 While an online check-in is open and **Synchronize automatically** is on (see [Synchronisation]({% link docs/events/synchronisation.en.md %}#registrations-and-tournament-settings)), _Sharly Chess_ fetches the check-ins every minute, and whenever the check-in list is displayed. The players checked in online appear checked in, like those checked in at the desk, and a player checked in at the desk appears checked in on the site.
 

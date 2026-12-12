@@ -68,7 +68,7 @@ est consignée dans le [journal]({% link docs/running-an-event/journal.fr.md %})
 
 ---
 
-## Systèmes d'appariement
+## Systèmes d'appariement {#systèmes-dappariement}
 
 Cinq systèmes apparient les équipes ; choisissez celui qui convient à votre
 format (voir [Systèmes d'appariement par équipes]({% link docs/team-tournaments/pairing-systems.fr.md %})) :
@@ -91,7 +91,7 @@ format (voir [Systèmes d'appariement par équipes]({% link docs/team-tournament
 
 ---
 
-## Décompte des points
+## Décompte des points {#décompte-des-points}
 
 Les résultats d'équipe s'agrègent sur les échiquiers :
 
@@ -109,7 +109,7 @@ standards (Buchholz, Sonneborn‑Berger, confrontation directe…). Voir [Décom
 
 ---
 
-## Documents et écrans
+## Documents et écrans {#documents-et-écrans}
 
 Les tournois par équipes ajoutent les **classements par équipes**, les **feuilles
 de match**, la **grille toutes-rondes** (toutes‑rondes), et à l'écran l'affichage du

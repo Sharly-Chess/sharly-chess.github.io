@@ -24,7 +24,7 @@ form where you pick the pairing system.
 
 ---
 
-## Methods
+## Methods {#methods}
 
 | Method | Notes |
 |---|---|
@@ -37,7 +37,7 @@ form where you pick the pairing system.
 
 ---
 
-## Settings
+## Settings {#settings}
 
 The settings depend on the method:
 
@@ -58,7 +58,7 @@ The settings depend on the method:
 
 ---
 
-## Initial score: chaining tournaments
+## Initial score: chaining tournaments {#initial-score-chaining-tournaments}
 
 The **Initial score** system gives players a starting number of pairing points.
 These can be **carried over from another tournament** — choosing a source event

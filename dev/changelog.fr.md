@@ -9,35 +9,35 @@ separator: true
 
 # Changelog
 
-## Version 5.3.5 - 4 décembre 2026
+## Version 5.3.5 - 4 décembre 2026 {#v5.3.5}
 - Les textes des chevalets et des diplômes peuvent s'accorder au genre des joueur·euses, à un nombre et aux classements
 - Les équipes envoyées au module équipes du site de la _FFE_ sont enregistrées sous le club de leur affiliation
 
-## Version 5.3.4 - 1er décembre 2026
+## Version 5.3.4 - 1er décembre 2026 {#v5.3.4}
 - Sous Windows, _Sharly Chess_ démarre à nouveau lorsque le Contrôle intelligent des applications est activé
 
-## Version 5.3.3 - 30 novembre 2026
+## Version 5.3.3 - 30 novembre 2026 {#v5.3.3}
 - L'onglet Paramètres de la fenêtre de l'application s'ouvre immédiatement, et le passage d'un onglet à l'autre est plus rapide
 - _Sharly Chess_ envoie une fois par jour des statistiques d'utilisation anonymes
 - Une recherche de joueur liste les noms composés avec les noms par lesquels la recherche commence
 - Le badge « Hors mode _FIDE_ » n'est affiché que dans le titre de l'onglet des appariements et dans l'onglet des tournois
 - Un écran peut être transformé en écran paginé, et inversement, depuis sa fenêtre de modification
 
-## Version 5.3.2 - 28 novembre 2026
+## Version 5.3.2 - 28 novembre 2026 {#v5.3.2}
 - Sous Linux, les appariements fonctionnent à nouveau sur les ordinateurs au processeur ancien
 - Un résultat saisi sur un écran de saisie choisi dans le menu d'un canal est à nouveau enregistré
 - La mise en page d'un écran peut être ajustée en direct, depuis l'écran ou sa fenêtre de modification
 
-## Version 5.3.1 - 27 novembre 2026
+## Version 5.3.1 - 27 novembre 2026 {#v5.3.1}
 - L'assistant de création d'écrans affiche ce qu'il crée sur le canal choisi
 - L'assistant de création d'écrans demande la présentation avant les tournois, avec une page par tournoi aussi pour les écrans de pointage, d'appariements et de classement
 - Plusieurs écrans du même type peuvent être modifiés ou supprimés en une fois
 - Les départages du championnat de France scolaire commencent par les points
 
-## :point_right: Version 5.3.0 - 25 novembre 2026
+## :point_right: Version 5.3.0 - 25 novembre 2026 {#v5.3.0}
 *La version 5.3 repense la configuration des écrans. Lisez [Les écrans repensés dans Sharly Chess 5.3]({% link _posts/2026-11-25-display.fr.md %}) pour une vue d'ensemble.*
 
-### Affichage
+### Affichage {#v5.3.0-affichage}
 
 - Un seul onglet [Affichage]({% link docs/screens/index.fr.md %}), avec un guide qui explique comment tout s'articule
 - Les pilotes d'afficheur sont renommés [canaux]({% link docs/screens/display-controllers.fr.md %}), et peuvent afficher tout écran, page, écran rotatif ou menu, pilotés depuis l'ordinateur de l'arbitre
@@ -51,7 +51,7 @@ separator: true
 - Des [chronomètres]({% link docs/screens/timers.fr.md %}) plus simples, qui peuvent reprendre le calendrier d'un tournoi
 - Les écrans se mettent à jour en temps-réel sans délai, et gardent toujours leurs couleurs claires
 
-### Gestion de l'évènement
+### Gestion de l'évènement {#v5.3.0-gestion-de-lévènement}
 
 - Une page Journal consigne ce qui est fait sur un évènement, par qui et d'où
 - Les onglets des joueur·euses et des appariements suivent les résultats et pointages saisis ailleurs, sans rechargement
@@ -59,24 +59,24 @@ separator: true
 - Les résultats peuvent être saisis sur une ronde non publiée, après l'avoir déverrouillée
 - Une sauvegarde faite à la main peut recevoir un commentaire
 
-### Toutes-rondes
+### Toutes-rondes {#v5.3.0-toutes-rondes}
 
 - Un·e joueur·euse qui quitte un toutes-rondes individuel peut être remplacé·e par un·e nouvel·le venu·e
 - La classement d'un toutes-rondes joué jusqu'au bout sans publier ses rondes peut être généré
 
-### Documents
+### Documents {#v5.3.0-documents}
 
 - Des diplômes pour les joueur·euses d'une catégorie de prix
 - On peut choisir les colonnes à imprimer pour la liste des joueur·euses et la liste de pointage 
 
-### Autres améliorations
+### Autres améliorations {#v5.3.0-autres-améliorations}
 
 - Une équipe peut avoir une table fixe
 - Chaque tournoi peut recevoir sa propre localisation depuis _Sharly-Chess.com_
 - Les compétitions par équipes _FFE_ ne sont téléversées qu'à la demande, avec une confirmation avant de vider un groupe
 - Des raccourcis clavier dans l'onglet des joueur·euses et pour les boutons doubles
 
-## Version 5.2.9 - 18 novembre 2026
+## Version 5.2.9 - 18 novembre 2026 {#v5.2.9}
 - _Sharly Chess_ ne plante plus lors d'un clic sur les boutons Plugins et Logs de la console
 - Une ronde par équipes est appariée sur les points de match du classement, et non plus sur les points du résultat obtenu sur l'échiquier, lorsqu'une pénalité ou un bonus en points de partie modifie le résultat d'un match (par exemple, la pénalité pour une partie perdue par forfait en Coupe Jean-Claude Loubatière, qui transforme un match nul en défaite)
 - Dans un tournoi Molter, une équipe comptant moins de joueur·euses que d'échiquiers n'empêche plus l'ouverture des appariements des rondes suivantes, et les échiquiers qu'elle laisse vides ne sont pénalisés que dans les rondes déjà appariées
@@ -84,7 +84,7 @@ separator: true
 - Les modèles de chevalets peuvent imprimer les points des joueur·euses, et les chevalets des joueur·euses leur rang au classement, de sorte qu'un modèle peut servir à imprimer des diplômes en fin de tournoi ; les chevalets d'appariement impriment les points de chaque joueur·euse avant la ronde. Les modèles peuvent aussi imprimer le nombre de rondes, le nombre de joueur·euses et le maximum de points du tournoi, pour imprimer un score sous la forme « 6½ / 9 » ou un rang sous la forme « 3e sur 42 »
 - L'envoi d'une compétition par équipes au module Équipes du site de la _FFE_ n'enregistre plus que les feuilles de match modifiées, si bien qu'un envoi prend quelques secondes au lieu de plusieurs minutes après plusieurs rondes jouées. Les envois d'un même tournoi ne s'exécutent plus en parallèle, ce qui pouvait inscrire une équipe deux fois ou supprimer les feuilles de match de l'autre envoi, et les résultats saisis pendant un envoi sont transmis par l'envoi suivant au lieu d'être considérés comme déjà envoyés. Un site de la _FFE_ qui ne répond plus ne bloque plus les envois, et un envoi qui échoue est retenté après 1, 5 puis 15 minutes
 
-## Version 5.2.8 - 15 novembre 2026
+## Version 5.2.8 - 15 novembre 2026 {#v5.2.8}
 - Lorsqu'une page est ré-affichée via le bouton Précédent du navigateur, chaque liste déroulante n'est générée qu'une seule fois ; on évite ainsi l'apparition d'une seconde copie inerte à côté du sélecteur de l'onglet des appariements, ce qui rendait auparavant le sélecteur de tournoi inutilisable
 - _Sharly Chess_ ne se fige plus en attendant une réponse d'Internet : les requêtes vers _Sharly-Chess.com_ et d'autres services en ligne — comme les moteurs d'appariement ou la vérification des mises à jour — s'exécutent désormais en arrière-plan. L'interface (écrans, tablettes, etc.) reste donc parfaitement réactive. Sur un réseau dont la résolution de noms n'est pas encore opérationnelle (par exemple, lors de l'établissement d'une connexion via un point d'accès mobile), _Sharly-Chess.com_ est désormais signalé comme inaccessible après 3 secondes, évitant ainsi le blocage complet de l'application pendant environ 30 secondes à chaque tentative
 - Lorsqu'un)e joueur·euse trouvé via la fonction de recherche en remplace un·e autre, il·elle conserve les informations associées au·à la joueur·euse remplacé·e (commentaires, mél, téléphone, montants dus ou réglés, numéro d'échiquier fixe et byes), au lieu que ces champs soient effacés
@@ -94,7 +94,7 @@ separator: true
 - Sur un écran de saisie géré par un contrôleur d'affichage, sélectionner une partie ouvre bien la fenêtre de résultat correspondante, évitant ainsi une erreur qui pouvait parfois ouvrir la fenêtre d'un autre échiquier (par exemple, afficher l'échiquier 1 alors que l'on a sélectionné l'échiquier 25)
 - Les coups illégaux enregistrés sur un écran de saisie ne sont désormais visibles que par le personnel autorisé à les consigner, et non plus par tous les joueurs consultant l'écran
 
-## Version 5.2.7 - 13 novembre 2026
+## Version 5.2.7 - 13 novembre 2026 {#v5.2.7}
 - Sous macOS, la fenêtre de l'application est redimensionnée une seule fois pour s'adapter à l'onglet affiché, en conservant sa position supérieure fixe ; elle ne se déplace plus inutilement lors de son agrandissement vers l'onglet des paramètres
 - Lorsque l'intitulé d'un champ passe au-dessus de sa zone de saisie, les boutons situés à côté du champ (comme ceux relatifs à l'établissement scolaire, à l'affiliation à une équipe, aux étiquettes ou au modèle de fiche de table) s'alignent désormais sur la zone de saisie plutôt que sur l'intitulé ; ce dernier est ainsi clairement dissocié du champ situé au-dessus
 - Le bouton Modèles des chevalets permet à nouveau d'accéder à l'éditeur, au lieu de se contenter de fermer la fenêtre des documents
@@ -103,7 +103,7 @@ separator: true
 - L'ouverture du formulaire d'un tournoi par équipes — pour modification ou duplication — ne génère plus d'exception non interceptée : les listes du plug-in _FFE_ ne sont désormais interrogées qu'une seule fois au lieu de deux, et les requêtes annulées par le navigateur ne sont plus consignées comme des erreurs
 - Le bouton Ajouter associé au champ Établissement scolaire est désormais disponible dès l'ouverture du formulaire joueur, que la base de données des établissements scolaires français soit installée ou non ; par ailleurs, ce champ bénéficie désormais du même espacement que les autres éléments du formulaire
 
-## Version 5.2.6 - 13 novembre 2026
+## Version 5.2.6 - 13 novembre 2026 {#v5.2.6}
 - Sous Windows, un événement importé alors que _Sharly Chess_ était exécuté en tant qu'administrateur peut désormais être ouvert même lorsque le logiciel est lancé en mode utilisateur normal, sans être bloqué par Windows. Les événements déjà bloqués peuvent être rendus accessibles en exécutant la commande `icacls "%LOCALAPPDATA%\Sharly Chess\data" /reset /t` depuis une invite de commande ouverte en mode administrateur ; cette opération doit être effectuée avant la mise à jour pour permettre le transfert de ces événements vers la nouvelle version
 - Le navigateur s'ouvre dès le démarrage de _Sharly Chess_, sans attendre indéfiniment le chargement de la page d'accueil ; par ailleurs, les événements qui ne peuvent pas être ouverts ne ralentissent plus l'affichage des autres pages
 - Sous Windows, après une mise à jour, _Sharly Chess_ est relancé avec les privilèges de l'utilisateur courant, et non plus en tant qu'administrateur
@@ -128,12 +128,12 @@ separator: true
 - En cas de réseau lent, la fenêtre de saisie des résultats n'affiche plus les boutons de la partie précédente pendant le chargement de la partie suivante ; cela évitait qu'un résultat saisi pour la partie précédente ne soit enregistré par erreur à la place de celui choisi pour la partie en cours
 - Si le résultat d'une partie est modifié depuis un autre appareil après l'ouverture de la fenêtre de saisie, toute saisie effectuée sur cette fenêtre est refusée et un avertissement s'affiche ; par ailleurs, une action non autorisée, saisie deux fois ou transmise deux fois en raison d'un réseau lent, n'est comptabilisée qu'une seule fois.
 
-## Version 5.2.5 - 10 novembre 2026
+## Version 5.2.5 - 10 novembre 2026 {#v5.2.5}
 - Sur les chevalets d'équipe standard, le nom du capitaine est désormais imprimé sous le nom de l'équipe plutôt qu'au-dessus du nom de l'événement ; Par ailleurs, dans l'interface d'administration, les aperçus des modèles de fiches d'identification sont présentés avec un contour visible, permettant ainsi de distinguer les bords de chaque fiche (pour le thème clair)
 - Un nouveau rapport de norme d'arbitre permet de préremplir le formulaire de norme d'Arbitre _FIDE_ (FA1) ou d'Arbitre International (IA1) pour le·la candidat·e sélectionné·e, en y intégrant les données des tournois choisis ainsi que le nom du·de la signataire (lorsqu'il est renseigné). Chaque champ reste modifiable avant l'impression ou le téléchargement du formulaire au format Word.
 - Pour les joueur·euses non classé·es, le système utilise désormais l'estimation fournie par la liste de la _FFE_ (conformément au site fédéral) lorsque celle-ci diffère de l'estimation théorique liée à leur catégorie d'âge. Il peut s'agir, par exemple, d'une estimation spécifique demandée par le club, ou d'un classement de 1399 pour un·e joueur·euse ayant perdu son classement _FIDE_ dans une cadence donnée — remplaçant ainsi l'estimation par défaut basée sur l'âge (comme 799 pour un·e joueur·euse U10 en cadence rapide). De même, si la liste attribue encore à unŸe joueur·euse l'estimation d'une catégorie d'âge inférieure (alors qu'il·elle a depuis changé de catégorie), celle-ci est automatiquement remplacée par l'estimation correspondant à sa catégorie actuelle. Lors de la vérification des classements, ces estimations sont proposées pour les joueur·euses participant aux événements existants ; elles ne sont plus distinguées comme étant des valeurs saisies manuellement par l'arbitre
 
-## Version 5.2.4 - 9 novembre 2026
+## Version 5.2.4 - 9 novembre 2026 {#v5.2.4}
 - Les listes d'événements sont mises à jour en fonction de l'installation ou de la désinstallation des plugins ; ainsi, un événement nécessitant un module peut être ouvert dès que celui-ci est installé, sans qu'il soit nécessaire d'actualiser la page
 - Dans toutes les listes pouvant être réorganisées par glisser-déposer, l'emplacement où l'élément déplacé sera déposé est matérialisé par un espace vide, plutôt que par une seconde copie de l'élément
 - Sur les écrans larges, l'onglet Tournois affiche trois cartes par ligne au lieu de deux
@@ -146,10 +146,10 @@ separator: true
 - Dans le document Statistiques exporté au format PDF, le nombre correspondant est affiché à l'extrémité de chaque barre
 - Dans le sélecteur d'équipes des documents, les équipes sont classées par nom plutôt que selon l'ordre des appariements
 
-## Version 5.2.3 - 7 novembre 2026
+## Version 5.2.3 - 7 novembre 2026 {#v5.2.3}
 - La recherche de joueur·euses fonctionne à nouveau lorsque le tournoi est réservé à un club dont le nom contient une apostrophe
 
-## Version 5.2.2 - 6 novembre 2026
+## Version 5.2.2 - 6 novembre 2026 {#v5.2.2}
 - Dans le formulaire de staff, chaque résultat issu d'une recherche de joueur·euse permet de renseigner le compte — y compris les résultats chargés après les premiers (ceux qui avaient initialement ouvert la fiche du joueur) — et le bouton de filtrage, qui était inopérant, a été supprimé. Lors du remplacement d'un·e joueur·euse, les résultats chargés ultérieurement remplacent également le·la joueur·euse en question, au lieu d'en recréer un·e
 - Sur la console, tous les champs ont désormais la même largeur, et les libellés des cases à cocher sont alignés avec ceux des autres champs
 - L'onglet Plugg-ins de la console reflète désormais leur état (activé ou désactivé) dès qu'il est modifié ailleurs — par exemple, lors de l'importation d'un événement nécessitant une extension spécifique. De même, les fenêtres du navigateur sur l'ordinateur exécutant _Sharly Chess_ adoptent automatiquement le thème d'administration choisi dans la console, sans qu'il soit nécessaire d'actualiser le navigateur
@@ -159,15 +159,15 @@ separator: true
 - La base de données des écoles françaises peut désormais être installée dans la version Flatpak pour Linux
 - L'installation de la base de données des écoles françaises à partir d'un fichier n'est plus proposée ; en revanche, les autres bases de données peuvent être installées depuis un fichier, quelle que soit sa taille
 
-## Version 5.2.1 - 4 novembre 2026
+## Version 5.2.1 - 4 novembre 2026 {#v5.2.1}
 - Dans l'interface d'administration avec le thème clair, le compteur de joueurs filtrés ainsi que l'option mise en surbrillance dans les listes déroulantes sont bien lisibles
 - Correction de l'absence de certaines bibliothèques dans la distribution Flatpak pour Linux
 - Les joueurs sans club ne remportent plus les récompenses liées à des critères de club : la liste des clubs associée à un critère ne propose plus d'entrée « sans nom » pour ces joueurs, et toute entrée de ce type qui aurait été préalablement sélectionnée est désormais ignorée.
 
-## :point_right: Version 5.2.0 - 4 novembre 2026
+## :point_right: Version 5.2.0 - 4 novembre 2026 {#v5.2.0}
 *Avec la version 5.2, Sharly Chess est prêt à être soumis aux tests de conformité de la *FIDE* dès que celle-ci ouvrira de nouveau les candidatures. Il maintient les tournois suisses dans le cadre du règlement FIDE, consigne chaque modification sortant des règles ou des recommandations de la *FIDE* et produit les fichiers TRF attendus par la *FIDE*.*
 
-### Conformité _FIDE_
+### Conformité _FIDE_ {#v5.2.0-conformité-fide}
 
 - [Mode _FIDE_]({% link docs/running-an-event/fide-mode.fr.md %}) pour les tournois suisses, activé par défaut : les actions interdites par le règlement _FIDE_ sont refusées, sauf si le tournoi quitte le mode _FIDE_ ; une fois la première ronde appariée, un tournoi qui quitte le mode _FIDE_ ne peut plus y revenir
 - Un journal de chaque modification sortant des règles ou des recommandations de la _FIDE_, comme un résultat corrigé après l'appariement de la ronde suivante ou des appariements modifiés à la main, et des paramètres modifiés en cours de tournoi, affiché sur la page des appariements et écrit en commentaires dans le TRF
@@ -178,7 +178,7 @@ separator: true
 - Les joueur·euses peuvent être marqué·es comme ne pouvant pas recevoir de bye (_FIDE_ C.05:6.7.4) : aucun demi-point joker ne peut alors leur être attribué
 - Les départages Buchholz ne peuvent plus être choisis pour les toutes-rondes par équipes, comme pour les toutes-rondes individuels
 
-### Classements et sources de données
+### Classements et sources de données {#v5.2.0-classements-et-sources-de-données}
 
 - [Listes de classement nationales]({% link docs/player-databases/index.fr.md %}) : en plus de la liste _FIDE_, les listes de quinze fédérations sont téléchargées et converties sur votre machine, pour être consultées sans connexion internet : Afrique du Sud (CHESSA), Allemagne (DSB), Angleterre (ECF), Canada (CFC), Danemark (DSU), Finlande (SELO), Indonésie (Percasi), Italie (FSI), Japon (JCF), Malaisie (MCF), Nouvelle-Zélande (NZCF), Pays-Bas (KNSB), République tchèque (LOK), Russie (CFR) et Ukraine (UCF)
   - Un·e joueur·euse trouvé·e dans une liste nationale avec un identifiant _FIDE_ reçoit ses classements, titres et fédération de la liste _FIDE_
@@ -196,7 +196,7 @@ separator: true
   - Le TRF indique la source de chaque classement utilisé pour classer les joueur·euses
 - Les [tournois de plus de 30 jours]({% link docs/running-an-event/rating-periods.fr.md %}) peuvent être découpés en périodes de 30 jours au plus, chacune homologuée avec les classements en vigueur lorsqu'elle est jouée et déclarée comme un tournoi à part entière
 
-### Publication des rondes
+### Publication des rondes {#v5.2.0-publication-des-rondes}
 
 - Les nouveaux appariements peuvent être vérifiés, corrigés et imprimés avant que quiconque ne les voie : ils n'arrivent sur les écrans et les services en ligne que lorsque l'arbitre publie la ronde
   - Jusque-là, les écrans et les services en ligne (_Sharly-Chess.com_, _Chess-Results_, _FFE_, envois personnalisés) restent sur la ronde précédente
@@ -204,7 +204,7 @@ separator: true
   - Dans les toutes-rondes et les tournois à tables fixes (Molter, Scheveningen), les services en ligne reçoivent les appariements de chaque ronde dès qu'ils sont faits ; publier une ronde y fait passer les écrans et rend ses résultats publics. La publication remplace le bouton Terminer la ronde des toutes-rondes
   - Quand le tournoi est affiché sur des écrans ou envoyé à des services en ligne, la page des appariements signale qu'une ronde attend d'être publiée, et les résultats d'une ronde ne peuvent être saisis qu'une fois celle-ci publiée
 
-### Toutes-rondes
+### Toutes-rondes {#v5.2.0-toutes-rondes}
 
 - Les toutes-rondes, individuels et par équipes, peuvent être appariés selon un calendrier saisi à la main (les nouvelles variantes à calendrier personnalisé) ou modifié après l'appariement à partir des tables de Berger
   - Le calendrier est vérifié selon les règles des toutes-rondes avant d'être enregistré (chaque paire se rencontrant une fois, ou deux, et pas trois parties de suite avec la même couleur)
@@ -212,25 +212,25 @@ separator: true
 - Les doubles toutes-rondes permettent de choisir si les deux dernières rondes du premier cycle sont inversées, comme le recommande la _FIDE_ pour éviter trois parties de suite avec la même couleur
 - Les joueur·euses et les équipes qui abandonnent sont supprimées du classement et leurs parties annulées, dès qu'il est impossible de disputer la moitié des rondes (précédemment seulement à la fin du tournoi)
 
-### Résultats et exports
+### Résultats et exports {#v5.2.0-résultats-et-exports}
 
 - Les parties peuvent être enregistrées comme ajournées dans les tournois suisses et toutes-rondes : elles comptent comme nulles jusqu'à la saisie de leur résultat, possible à tout moment ; le classement est indiqué comme provisoire, et le TRF donne ces parties comme des résultats inconnus. En mode _FIDE_, et dans les tournois suisses par équipes, un résultat autre que nul saisi après l'appariement de la ronde suivante demande une confirmation et est consigné
 - L'export TRF est nommé selon son usage : _TRF26 (ITDX)_ pour un fichier partiel tant que le tournoi n'est pas terminé ou que des parties n'ont pas de résultat, ces parties étant des résultats inconnus ; _TRF26 (final)_ pour le rapport final, seul à contenir les corrections faites pour le rapport de classement
 - Un nouvel export _PGN (toutes les rondes)_ donne les parties de toutes les rondes appariées en un seul fichier, et les deux exports PGN contiennent désormais les résultats des parties, forfaits compris, avec les dates des rondes, les identifiants _FIDE_ et les équipes des joueur·euses, et la cadence
 
-### Tournois et prix
+### Tournois et prix {#v5.2.0-tournois-et-prix}
 
 - La cadence exacte est résumée sous la cadence du tournoi, dans la notation compacte des rapports _FFE_ (90'+30", 100'x40+30" → 15'+30")
 - Les groupes non cumulables peuvent être copiés dans les autres tournois de l'évènement, et les catégories de prix dans n'importe quel groupe non cumulable de l'évènement, la copie d'une catégorie générale devenant une catégorie ordinaire quand le groupe cible en a déjà une ; les critères qui sélectionnent des joueur·euses précis·es restent dans leur tournoi
 - Dupliquer un tournoi conserve la base de classement des catégories de prix et la valeur complémentaire des prix
 - Les boutons tournoi précédent et tournoi suivant sont de retour à côté du sélecteur de tournoi de l'onglet des appariements
 
-### Joueur·euses
+### Joueur·euses {#v5.2.0-joueureuses}
 
 - Un paramètre de format des noms (Nom Prénom / Nom, Prénom / Prénom Nom / Prénom, Nom), avec une option pour afficher les noms en capitales, définit l'affichage des noms des joueur·euses, quelle que soit la langue
 - Dans les tournois suisses individuels, les joueur·euses de même classement et de même titre peuvent être départagé·es dans l'ordre de départ par tirage au sort plutôt que par ordre alphabétique
 
-### Départages et documents
+### Départages et documents {#v5.2.0-départages-et-documents}
 
 - Les départages basés sur le classement (ARO, TPR, APRO, PTP, APPO et RTNG) peuvent donner aux joueur·euses sans classement _FIDE_ ni national un classement fixe, 1400 par défaut, au lieu de leur classement estimé
 - Les règles des systèmes accélérés peuvent être imprimées, depuis les documents ou depuis les paramètres d'appariement : les règles du système, les groupes, les points virtuels accordés ronde par ronde et les joueur·euses de chaque groupe
@@ -239,13 +239,13 @@ separator: true
 - Une nouvelle attestation de performance Elo indique le classement _FIDE_ intermédiaire le plus élevé atteint par un·e joueur·euse pendant le tournoi, partie par partie ; elle est certifiée par l'arbitre principal·e du tournoi ou par l'arbitre choisi·e, et l'arbitre peut en modifier le texte avant de l'imprimer ou de la télécharger au format Word
 - Correction des PDF enregistrés depuis Firefox, dont le texte ne pouvait pas être copié : le texte des formulaires _FFE_, de la feuille d'appariement _FFE_ et des positions Chess960 peut désormais être copié et collé
 
-### _Sharly-Chess.com_
+### _Sharly-Chess.com_ {#v5.2.0-sharly-chesscom}
 
 - Amélioration de la synchronisation avec _Sharly-Chess.com_ lorsque plusieurs ordinateurs gèrent le même évènement : chacun n'envoie que ses propres modifications, un·e joueur·euse supprimé·e sur le site après avoir joué est conservé·e jusqu'à ce que l'arbitre le·la retire ou le·la garde, un·e joueur·euse déplacé·e dans un tournoi géré sur un autre ordinateur n'est plus supprimé·e, les conflits n'arrêtent plus la synchronisation, les modifications refusées par le site sont signalées, et un évènement copié demande à être reconnecté au lieu de déconnecter l'original
 - Les droits d'inscription et les montants payés sur _Sharly-Chess.com_ sont importés avec les joueur·euses, et mis à jour quand ils changent sur le site ; les paiements enregistrés à l'accueil sont conservés jusque-là
 - La colonne des paiements de l'onglet des joueur·euses peut être affichée avant même qu'un·e joueur·euse ait des droits d'inscription
 
-### Interface
+### Interface {#v5.2.0-interface}
 
 - Une administration rafraîchie : un aspect plus calme et plus dense, des cartes et des listes qui montrent l'état de chaque élément par une pastille de couleur, les nombres de la barre latérale à côté de ses entrées, les sections repliables des formulaires résumant leur contenu, et les champs non modifiables signalés par un cadenas
 - L'administration peut être claire aussi bien que sombre : par défaut, elle suit l'apparence du système, et les réglages de la fenêtre de l'application peuvent la forcer en sombre ou en clair
@@ -255,7 +255,7 @@ separator: true
 - Les chronomètres et le message d'alerte ont des couleurs fixes : un chronomètre passe du vert à l'orange puis au rouge, et le message s'affiche dans un bandeau jaune
 - Chaque onglet du navigateur porte le nom de sa page et de son évènement, pour distinguer plusieurs onglets ouverts
 
-### Application
+### Application {#v5.2.0-application}
 
 - Les évènements sont sauvegardés automatiquement aux moments clés (avant d'apparier ou de désapparier une ronde, de modifier un résultat, de répartir les joueur·euses ou de mettre à jour l'application), pour que l'arbitre puisse revenir rapidement à un état antérieur si nécessaire ; une sauvegarde peut être restaurée à la place de l'évènement ou à côté, les sauvegardes sont conservées à côté du dossier de données et non à l'intérieur, pour que chaque dossier puisse être déplacé sans l'autre, et vous pouvez choisir votre propre dossier de sauvegarde
 - Un seul _Sharly Chess_ fonctionne sur un dossier de données : le relancer ouvre celui qui tourne dans le navigateur au lieu de démarrer un second serveur sur un autre port, qui écrirait dans les mêmes évènements
@@ -265,33 +265,33 @@ separator: true
 - Les paramètres de mise à jour de la fenêtre principale de l'application sont déplacés dans un nouvel onglet À propos
 - Fermer la fenêtre principale de l'application pendant que le serveur fonctionne demande une confirmation, puisque les navigateurs, les écrans et les autres ordinateurs ne peuvent alors plus joindre l'application
 
-### _FFE_ (Fédération française des échecs)
+### _FFE_ (Fédération française des échecs) {#v5.2.0-ffe-fédération-française-des-échecs}
 
 - Le procès-verbal (T2) _FFE_ commence par les évènements consignés pour les tournois choisis
 - Les titres d'arbitre _FFE_ suivent la réforme de 2026 (Arbitre Jeune, Match, Club et Open) ; le titre d'arbitre _FIDE_ (FA ou IA) est renseigné depuis la base _FFE_, et les comptes existants sont convertis selon les règles de transition de la DNA, les ancien·nes arbitres Élite devenant arbitres _FIDE_ ou internationaux·ales
 - Recherches plus rapides dans la base _FFE_ en ligne, surtout avec le filtre de fédération, et rapprochement des joueur·euses importé·es beaucoup plus rapide ; les joueur·euses dont la base _FFE_ a tronqué ou abrégé le nom (comme `MERCIER-PIQUEM.` pour Mercier-Piquemal) sont trouvé·es à partir de leur nom complet, par les recherches en ligne et dans la base installée et lors du rapprochement des joueur·euses importé·es
 
-## Version 5.1.8 - 19 octobre 2026
+## Version 5.1.8 - 19 octobre 2026 {#v5.1.8}
 - Les tournois accélérés peuvent de nouveau être envoyés sur le site web de la _FFE_
 - When a penalty such as the forfeit penalty of the _FFE_ cups changes the winner of a team match, the next round is now paired on the corrected result, as the standings already showed
 - Lorsqu’une sanction telle que la pénalité pour forfait lors des coupes _FFE_ modifie le vainqueur d’une rencontre par équipes, les appariements du tour suivant sont établis sur la base du résultat rectifié, conformément au classement déjà conforme
 
-## Version 5.1.7 - 18 octobre 2026
+## Version 5.1.7 - 18 octobre 2026 {#v5.1.7}
 - Mise à jour des paramètres d'accélération des appariements lors des ajouts/suppression/edition des joueur·euses pour garder les groupes d'appariements inchangés
 - Conservation de la couleur aléatoire lors de l'édition des paramètres d'appariement sans apparier
 
-## Version 5.1.6 - 14 octobre 2026
+## Version 5.1.6 - 14 octobre 2026 {#v5.1.6}
 - La sauvegarde des propriétés des tournois ne Saving the tournament properties no longer switches off the protection of players of the same club (or any other prohibited-pairings setting) or resets the order of the teams
 - Individual round robins (single and double) can be paired with only two players, as team round robins already could with two teams
 
-## Version 5.1.5 - 12 octobre 2026
+## Version 5.1.5 - 12 octobre 2026 {#v5.1.5}
 - Sur Linux, la langue, l fédération et le format de date sont conservés lorsque _Sharly Chess_ est mis à jour, et l'application n'ajoute plus de lignes dans `~/.bashrc` à chaque démarrage
 - Avec l'accélération de Bakou, le groupe A est maintenant calculé à partir des joueur·euses arrivé·es au moment du premier appariement, même si les paramètres d'appariement ont été sauvegardés avant l'arrivée de nouveaux·elles joueur·euses
 - Une exemption, valant un demi-point ou zéro point, compte désormais comme un flotteur descendant, tout en conservant sa valeur pour le calcul du Sonneborn-Berger
 - Les numéros de ronde peuvent être placés sur les chevalets, et la date de début du tournoi n'est plus celle de fin
 - Les attestations de stage pratique _FFE_ reflètent la réforme des titres d'arbitre : AFMatch, AFClub et AFOpen
 
-## Version 5.1.4 - 7 octobre 2026
+## Version 5.1.4 - 7 octobre 2026 {#v5.1.4}
 - Importer un tournoi au format TRF ne marque plus les joueur·euses comme ayant abandonné
 - Les tournois Keizer peuvent être envoyés sur _Sharly-Chess.com_, avec le score Keiser des joueur·euses sur lmes appariements et les classements
 - Les classements envoyés à _Sharly-Chess.com_ montrent show the ranking criteria as in _Sharly Chess_: the points appear once, where they stand among the tie-breaks, the first criterion is in bold, and tied players share a rank
@@ -299,18 +299,18 @@ separator: true
 - Un nouveau document « Appariements par équipe » présente les matchs par équipe en un seul tableau, avec les points de match des équipes et sans les joueur·euses
 - Les écrans d'affichage des appariements par échiquier des évènements par équipe peuvent cacher les joueur·euses, pour permettre aux capitaines de trouver leur équipe en un clin d'œil ; les entêtes des matchs affichent le nombre de points de match des équipes et le score des matchs
 
-## Version 5.1.3 - 4 octobre 2026
+## Version 5.1.3 - 4 octobre 2026 {#v5.1.3}
 - Sur Linux, le serveur démarre à nouveau sans affichage, en mode console
 - Les départages de confrontation directe avec résultats manquants suivent désormais l'article 6.3 du HandBook de la _FIDE_, et le départage AOB est affiché avec trois décimales
 - Les compétitions scolaires françaises incluent une phase départementale par équipe et couvrent désormais les lycées : une catégorie (écoles, collèges, lycées) est choisie dans les propriétés du tournoi, les lycées jouent sur 4 échiquiers avec des équipes d'au plus 5 membres dont au moins 1 fille et 1 garçon
 - La mise à jour des classements des joueur·euses depuis le mémo avant d'apparier la première ronde ne court-circuite plus la fenêtre demandant quoi faire avec les joueur·euses absent·es (qui étaient automatiquement apparié·es)
 
-## Version 5.1.2 - 1er octobre 2026
+## Version 5.1.2 - 1er octobre 2026 {#v5.1.2}
 - Les byes (demi-point et point entier) et les absences sont maintenant envoyées à _Sharly-Chess.com_, dont les grilles américaines montraient une cellule vide et un nombre incorrect de points
 - Le bouton « Toutes absentes » de la fenêtre de pointage des équipes « Toutes présentes »
 - Désapparier un échiquier ne renumérote plus les autres tables de la ronde
 
-## Version 5.1.1 - 29 septembre 2026
+## Version 5.1.1 - 29 septembre 2026 {#v5.1.1}
 - Les tournois peuvent être importés depuis des fichiers TRF06 et TRF16 ; la fenêtre d'importation liste tous les ajustements effectués pour pallier les manques de ces anciens formats
 - Les systèmes de score où deux nulles rapportent plus qu'une victoire et une défaite sont refusés, ainsi que les byes qui rapportent plus qu'une victoire ou, dans le système de score standard, une valeur autre que 1, ½ ou 0
 - Les noms d'équipe contenant des caractères non pris en charge par le site de la _FFE_ (comme le « œ » de « Sacré Cœur ») ne provoquent plus l'échec du téléversement des compétitions par équipes
@@ -322,7 +322,7 @@ separator: true
 - Les classements des championnats affichent le club des joueur·euses (à l'écran et à l'impression) ainsi que leur année de naissance (à l'écran)
 - L'année de naissance des joueur·euses est désormais affichée sur _Chess-Results_
 
-## :point_right: Version 5.1.0 - 24 septembre 2026
+## :point_right: Version 5.1.0 - 24 septembre 2026 {#v5.1.0}
 - Système d'appariement coupe (élimination directe), pour les évènements individuels et par équipes
   - Élimination simple et double, avec des matchs en une partie ou aller-retour (couleurs inversées)
   - Match pour la troisième place, belle de grande finale, règles d'attribution des couleurs (alternance, meilleure tête de série avec les Blancs, tirage au sort)
@@ -351,7 +351,7 @@ separator: true
 - Correction : le classement par équipes des tournois sur tables fixes (Molter) affiche les points de partie et les départages, qui étaient tous à zéro
 
 
-## Version 5.0.4 - 10 septembre 2026
+## Version 5.0.4 - 10 septembre 2026 {#v5.0.4}
 - Amélioration de la barre de navigation compactée sur la page d'accueil
 - Suppression des mentions aux « modales »
 - Les points pour les équipes absentes peuvent être définis
@@ -365,7 +365,7 @@ separator: true
 - Correction : le « bye » (exemption) d'une équipe est pris en compte de la même manière pour les départages et pour le classement
 - Correction : un match perdu par forfait est considéré comme non joué dans les calculs de départage, pour les deux équipes
 
-## Version 5.0.3 - 4 septembre 2026
+## Version 5.0.3 - 4 septembre 2026 {#v5.0.3}
 - Correction du statut d'erreur après ré-authentification sur _Sharly-Chess.com_
 - Correction de l'export _Papi_ pour ne plus avertir que les départages manqueront sur le site web _FFE_ lorsque les points apparaissent en premier départage
 - Une indication claire est donnée dans le cas où un fichier d'évènement est verrouillé par une autre application (antivirus, synchronisation de drive...)
@@ -378,17 +378,17 @@ separator: true
 - Suppression du crash lorsque la base de données _FIDE_ n'a pas encore été mise à jour au format de la version 5
 - L'icône d'avertissement sur le système d'appariement sur la liste des tournois montre une explication au survol
 
-## Version 5.0.2 - 28 août 2026
+## Version 5.0.2 - 28 août 2026 {#v5.0.2}
 - Correction de l’accès aux écrans rotatifs et aux pilotes d’écrans depuis le réseau
 - Les résultats de la recherche de joueur·euses se ferment désormais lorsque l’on clique en dehors
 - Lors de la création de plusieurs joueur·euses à la suite, seuls le tournoi et l’équipe sont désormais conservés pour le joueur suivant
 - Correction d’un bug concernant la prise en compte du propre score Keizer du·de la joueur·euse
 
-## Version 5.0.1 - 27 août 2026
+## Version 5.0.1 - 27 août 2026 {#v5.0.1}
 - Correction d’une erreur lors de la récupération des événements depuis la version 4.2.8
 - Correction des documents de chevalets
 
-## :point_right: Version 5.0.0 - 26 août 2026
+## :point_right: Version 5.0.0 - 26 août 2026 {#v5.0.0}
 
 - Prise en charge des compétitions par équipes (appariements suisse, toutes-rondes, Scheveningen et Molter)
 - Gestion des Grands Prix – agrège les résultats de plusieurs tournois indépendants.
@@ -435,42 +435,42 @@ separator: true
 - Ajout d'une option dans le document d'appariements pour inclure une colonne « Fédération »
 - Téléversement personnalisé des documents HTML
 
-## Version 4.2.8 - August 11, 2026
+## Version 4.2.8 - August 11, 2026 {#v4.2.8}
 - Correction de l'export _FFE_ du départage Sonneborn-Berger pour les victoires à trois points
 - Empêche l’ajout et l’import de joueur·euses avec des classements invalides
 
-## Version 4.2.7 - 1er août 2026
+## Version 4.2.7 - 1er août 2026 {#v4.2.7}
 - Activation des mises à jour en version 5
 
-## Version 4.2.6 - 22 juillet 2026
+## Version 4.2.6 - 22 juillet 2026 {#v4.2.6}
 - Correction de la création des tournois lorsque le plug-in _FFE_ est désactivé
 - Autorisation des départages basés sur le classement pour les tournois toutes-rondes
 
-## Version 4.2.5 - 13 juillet 2026
+## Version 4.2.5 - 13 juillet 2026 {#v4.2.5}
 - Correction de la récupération des versions précédentes
 - Les rapports de norme des détentrices du titre GMF incluent maintenant la norme MI
 
-## Version 4.2.4 - 1er juillet 2026
+## Version 4.2.4 - 1er juillet 2026 {#v4.2.4}
 - Correction des doubles soumissions de formulaires avec la touche `Entrée`
 - Suppression des espaces à la fin des noms des clubs
 - Correction de l'absence du bouton `Forfait définitif` sur la modale d'historique des joueur·euses
 
-## Version 4.2.3 - 27 juin 2026
+## Version 4.2.3 - 27 juin 2026 {#v4.2.3}
 - Correction de la répartition des joueur·euses par critères
 - Échappement des caractères spéciaux dans les textes des chronomètres
 - Correction de l'affichage des joueur·euses sur l'affichage des appariements par ordre alphabétique avant appariement
 
-## Version 4.2.2 - 18 juin 2026
+## Version 4.2.2 - 18 juin 2026 {#v4.2.2}
 - Correction de l'export des tables fixes pour les tournois non commencés
 
-## Version 4.2.1 - 16 juin 2026
+## Version 4.2.1 - 16 juin 2026 {#v4.2.1}
 - Clarification des actions à effectuer sur les joueur·euses absent·es lorsque plus de la moitié sont absent·es
 - Correction de la couleur de fond par défaut des écrans
 - Correction de la redirection des contrôleurs d'affichage après saisie de résultats ou pointage
 - Correction de l'import de tournois d'écoles depuis _Sharly-Chess.com_
 - Correction de l'import des départages en TRF26
 
-## :point_right: Version 4.2.0 - 3 juin 2026
+## :point_right: Version 4.2.0 - 3 juin 2026 {#v4.2.0}
 - Ajout d'un nouveau document récapitulant les normes atteintes ou prévoyant les normes atteignables pour la ronde finale
 - Ajout d'options au document de norme pour le nombre de rondes et le type d'événement
 - Ajout de calculs détaillés au rapport de norme pour faciliter la validation
@@ -484,22 +484,22 @@ separator: true
 - Empêche le déplacement de joueurs d'un tournoi synchronisé vers un tournoi non synchronisé sur _Sharly_Chess.com_
 - Clarification du téléversement des règlements sur le site _FFE_
 
-## Version 4.1.4 - 13 mai 2026
+## Version 4.1.4 - 13 mai 2026 {#v4.1.4}
 - Utilisation d'intervalles de catégories pour les critères d'âge des prix
 - Correction de l'erreur 500 avant appariement sur les écrans de saisie des résultats en cas d'échiquiers fixes
 
-## Version 4.1.3 - 9 mai 2026
+## Version 4.1.3 - 9 mai 2026 {#v4.1.3}
 - Correction du numéro d'appariement utilisé à la place du classement sur la page de classement de l'Onglet Appariements
 
-## Version 4.1.2 - 8 mai 2026
+## Version 4.1.2 - 8 mai 2026 {#v4.1.2}
 - Correction d'un bug sur le départage « Confrontation directe »
 
-## Version 4.1.1 - 8 mai 2026
+## Version 4.1.1 - 8 mai 2026 {#v4.1.1}
 - Correction de la redirection après édition des joueur·euses depuis l'onglet Appariements
 - Prise en compte du plus haut numéro lorsque les deux joueur·euses ont une table fixe
 - Correction du statut de pointage des joueur·euses pour les tournois non démarrés
 
-## :point_right: Version 4.1.0 - 7 mai 2026
+## :point_right: Version 4.1.0 - 7 mai 2026 {#v4.1.0}
 - Système de pointage permanent
 - Synchronisation des pointages et des établissements scolaires français avec _Sharly-Chess.com_
 - Ouverture/fermeture du pointage en ligne de _Sharly-Chess.com_ depuis la modale de pointage
@@ -508,25 +508,25 @@ separator: true
 - Simplification des critères des tournois, maintenant inclus dans la modale d'édition
 - Création simple de critères de prix depuis la modale des catégories de prix
 
-## Version 4.0.6 - 3 mai 2026
+## Version 4.0.6 - 3 mai 2026 {#v4.0.6}
 - Correction des raccourcis clavier
 - Recherche des nouvelles versions sur _GitHub_ seulement toutes les heures
 - Inversion du résultat lors de l'inversion de couleurs d'un échiquier
 - Correction du remplacement entre elles des écoles sans UAI
 
-## Version 4.0.5 - 23 avril 2026
+## Version 4.0.5 - 23 avril 2026 {#v4.0.5}
 - Correction du calendrier des rondes sur le téléversement _Chess-Results.com_
 - Ajout de la colonne _check_in_ dans les exports CSV
 - Téléchargement de la base _FIDE_ depuis _GitHub_
 - Diminution importante du temps de mise à jour de la base locale _FFE_
 - Téléchargement de la base _FRA Schools_ depuis _GitHub_
 
-## Version 4.0.4 - 18 avril 2026
+## Version 4.0.4 - 18 avril 2026 {#v4.0.4}
 - Correction d'une erreur sur les changements de date Fixed error when changing the date multiple times on creation
 - Correction de la navigation entre les rondes pour les tournois toutes-rondes
 - Ajout de champs pour les joueur·euses dans la synchronisation avec _Sharly-Chess.com_ (fédération, ligue _FFE_, licence _FFE_, commentaire)
 
-## Version 4.0.3 - 8 avril 2026
+## Version 4.0.3 - 8 avril 2026 {#v4.0.3}
 - Correction du _scrolling_ sur les formulaires longs en cas d'erreur
 - Ajout d'options de duplication d'évènement pour inclure les appariements et définir une date de début
 - Correction des dates des rondes non sélectionnées par défaut
@@ -535,7 +535,7 @@ separator: true
 - ordonnancement des grilles Berger par classement par défaut
 - Consistence de l'ordre des catégories de prix
 
-## Version 4.0.2 - 6 avril 2026
+## Version 4.0.2 - 6 avril 2026 {#v4.0.2}
 - Invalidation des dates de naissance des joueur·euses inférieures à 1900
 - Export systématique des années de naissance des joueur·euses dans l'export CSV
 - Mailleur affichage des exceptions d'appariement
@@ -543,12 +543,12 @@ separator: true
 - Correction des tournois qui restent téléversables vers _Sharly-Chess.com_ après un téléversement manuel
 - Correction d'une contrainte d'unicité des noms des tournois lors de l'import depuis _Sharly-Chess.com_
 
-## Version 4.0.1 - 3 avril 2026
+## Version 4.0.1 - 3 avril 2026 {#v4.0.1}
 - Correction des champs désactivés dans la modale d'évènement
 - Correction de la mise à jour des joueur·euses
 - Correction de la sélection au clavier dans la recherche des joueur·euses
 
-## :point_right: Version 4.0.0 - 2 avril 2026
+## :point_right: Version 4.0.0 - 2 avril 2026 {#v4.0.0}
 - Intégration avec _Sharly-Chess.com_
 - Amélioration de la navigation grâce à des raccourcis clavier
 - Ajout du calendrier des rondes sur les tournois
@@ -568,52 +568,52 @@ separator: true
 - Déplacement du bouton de synchronisation _ChessEvent_ dans le menu _Transfert de données_
 - Ajout des informations de handicap de cadence sur les cartes des tournois
 
-## Version 3.6.8 - 29 mars 2026
+## Version 3.6.8 - 29 mars 2026 {#v3.6.8}
 - Correction du calcul de la confrontation directe pour les tournois double rondes
 - Correction des sélecteurs horaires sur les navigateurs Firefox
 - Suppression du flash de rafraîchissement sur les navigateurs Firefox
 - Correction de l'incohérence de certains formulaires après une erreur
 
-## Version 3.6.7 - 24 mars 2026
+## Version 3.6.7 - 24 mars 2026 {#v3.6.7}
 - Correction de l'export ODS des joueur·euses
 - Encodage UTF-8 pour les exports CSV
 - Retour au tournoi à partir de la première ronde sans appariement
 - Correction du document « liste des joueur·euses » lors des joueur·euses n'ont pas de club
 
-## Version 3.6.6 - 15 mars 2026
+## Version 3.6.6 - 15 mars 2026 {#v3.6.6}
 - Correction du pointage sur les tournois déjà commencés
 - Correction des départages manuels sur la page de classement
 - Correction du message d'erreur lorsque l'appariement est impossible
 
-## Version 3.6.5 - 6 mars 2026
+## Version 3.6.5 - 6 mars 2026 {#v3.6.5}
 - Minimisation de la taille des drapeaux des fédérations
 - Accélération de la mise à jour de la base locale des joueur·euses de la _FFE_
 
-## Version 3.6.4 - 3 mars 2026
+## Version 3.6.4 - 3 mars 2026 {#v3.6.4}
 - Correction des lenteurs sur la recherche des joueur·euses
 - Correction de la suppression du critère de recherche sur l'onglet Appariements après l'entrée d'un résultat
 - Correction de l'accès aux rapports de normes
 - Interdiction de l'accès aux bases de données locales avant la fin de leur génération
 
-## Version 3.6.3 - 24 février 2026
+## Version 3.6.3 - 24 février 2026 {#v3.6.3}
 - Correction de la visibilité des écrans rotatifs
 - Restriction des documents à ceux qui peuvent être générés
 - Correction de la lenteur après génération d'un document
 - Ajout des champs manquants sur le formulaire FFE d'indemnisation des arbitres
 
-## Version 3.6.2 - 20 février 2026
+## Version 3.6.2 - 20 février 2026 {#v3.6.2}
 - Correction de l'import de joueur·euses au format CSV avec un seule colonne
 - Correction du calcul des normes de joueur·euse
 - Ajout d'une note indiquant que le calcul des normes est basé seulement sur les parties jouées
 - Correction des normes féminines inaccessibles
 
-## Version 3.6.1 - 19 février 2026
+## Version 3.6.1 - 19 février 2026 {#v3.6.1}
 - Correction de l'accès au modal de téléversement _FFE_
 - Correction des titres d'arbitre _FFE_ sur les comptes
 - Non prise en compte des joueur·euses sans partie jouée dans le classement par établissement
 - Correction du nombre de joueur·euses titré·es sur les rapports de norme
 
-## :point_right: Version 3.6.0 - 18 février 2026
+## :point_right: Version 3.6.0 - 18 février 2026 {#v3.6.0}
 - Montée de version du moteur _bbpPairings_ en v6.0.0
 - Import des évènements depuis des fichiers SCE
 - Promotion de l'exportation au format SCE
@@ -626,16 +626,16 @@ separator: true
 - Ajout d'un lien manquant sur les cartes des écrans de familles
 - Correction des formulaires _FFE_ T2 et indemnisation de l'arbitre
 
-## Version 3.5.2 - 7 février 2026
+## Version 3.5.2 - 7 février 2026 {#v3.5.2}
 - Suppression de la transparence de l'entête des tableaux
 - Correction de la tombola en l'absence de joueur·euses
 - Correction du bouton _Tous / En jeu_ de l'onglet Appariements
 
-## Version 3.5.1 - 28 janvier 2026
+## Version 3.5.1 - 28 janvier 2026 {#v3.5.1}
 - Correction du document d'appariement par ordre alphabétique
 - Utilisation du score à la place du résultat sur le popup d'historique des joueur·euses
 
-## :point_right: Version 3.5.0 - 26 janvier 2026
+## :point_right: Version 3.5.0 - 26 janvier 2026 {#v3.5.0}
 - Renommage du menu « Impression » en « Documents »
 - Refonte de l'onglet Joueur·euses
   - Le tri peut s'effectuer sur chaque colonne
@@ -663,21 +663,21 @@ separator: true
 - Correction du texte des infobulles des normes des joueurs.
 - Correction de l'affichage du·de la premier·e/dernier·e joueur·euse sur les cartes des familles
 
-## Version 3.4.7 - 14 janvier 2026
+## Version 3.4.7 - 14 janvier 2026 {#v3.4.7}
 - Utilisation par défaut de menus sur les familles d'écrans
 - Suppression des timeouts lors des mises à jour d'un grand nombre de joueur·euses sans licence _FFE_ depuis la base en ligne
 
-## Version 3.4.6 - 13 janvier 2026
+## Version 3.4.6 - 13 janvier 2026 {#v3.4.6}
 - Correction de l'affichage des chronomètres des écrans rotatifs depuis les contrôleurs d'affichage
 - Activation automatique du plug-in _FFE_ lors du choix de la fédération FRA
 - Actualisation de la liste des réseaux sur la console
 
-## Version 3.4.5 - 8 janvier 2026
+## Version 3.4.5 - 8 janvier 2026 {#v3.4.5}
 - Mise à jour de la console après récupération d'une configuration d'une version précédente
 - Modification des dates des chronomètres par lot
 - Correction de l'export PGN en cas d'exempt
 
-## Version 3.4.4 - 3 janvier 2026
+## Version 3.4.4 - 3 janvier 2026 {#v3.4.4}
 - Correction d'une erreur de permission à la connexion/déconnexion
 - Permissions du compte anonyme pour les nouveaux comptes
 - Ajout d'un avertissement sur le classement pour les joueur·euses n'ayant joué aucune partie sur l'échiquier
@@ -689,23 +689,23 @@ separator: true
 - Ajout des plugins sur les cartes des évènements
 - Affichage des cartes des évènements avec des plug-ins désactivés
 
-## Version 3.4.3 - 21 décembre 2025
+## Version 3.4.3 - 21 décembre 2025 {#v3.4.3}
 - Affichage plus clair des erreurs lors des mises à jour
 - Correction de l'impression des statistiques
 - Correction de la recherche des joueur·euses sur la base locale _FFE_
 - Correction de l'affichage des appariements sur le site FFE pour les tournois accélérés
 - Édition des groupes d'appariement pour les systèmes autres que Bakou
 
-## Version 3.4.2 - 17 décembre 2025
+## Version 3.4.2 - 17 décembre 2025 {#v3.4.2}
 - Correction de l'ordre d'affichage des évènements avec les mêmes dates de début et fin
 - Correction du mois de changement de catégorie pour les évènements _FFE_
 - Correction de l'affichage de la catégorie `U0` dans les ensembles de catégories par défaut
 
-## Version 3.4.1 - 15 décembre 2025
+## Version 3.4.1 - 15 décembre 2025 {#v3.4.1}
 - Correction du lancement de l'application
 - Correction des paquets Linux
 
-## :point_right: Version 3.4.0 - 15 décembre 2025
+## :point_right: Version 3.4.0 - 15 décembre 2025 {#v3.4.0}
 - Catégories d’âge configurables
 - Export des évènements pour partage
 - Amélioration de l'interface des chronomètres
@@ -721,18 +721,18 @@ separator: true
 - Récupération des évènements archivés lors des mises à jour
 - Amélioration du processus de mise à jour de l'application
 
-## Version 3.3.6 - 5 décembre 2025
+## Version 3.3.6 - 5 décembre 2025 {#v3.3.6}
 - Correction de l'export _Papi_ avec des rondes non appariées
 - Correction d'une erreur d'autorisation à la déconnexion
 - Correction de la recherche des départages
 - Suppression de la case `Image de fond` par défaut des écrans
 - Correction de la mise à jour des sources de données
 
-## Version 3.3.5 - 1er décembre 2025
+## Version 3.3.5 - 1er décembre 2025 {#v3.3.5}
 - Correction dans l'utilisation du plug-in `Compétition scolaires françaises`
 - Correction du téléversement _FFE_ des tournois toutes-rondes avec un nombre impair de joueur·euses
 
-## Version 3.3.4 - 29 novembre 2025
+## Version 3.3.4 - 29 novembre 2025 {#v3.3.4}
 - Possibilité de configurer le format des dates
 - Augmentation du délai de connexion lors du téléchargement des bases de données
 - Suppression du classement manuel des tournois lorsqu'un évènement n'en comprend qu'un seul
@@ -740,23 +740,23 @@ separator: true
 - Correction de la non-prise en compte des licences expirées lors de l'importation de fichiers _Papi_
 - Correction de l'envoi du départage `REP` vers _Chess_Results.com_
 
-## Version 3.3.3 - 24 novembre 2025
+## Version 3.3.3 - 24 novembre 2025 {#v3.3.3}
 - Correction de la duplication des membres du staff
 - Protection contre le double clic sur la saisie des résultats
 - Correction des options `Afficher un bouton de sortie`, `Afficher les joueur·euses non-apparié·es` et `Afficher les adversaires` toujours activées
 - Correction de l'option `Afficher les joueur·euses non-apparié·es` qui cachait tou·tes les joueur·euses
 
-## Version 3.3.2 - 21 novembre 2025
+## Version 3.3.2 - 21 novembre 2025 {#v3.3.2}
 - Correction de l'impression des joueur·euses avec plusieurs tournois
 - Correction du rognage des tableaux à l'impression
 - Correction de la traduction des chronomètres
 - Marquage des tournois avec la cadence (standard, rapide, blitz) sur _Chess-Results.com_
 
-## Version 3.3.1 - 19 novembre 2025
+## Version 3.3.1 - 19 novembre 2025 {#v3.3.1}
 - Ordonnancement manuel des tournois
 - Ajout des lycées dans la liste des établissements scolaires
 
-## :point_right: Version 3.3.0 – 18 novembre 2025
+## :point_right: Version 3.3.0 – 18 novembre 2025 {#v3.3.0}
 - Interface utilisateur simplifiée
 - Impression de chevalets personnalisables
 - Module pour les compétitions scolaires françaises
@@ -766,35 +766,35 @@ separator: true
 - Déplacement des fonctionnalités de handicap dans un plug-in
 - Ajout d’une option d’impression de QR-code pour accéder à un tournoi sur _Chess-Results.com_
 
-## Version 3.2.6 - 9 novembre 2025
+## Version 3.2.6 - 9 novembre 2025 {#v3.2.6}
 - Correction de l'export PGN pour les joueur·euses non classé·es _FIDE_
 
-## Version 3.2.5 - 8 novembre 2025
+## Version 3.2.5 - 8 novembre 2025 {#v3.2.5}
 - Correction de la modification du résultat de l'exempt lors de l'attribution du forfait définitif
 - Restauration de la suppression des données de contact des joueur·euses lors du téléversement _FFE_
 - Correction du filtre de ligue des joueur·euses
 
-## Version 3.2.4 - 6 novembre 2025
+## Version 3.2.4 - 6 novembre 2025 {#v3.2.4}
 - Correction de problèmes divers sur les tournois Toutes-Rondes
 - Correction de l'affichage du mode non-sécurisé
 - Ajout de l'option _Ronde_ pour l'impression des résultats
 - Correction de l'impression des grilles _Berger_
 
-## Version 3.2.3 - 1er novembre 2025
+## Version 3.2.3 - 1er novembre 2025 {#v3.2.3}
 - Correction de l'affichage des appariements par ordre alphabétique
 - Utilisation des classement _FIDE_ pour les évènements _FFE_
 - Lors de l'ajout de rondes supplémentaires, ajout de forfaits aux joueur·euses ayant quitté le tournoi pour ces nouvelles rondes
 - Correction de l'historique des joueur·euses à la dernière ronde
 
-## Version 3.2.2 - 30 octobre 2025
+## Version 3.2.2 - 30 octobre 2025 {#v3.2.2}
 - Correction du téléversement sur _Chess-Results_
 
-## Version 3.2.1 - 30 octobre 2025
+## Version 3.2.1 - 30 octobre 2025 {#v3.2.1}
 - Correction de la modale d'historique des joueur·euses avant la ronde 1
 - Correction des problèmes d'arrondi dans le calcul des normes
 - Correction du téléversement sur _Chess-Results_
 
-## :point_right: Version 3.2.0 - 29 octobre 2025
+## :point_right: Version 3.2.0 - 29 octobre 2025 {#v3.2.0}
 - Activation du module _FFE_ uniquement pour les tournois organisés en France (c’est-à-dire lorsque la fédération de l'évènement est « FRA »)
 - Activation/désactivation des modules par évènement
 - Gestion séparée des classements _FIDE_ et nationaux (les paramètres du tournoi précisent le type de classement à utiliser)
@@ -815,41 +815,41 @@ separator: true
 - Correction des écrans de saisie avec enregistrement de coups illégaux
 - Déplacement des options de log vers la console
 
-## Version 3.1.7 - 20 octobre 2025
+## Version 3.1.7 - 20 octobre 2025 {#v3.1.7}
 - Correction de la selection des images de fond personnalisées
 - Correction de l'affichage numéros des échiquiers sur les cartes des écrans
 - Correction de l'affichage des numéros des échiquiers fixes
 - Amélioration de l'affichage des noms longs sur les écrans
 - Autorisation de la recherche des joueur·euses avec des tabulations
 
-## Version 3.1.6 - 12 octobre 2025
+## Version 3.1.6 - 12 octobre 2025 {#v3.1.6}
 - Correction de l'export _PAPI_ des joueur·euses sans identifiant _FFE_
 - Définition du type de classement des tournois importés depuis le format TRF
 
-## Version 3.1.5 - 8 octobre 2025
+## Version 3.1.5 - 8 octobre 2025 {#v3.1.5}
 - Correction de l'affichage des joueur·euses sans prénom
 - Correction de l'activation du plug-in ChessEvent
 
-## Version 3.1.4 - 6 octobre 2025
+## Version 3.1.4 - 6 octobre 2025 {#v3.1.4}
 - Correction de l'import d'évènements depuis une version ≤ 2.4.18
 - Correction de l'export _PAPI_ des tournois toutes rondes en Berger aller-retour
 
-## Version 3.1.3 - 5 octobre 2025
+## Version 3.1.3 - 5 octobre 2025 {#v3.1.3}
 - Synchronisation des tournois avec _ChessEvent_
 
-## Version 3.1.2 - 3 octobre 2025
+## Version 3.1.2 - 3 octobre 2025 {#v3.1.2}
 - Correction du problème de réimportation _ChessEvent_ et TRF
 - Amélioration de la recherche des joueur·euses
 - Correction de la mise à jour de l'identifiant unique des écrans
 
-## Version 3.1.1 - 1er octobre 2025
+## Version 3.1.1 - 1er octobre 2025 {#v3.1.1}
 - Correction de la recherche sans tournoi
 - Ajout de l’année de naissance aux résultats de recherche
 - Correction de l'apparition d'un terminal lors du téléversement _FFE_
 - Restauration de la signature de l'application
 - Correction de l'import TRF sans partie
 
-## :point_right: Version 3.1.0 - 30 septembre 2025
+## :point_right: Version 3.1.0 - 30 septembre 2025 {#v3.1.0}
 
 - Délégation par niveau d'accès pour les clients connectés au serveur
 - Critères sur les joueur·euses pour l'inscription aux tournois
@@ -867,52 +867,52 @@ separator: true
 - Import de tournois _ChessEvent_ depuis l'interface web (remplace le script `tools/chessevent.bat`)
 - Affichage du statut pointé/non-pointé des joueur·euses sur les listes de pointage
 
-## Version 3.0.11 - 26 septembre 2025
+## Version 3.0.11 - 26 septembre 2025 {#v3.0.11}
 - Correction des classements estimés dans l'export _Papi_ et pour le téléversement FFE
 
-## Version 3.0.10 - 26 septembre 2025
+## Version 3.0.10 - 26 septembre 2025 {#v3.0.10}
 - Correction du classement estimé des joueur·euses créé·es manuellement
 
-## Version 3.0.9 - 24 septembre 2025
+## Version 3.0.9 - 24 septembre 2025 {#v3.0.9}
 - Correction de la renumérotation des objets dupliqués
 
-## Version 3.0.8 - 23 septembre 2025
+## Version 3.0.8 - 23 septembre 2025 {#v3.0.8}
 - Éviter de télécharger continuellement les bases locales plus valides lorsqu'il n'y a pas de connexion
 - Correction du bouton « Tous / En jeu »
 - Correction de la récupération de l'état du plugin depuis une version précédente
 
-## Version 3.0.7 - 16 septembre 2025
+## Version 3.0.7 - 16 septembre 2025 {#v3.0.7}
 - Correction de la tombola
 - Augmentation du temps d'attente des recherches _FFE_ en ligne
 
-## Version 3.0.6 - 13 septembre 2025
+## Version 3.0.6 - 13 septembre 2025 {#v3.0.6}
 - Correction du téléversement des résultats sur le site fédéral
 
-## Version 3.0.5 - 13 septembre 2025
+## Version 3.0.5 - 13 septembre 2025 {#v3.0.5}
 - Optimisation des requêtes d'écriture dans la base de données
 - Correction de l'import du numéro d'homologation depuis _Papi_
 
-## Version 3.0.4 - 9 septembre 2025
+## Version 3.0.4 - 9 septembre 2025 {#v3.0.4}
 - Correction des données de classement utilisées lors de l'export _Papi_
 
-## Version 3.0.3 - 7 septembre 2025
+## Version 3.0.3 - 7 septembre 2025 {#v3.0.3}
 - Correction du tri des joueur·euses sans prénom
 - Correction de l'affichage des écrans rotatifs lorsqu'aucun écran n'est sélectionné
 - Correction de la recherche des joueur·euses avec des prénoms multiples
 - Affichage des joueur⋅euses de la table 1 dans l'impression des appariements par ordre alphabétique
 
-## Version 3.0.2 - 5 septembre 2025
+## Version 3.0.2 - 5 septembre 2025 {#v3.0.2}
 - Correction de la recherche des joueur·euses sur l'onglet Appariements
 - Prise en compte des accents dans la recherche dans la base locale _FFE_
 - Correction de l'import de tournois _Papi_
 - Correction des boutons d'export exportant le mauvais tournoi
 
-## Version 3.0.1 - 2 septembre 2025
+## Version 3.0.1 - 2 septembre 2025 {#v3.0.1}
 - Correction de la récupération des versions précédentes
 - Correction du téléversement _FFE_ après mise à jour _ChessEvent_
 - Correction de l'affichage des chronomètres sur les écrans rotatifs et les pilotes d'afficheurs
 
-## :point_right: Version 3.0.0 - 1er septembre 2025
+## :point_right: Version 3.0.0 - 1er septembre 2025 {#v3.0.0}
 - Suppression du format de stockage Access de _Papi_
 - Création des tournois par import d'un fichier _Papi_
 - Export des tournois au format _Papi_
@@ -936,43 +936,43 @@ separator: true
 - Saisie des résultats non comptabilisés et des pénalités
 - Suppression de la limite à 10 caractères des numéros de téléphone des joueur·euses
 
-## Version 2.8.9 - 17 août 2025
+## Version 2.8.9 - 17 août 2025 {#v2.8.9}
 - Correction de l'importation des joueur·euses avec titres _FIDE_ de candidat·e depuis le serveur _FFE_ en ligne
 
-## Version 2.8.8 - 12 août 2025
+## Version 2.8.8 - 12 août 2025 {#v2.8.8}
 - Correction d'erreurs liées à l'activation du plug-in _ChessEvent_
 
-## Version 2.8.7 - 10 août 2025
+## Version 2.8.7 - 10 août 2025 {#v2.8.7}
 - Correction d'une erreur de duplication d'anciens appariements en cas d'erreurs de BbpPairings
 
-## Version 2.8.6 - 6 août 2025
+## Version 2.8.6 - 6 août 2025 {#v2.8.6}
 - Correction des identifiants _FIDE_ invalides dans les fichiers _Papi_
 - Correction de l'affichage des boutons de sortie sur les écrans de saisie
 - Correction du nom des écrans par défaut
 - Ajout d'un bouton pour créer les évènements depuis la page des archives
 
-## Version 2.8.5 - 2 août 2025
+## Version 2.8.5 - 2 août 2025 {#v2.8.5}
 - Correction d'un bug à la création des évènements
 
-## Version 2.8.4 - 25 juillet 2025
+## Version 2.8.4 - 25 juillet 2025 {#v2.8.4}
 - Correction de l'affichage des points sur les écrans
 
-## Version 2.8.3 - 20 juillet 2025
+## Version 2.8.3 - 20 juillet 2025 {#v2.8.3}
 - Correction des titres _FIDE_ des joueur·euses dans les exports PGN
 - Correction du formulaire d'édition des tournois
 - Compatibilité _Papi_ pour l'utilisation de la performance en départage des tournois toutes-rondes
 - Non copie des informations _FFE_/_ChessEvent_ lors de la duplication de tournois
 - Amélioration du filtrage sur le nom et le club
 
-## Version 2.8.2 - 9 juillet 2025
+## Version 2.8.2 - 9 juillet 2025 {#v2.8.2}
 - Correction de l'envoi manuel des résultats vers le site _FFE_
 - Correction de la suppression des résultats
 
-## Version 2.8.1 - 8 juillet 2025
+## Version 2.8.1 - 8 juillet 2025 {#v2.8.1}
 - Correction de la navigation entre les rondes
 - Rechargement des ressources statiques après les mises à jour
 
-## :point_right: Version 2.8.0 - 7 juillet 2025
+## :point_right: Version 2.8.0 - 7 juillet 2025 {#v2.8.0}
 - Support officiel du moteur interne d'appariements
 - Génération d'appariements complémentaires
 - Exécution des opérations non-sécurisées lors du passage en mode non-sécurisé
@@ -992,15 +992,15 @@ separator: true
 - Calcul de la catégorie des joueur·euses relativement à la date du tournoi
 - Ajout de la possibilité de ne pas afficher les adversaires sur les écrans d'appariements par ordre alphabétique
 
-## Version 2.7.10 - 1er juillet 2025
+## Version 2.7.10 - 1er juillet 2025 {#v2.7.10}
 
 - Correction de l'ajout de joueur·euses sans identifiant _FFE_
 
-## Version 2.7.9 - 18 juin 2025
+## Version 2.7.9 - 18 juin 2025 {#v2.7.9}
 - Correction de la duplication des tie-breaks des tournois
 - Correction de l'allocation des points-joker
 
-## Version 2.7.8 - 16 juin 2025
+## Version 2.7.8 - 16 juin 2025 {#v2.7.8}
 - Correction des index des bases de données des joueur·euses
 - Correction de l'affichage de l'onglet Appariements en l'absence de tournois
 - Correction de la numérotation des échiquiers
@@ -1008,7 +1008,7 @@ separator: true
 - Restriction des caractères utilisables dans les identifiants des évènements
 - Correction de la mise à jour sur le site _FFE_ depuis le script _ChessEvent_
 
-## Version 2.7.7 - 10 juin 2025
+## Version 2.7.7 - 10 juin 2025 {#v2.7.7}
 - Correction d'un bug à la création des joueur·euses
 - Correction de la recherche _FFE_ en ligne
 - Amélioration de la gestion des exceptions
@@ -1018,37 +1018,37 @@ separator: true
 - Correction de l'ajout de joueur·euses _FIDE_ non présent·es dans la base _FFE_
 - Prise en compte du numéro du premier échiquier des tournois
 
-## Version 2.7.6 - 8 juin 2025
+## Version 2.7.6 - 8 juin 2025 {#v2.7.6}
 - Amélioration de la gestion des exceptions
 - Correction d'un bug sur l'édition des évènements
 
-## Version 2.7.5 - 6 juin 2025
+## Version 2.7.5 - 6 juin 2025 {#v2.7.5}
 - Correction de la mise à jour des classements des joueur·euses depuis la base de joueur·euses _FFE_
 - Utilisation de la base de données du serveur fédéral lors de la création des joueur·euses à partir de la base _FIDE_
 - Correction des couleurs du modal de mise à jour des joueur·euses
 - Correction de l'entrée de résultats au clavier sur des échiquiers fixes
 - Suppression du modal de configuration de l'appariement lorsque non opportun
 
-## Version 2.7.4 - 3 juin 2025
+## Version 2.7.4 - 3 juin 2025 {#v2.7.4}
 - Correction du test des identifiants _FFE_ lors de l'édition des tournois
 - Correction du type de classement Estimé/National des joueur·euses importé·es depuis _ChessEvent_
 
-## Version 2.7.3 - 2 juin 2025
+## Version 2.7.3 - 2 juin 2025 {#v2.7.3}
 - Correction de l'affichage des joueur·euses non-_FIDE_ lors de la mise à jour depuis les bases de données _FIDE_ et _FFE_
 - Correction d'un bug de mise en ligne des résultats sur le site _FFE_
 
-## Version 2.7.2 - 1er juin 2025
+## Version 2.7.2 - 1er juin 2025 {#v2.7.2}
 - Suppression d'un avertissement au lancement du programme
 - Correction d'un bug à la création des écrans
 
-## Version 2.7.1 - 31 mai 2025
+## Version 2.7.1 - 31 mai 2025 {#v2.7.1}
 - Interdiction de l'accès aux pages d'arbitrage pour les clients non autorisés
 - Normalisation des noms des joueur·euses _ChessEvent_
 - Correction et ajout de champs dans l'export des joueur·euses au format ODS
 - Diminution des temps de réaction lors de la saisie des résultats sur l'onglet Appariements
 - Correction d'un bug sur les familles d'écran sans joueur·euse
 
-## :point_right: Version 2.7.0 - 28 mai 2025
+## :point_right: Version 2.7.0 - 28 mai 2025 {#v2.7.0}
 - Intégration des opérations sur le site _FFE_ sur l'interface web
 - Suppression du script `ffe.bat`
 - Ajout de notifications instantanées dans les onglets Joueur·euses et Appariements lors de nouveaux pointages ou résultats
@@ -1058,24 +1058,24 @@ separator: true
 - Alignement du calcul de performance avec celui de _Papi_ en cas de joueur·euses avec demi-point joker
 - Correction des dates de naissance _ChessEvent_ antérieures au 01/01/1970
 
-## Version 2.6.4 - 25 mai 2025
+## Version 2.6.4 - 25 mai 2025 {#v2.6.4}
 - Correction d'un bug sur la mise à jour des tables fixes des joueur·euses
 - Ajout d'une traduction manquante sur les cartes des pilotes d'afficheurs
 
-## Version 2.6.3 - 19 mai 2025
+## Version 2.6.3 - 19 mai 2025 {#v2.6.3}
 - Correction d'un bug de mise à jour des écrans rotatifs et des écrans de familles
 - Amélioration de la gestion des exceptions
 
-## Version 2.6.2 - 17 mai 2025
+## Version 2.6.2 - 17 mai 2025 {#v2.6.2}
 - Ajout de l'impression des tables de Berger
 - Correction d'un bug de saisie sur le mot de passe _FFE_
 - Correction de bugs d'import des tournois depuis _ChessEvent_
 
-## Version 2.6.1 - 14 mai 2025
+## Version 2.6.1 - 14 mai 2025 {#v2.6.1}
 - Correction d'un bug d'affichage des familles d'écrans
 - Correction d'un bug d'import des tournois depuis _ChessEvent_
 
-## :point_right: Version 2.6.0 - 13 mai 2025
+## :point_right: Version 2.6.0 - 13 mai 2025 {#v2.6.0}
 - Amélioration significative des performances
 - Mise à jour de toute la documentation
 - Mise en ligne du site web https://sharly-chess.com
@@ -1094,41 +1094,41 @@ separator: true
 - Correction d'un bug de rafraîchissement des écrans de saisie
 - Correction d'un bug de configuration de l'application
 
-## Version 2.5.9 - 9 mai 2025
+## Version 2.5.9 - 9 mai 2025 {#v2.5.9}
 - Correction d'un bug sur les titres et les types de classement des joueur·euses importé·es de _ChessEvent_
 
-## Version 2.5.8 - 30 avril 2025
+## Version 2.5.8 - 30 avril 2025 {#v2.5.8}
 - Correction d'un bug de récupération des droits d'inscriptions
 
-## Version 2.5.7 - 20 avril 2025
+## Version 2.5.7 - 20 avril 2025 {#v2.5.7}
 - Correction d'un bug d'impression
 
-## Version 2.5.6 - 17 avril 2025
+## Version 2.5.6 - 17 avril 2025 {#v2.5.6}
 - Correction d'un bug d'affichage des écrans multi-colonnes (#416)
 
-## Version 2.5.5 - 13 avril 2025
+## Version 2.5.5 - 13 avril 2025 {#v2.5.5}
 - Correction d'un bug d'affichage des écrans d'appariements (#401)
 - Correction d'un bug lors de la suppression d'un résultat
 
-## Version 2.5.4 - 12 avril 2025
+## Version 2.5.4 - 12 avril 2025 {#v2.5.4}
 - Correction d'un bug de filtrage des clubs et fédérations dans l'onglet Joueur·euses
 
-## Version 2.5.3 - 11 avril 2025
+## Version 2.5.3 - 11 avril 2025 {#v2.5.3}
 - Récupération de la configuration de l'application depuis une version antérieure
 - Modification de l'encodage des fichiers de log
 - Correction d'un bug d'affichage des rondes sur les écrans d'appariements
 - Correction d'un bug d'initialisation des joueur·euses depuis _ChessEvent_
 
-## Version 2.5.2 - 8 avril 2025
+## Version 2.5.2 - 8 avril 2025 {#v2.5.2}
 - Correction d'un bug à la récupération des versions antérieures
 - Correction d'un bug de connexion au serveur SQL de la _FFE_
 - Correction du script `bin/ffe.bat`
 - Correction de l'absence de traductions dans les scripts `bin/ffe.bat` et `bin/chessevent.bat`
 
-## Version 2.5.1 - 8 avril 2025
+## Version 2.5.1 - 8 avril 2025 {#v2.5.1}
 - Correction d'un bug au lancement de l'application
 
-## :point_right: Version 2.5.0 - 7 avril 2025
+## :point_right: Version 2.5.0 - 7 avril 2025 {#v2.5.0}
 - Passage en multilingue français/anglais
 - Refonte complète de l'interface web
 - Ajout/suppression/modification des joueur·euses, changements de tournoi
@@ -1150,82 +1150,78 @@ separator: true
 - Correction d'un bug empêchant l'affichage et la modification des écrans lorsque le numéro du premier échiquier est supérieur au nombre d'échiquiers
 - Amélioration des logs et archivage sur disque
 
-## Version 2.4.18 - 23 décembre 2024
+## Version 2.4.18 - 23 décembre 2024 {#v2.4.18}
 - Ajout des écrans par défaut à la création d'un tournoi
 - Correction d'un bug dans la gestion des connexions à _ChessEvent_
 - Amélioration de l'ergonomie des écrans d'arbitrage
 
-## Version 2.4.17 - 15 décembre 2024
+## Version 2.4.17 - 15 décembre 2024 {#v2.4.17}
 - Masquage de tous les champs de saisie des mots de passe
 - Correction d'un bug dans l'affichage du statut des tournois
 
-## Version 2.4.16 - 5 décembre 2024
+## Version 2.4.16 - 5 décembre 2024 {#v2.4.16}
 - Ajout de bandeaux d'alerte pour transmettre rapidement des informations sur les écrans publics
 
-## Version 2.4.15 - 1ᵉʳ décembre 2024
+## Version 2.4.15 - 1ᵉʳ décembre 2024 {#v2.4.15}
 - Correction d'un bug dans la gestion des erreurs
 - Correction d'un bug dans la création des bases d'exemples
 
-## Version 2.4.14 - 29 novembre 2024
+## Version 2.4.14 - 29 novembre 2024 {#v2.4.14}
 - Correction d'un bug de saisie des images de fond des événements
 
-## Version 2.4.13 - 24 novembre 2024
+## Version 2.4.13 - 24 novembre 2024 {#v2.4.13}
 - Ajout de l'envoi du règlement des tournois sur le site fédéral
 - Correction d'un bug d'affichage des menus sur les écrans publics
 
-## Version 2.4.12 - 22 novembre 2024
+## Version 2.4.12 - 22 novembre 2024 {#v2.4.12}
 - Ajout du règlement des événements et des tournois
 - Facilitation de la transmission des fichiers de personnalisation pour intégration dans la distribution
 - Correction d'un bug de duplication des familles
 
-## Version 2.4.11 - 18 novembre 2024
+## Version 2.4.11 - 18 novembre 2024 {#v2.4.11}
 - Correction d'un bug lors de la saisie des résultats
 - Ajout de la possibilité de récupérer la configuration d'une version antérieure
 
-## Version 2.4.11 - 18 novembre 2024
-- Correction d'un bug lors de la saisie des résultats
-- Ajout de la possibilité de récupérer la configuration d'une version antérieure
-
-## Version 2.4.10 - 17 novembre 2024
+## Version 2.4.10 - 17 novembre 2024 {#v2.4.10}
 - Correction d'un bug sur l'affichage des tournois privés à venir
 
-## Version 2.4.9 - 17 novembre 2024
+## Version 2.4.9 - 17 novembre 2024 {#v2.4.9}
 - Correction d'un bug sur le téléchargement des tournois vers le site fédéral
 
-## Version 2.4.8 - 16 novembre 2024
+## Version 2.4.8 - 16 novembre 2024 {#v2.4.8}
 - Ajout de la possibilité de ne pas utiliser d'image de fond
 - Correction d'un bug sur l'affichage des drapeaux de fédérations sur les écrans de pointage des écrans rotatifs
 - Correction d'un bug empêchant l'affichage des appariements par ordre alphabétique
 
-## Version 2.4.7 - 15 novembre 2024
+## Version 2.4.7 - 15 novembre 2024 {#v2.4.7}
 - Affichage des drapeaux de fédérations sur les écrans de pointage des arbitres
 - Correction d'un bug sur la récupération des événements des versions précédentes
 
-## Version 2.4.6 - 14 novembre 2024
+## Version 2.4.6 - 14 novembre 2024 {#v2.4.6}
 - Mise à jour (à la demande) vers la dernière version stable disponible
 - Affichage de la licence des joueur·euses sur les écrans de pointage des arbitres (#45)
 - Correction d'un bug sur le téléchargement des tournois vers le site fédéral
 
-## Version 2.4.5 - 12 novembre 2024
+## Version 2.4.5 - 12 novembre 2024 {#v2.4.5}
 - Optimisation des accès aux bases Access (#48)
 - Réduction du trafic client/serveur (#49)
 
-## Version 2.4.4 - 11 novembre 2024
+## Version 2.4.4 - 11 novembre 2024 {#v2.4.4}
 - Ajout d'une fenêtre modale pour le pointage des joueur·euses (#46)
 - Ajout de la possibilité de cacher les boutons de sortie des écrans de saisie
 
-## Version 2.4.3 - 6 novembre 2024
+## Version 2.4.3 - 6 novembre 2024 {#v2.4.3}
 - Correction d'un bug sur la mise à jour des bases de données (#43)
 
-## Version 2.4.2 - 4 novembre 2024
+## Version 2.4.2 - 4 novembre 2024 {#v2.4.2}
 - Optimisation des temps de rafraîchissement des pages de saisie des résultats
 - Ajout de la possibilité d'effacer ou de corriger un résultat mal saisi (#29)
 - Ajout d'un paramètre pour limiter l'âge des résultats affichés sur les écrans de résultats (#27)
 
-## Version 2.4.1 - 3 novembre 2024
+## Version 2.4.1 - 3 novembre 2024 {#v2.4.1}
 - Correction d'un bug sur l'affichage des écrans rotatifs (#41)
 
-## :point_right: Version 2.4.0 - 30 octobre 2024
+## :point_right: Version 2.4.0 - 30 octobre 2024 {#v2.4.0}
 - Abandon du format INI, déclaration de tous les objets via l'interface web (#37)
 - Ajout de la création automatique de tournois d'exemple
 - Fluidification de la navigation (HTMX) (#31)
@@ -1243,13 +1239,13 @@ separator: true
 - Suppression de la personnalisation CSS remplacée par une image et une couleur de fond
 - Contournement d'un bug du site fédéral sur l'affichage des classements (suppression des forfaits en l'absence d'appariement) (#14)
 
-## Version 2.3.2 - 15 avril 2024
+## Version 2.3.2 - 15 avril 2024 {#v2.3.2}
 - Correction d'un problème d'affichage des appariements par ordre alphabétique
 
-## Version 2.3.1 - 14 avril 2024
+## Version 2.3.1 - 14 avril 2024 {#v2.3.1}
 - Correction d'un problème d'encodage des fichiers de configuration
 
-## :point_right: Version 2.3.0 - 8 avril 2024
+## :point_right: Version 2.3.0 - 8 avril 2024 {#v2.3.0}
 - Affichage des joueur·euses par ordre alphabétique avant appariement
 - Ajout du pointage sur les écrans de saisie
 - Ajout de la [Foire aux Questions]({% link dev/faq.fr.md %})
@@ -1257,52 +1253,52 @@ separator: true
 - Correction d'un problème de couleurs sur les appariements par ordre alphabétique
 - Interdiction du caractère `/` dans les identifiants des écrans et des tournois
 
-## Version 2.2.1 - 28 mars 2024
+## Version 2.2.1 - 28 mars 2024 {#v2.2.1}
 - Correction d'un bug de configuration
 
-## :point_right: Version 2.2.0 - 27 mars 2024
+## :point_right: Version 2.2.0 - 27 mars 2024 {#v2.2.0}
 - Allègement du moteur web (remplacement de _Django_ par _Litestar_) (#24)
 - Affichage du pointage des joueur·euses
 - Enregistrement des coups illégaux (option `record_illegal_moves`)
 - Mise à jour de l'URL de _ChessEvent_ suite à son déménagement
 
-## Version 2.1.8 - 16 février 2024
+## Version 2.1.8 - 16 février 2024 {#v2.1.8}
 - Suppression du pooling ODBC
 
-## Version 2.1.7 - 13 février 2024
+## Version 2.1.7 - 13 février 2024 {#v2.1.7}
 - Corrections et améliorations de la documentation
 
-## Version 2.1.6 - 4 février 2024
+## Version 2.1.6 - 4 février 2024 {#v2.1.6}
 - Affichage des pilotes ODBC sur la page d'accueil
 
-## Version 2.1.5 - 24 janvier 2024
+## Version 2.1.5 - 24 janvier 2024 {#v2.1.5}
 - Simplification de la configuration des événements :
   - Pour un modèle : suppression de l'obligation de préciser la rubrique `[template.<template_id>.boards]`/`[template.<template_id>.players]` quand l'événement n'a qu'un seul tournoi
   - Pour une famille : utilisation par défaut du modèle portant le même nom
   - Pour un écran rotatif : utilisation par défaut de la famille portant le même nom
 
-## Version 2.1.4 - 23 janvier 2024
+## Version 2.1.4 - 23 janvier 2024 {#v2.1.4}
 - Ajout de l'option `show_unpaired` pour limiter l'affichage des appariements par ordre alphabétique aux joueur·euses apparié·es
 
-## Version 2.1.3 - 22 janvier 2024
+## Version 2.1.3 - 22 janvier 2024 {#v2.1.3}
 - Mise en forfait général des joueur·euses non pointé·es dans _ChessEvent_ dans les fichiers _Papi_
 
-## Version 2.1.2 - 21 janvier 2024
+## Version 2.1.2 - 21 janvier 2024 {#v2.1.2}
 - Ajout du numéro d'homologation _ChessEvent_ dans les fichiers _Papi_
 
-## Version 2.1.1 - 10 décembre 2023
+## Version 2.1.1 - 10 décembre 2023 {#v2.1.1}
 - Possibilité de fixer le nombre d'échiquiers ou de joueur·euses par écran
 - Possibilité de fonctionner en réseau local sans connexion Internet (intégration des bibliothèques CSS et JavaScript)
 
-## :point_right: Version 2.1.0 - 9 décembre 2023
+## :point_right: Version 2.1.0 - 9 décembre 2023 {#v2.1.0}
 - Création des fichiers _Papi_ des tournois depuis la plateforme d'inscription en ligne _ChessEvent_
 - Suppression des données personnelles des joueur·euses avant téléchargement sur le site fédéral
 
-## Version 2.0.3 - 19 novembre 2023
+## Version 2.0.3 - 19 novembre 2023 {#v2.0.3}
 - Réduction minimale des téléchargements de tournois vers le site fédéral
 - Amélioration de la détection de l'encodage des fichiers de configuration
 
-## :point_right: Version 2.0.0 - 10 novembre 2023
+## :point_right: Version 2.0.0 - 10 novembre 2023 {#v2.0.0}
 - Livraison sous forme d'un exécutable autonome (plus besoin de XAMPP)
 - Configuration des événements au format INI (plus simple que PHP)
 - Amélioration de la page d'accueil
@@ -1313,21 +1309,21 @@ separator: true
 - Ajout d'une temporisation pour le transfert des fichiers _Papi_ vers le site fédéral
 - Publication des sources
 
-## Version 1.19 - 22 janvier 2023
+## Version 1.19 - 22 janvier 2023 {#v1.19}
 - Correction d'un bug de protection des pages de saisie des résultats
 
-## Version 1.18 - 4 février 2020
+## Version 1.18 - 4 février 2020 {#v1.18}
 - Correction d'un bug d'affichage des derniers résultats
 - Correction d'un bug de transmission sur le site fédéral
 
-## Version 1.17 - 4 octobre 2019
+## Version 1.17 - 4 octobre 2019 {#v1.17}
 - Correction d'un bug d'accès concurrent (saisie des résultats sur plusieurs écrans)
 - Correction d'un bug d'affichage des joueurs avant appariement
 
-## Version 1.16 - 31 août 2019
+## Version 1.16 - 31 août 2019 {#v1.16}
 - Correction d'un bug d'affichage du chronomètre
 
-## Version 1.15 - 31 août 2019
+## Version 1.15 - 31 août 2019 {#v1.15}
 - Compatibilité avec _Papi_ 3.3.6
 - Support du système de Haley dégressif
 - Support du "bye"
@@ -1335,7 +1331,7 @@ separator: true
 - Amélioration du rafraîchissement des pages
 - Renommage de la propriété `no-banner` en `no_banner`
 
-## Version 1.14 - 9 avril 2019
+## Version 1.14 - 9 avril 2019 {#v1.14}
 - Ajout des écrans d'affichage des résultats
 - Ajout des écrans d'affichage des derniers résultats
 - Ajout du rafraîchissement automatique des écrans de saisie
@@ -1343,43 +1339,43 @@ separator: true
 - Simplification des URL des écrans
 - Téléchargement systématique des fichiers avant affichage sur le site _FFE_
 
-## Version 1.13 - 10 novembre 2018
+## Version 1.13 - 10 novembre 2018 {#v1.13}
 - Affichage des numéros d'échiquiers
 
-## Version 1.12 - 30 octobre 2018
+## Version 1.12 - 30 octobre 2018 {#v1.12}
 - Support des tournois à handicap
 
-## Version 1.11 - 27 octobre 2018
+## Version 1.11 - 27 octobre 2018 {#v1.11}
 - Support du Système Accéléré Dégressif (SAD)
 - Support de l'accélération de Haley
 
-## Version 1.10 - 26 octobre 2018
+## Version 1.10 - 26 octobre 2018 {#v1.10}
 - Possibilité de tester les codes d'accès au site _FFE_
 - Possibilité de rendre les données visibles sur le site _FFE_
 - Possibilité de télécharger les factures d'homologation depuis le site _FFE_
 - Renommage du script `upload.bat` en `ffe.bat`
 
-## Version 1.9 - 23 octobre 2018
+## Version 1.9 - 23 octobre 2018 {#v1.9}
 - Correction de la mise en ligne sur le site fédéral
 
-## Version 1.8 - 1ᵉʳ septembre 2018
+## Version 1.8 - 1ᵉʳ septembre 2018 {#v1.8}
 - Amélioration des transitions entre les requêtes
 
-## Version 1.7 - 31 août 2018
+## Version 1.7 - 31 août 2018 {#v1.7}
 - Recherche automatique des mises à jour
 
-## Version 1.6 - 30 août 2018
+## Version 1.6 - 30 août 2018 {#v1.6}
 - Rédaction de la documentation
 - Diffusion sous forme d'archive
 - Amélioration de l'affichage des participants avant appariements
 - Amélioration des styles CSS (normalisation)
 - Obfuscation des sources PHP
 
-## Version 1.5 - 3 août 2018
+## Version 1.5 - 3 août 2018 {#v1.5}
 - Ajout de la personnalisation CSS
 - Amélioration de l'affichage (bandeau supérieur toujours visible)
 
-## Version 1.4 - 28 juillet 2018
+## Version 1.4 - 28 juillet 2018 {#v1.4}
 - Gestion de plusieurs écrans de saisie
 
 # Politique de numérotation des versions (`x.y.z`)

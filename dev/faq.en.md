@@ -8,7 +8,7 @@ nav_order: 800
 
 # Frequently Asked Questions
 
-## The Tournament Manager
+## The Tournament Manager {#the-tournament-manager}
 
 {% details Can access to the arbitration interface be restricted? %}
   The administration interface, which allows any operation, is accessible only from the server itself, via the local URL (`http://localhost` or `http://127.0.0.1`).
@@ -70,7 +70,7 @@ nav_order: 800
   Your events and settings are copied to the new version, and the data of the previous version is kept.
 {% enddetails %}
 
-## Windows issues
+## Windows issues {#windows-issues}
 
 For the installation itself, including _Microsoft Defender SmartScreen_ and antivirus programs, see the [installation guide]({% link docs/getting-started/installation.en.md %}).
 

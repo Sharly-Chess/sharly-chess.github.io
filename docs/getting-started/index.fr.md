@@ -18,7 +18,7 @@ Conçu en pensant aux besoins pratiques des arbitres en tournoi, il inclut égal
 contrairement à de nombreuses autres solutions, **aucune connexion à internet n'est nécessaire pendant les tournois**
 (vous ne craignez ni les pannes de réseau ni les indisponibilités d'un serveur en ligne ou d'un hébergeur).
 
-## Installation
+## Installation {#installation}
 
 <div id="install-buttons-container">
     {% include thp_download_button.html platform='windows' %}

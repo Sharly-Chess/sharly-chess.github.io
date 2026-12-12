@@ -26,7 +26,7 @@ que le bon tableau soit sélectionné pour vous automatiquement.
 
 ---
 
-## Quel problème résout-il ?
+## Quel problème résout-il ? {#quel-problème-résout-il}
 
 Imaginez un petit tournoi par équipes — quelques clubs, quatre joueur·euses
 chacun, deux ou trois rondes dans l'après-midi. Vous voulez :
@@ -48,7 +48,7 @@ de ce tableau fixe. Chaque équipe aligne ses joueur·euses sur les échiquiers 
 
 ---
 
-## Quand l'utiliser ?
+## Quand l'utiliser ? {#quand-lutiliser}
 
 Le Molter est pertinent lorsque :
 
@@ -73,7 +73,7 @@ numéro d'échiquier et aucun flotteur n'est nécessaire.
 
 ---
 
-## Comment ça marche
+## Comment ça marche {#comment-ça-marche}
 
 - Chaque équipe aligne **P joueur·euses sur les échiquiers 1…P**, l'échiquier 1
   étant le plus fort.
@@ -98,7 +98,7 @@ d'appariement** à prendre pendant l'épreuve — le tableau est fixé à l'avan
 
 ---
 
-## Validité et qualité
+## Validité et qualité {#validité-et-qualité}
 
 Chaque recette Molter embarquée est vérifiée avant d'être utilisée. Un tableau
 est rejeté s'il enfreint une règle dure :
@@ -144,7 +144,7 @@ de conserver ce niveau de qualité.
 
 ---
 
-## Un petit exemple
+## Un petit exemple {#un-petit-exemple}
 
 Prenons **3 équipes (A, B, C) de 4 joueur·euses** sur 2 rondes. Chaque ronde compte
 6 parties, notées _blancs – noirs_ (ainsi `A1` est le·la joueur·euse d'échiquier 1
@@ -175,7 +175,7 @@ _Sharly Chess_ produit ce tableau pour vous — vous ne recopiez rien.
 
 ---
 
-## Utiliser le Molter dans _Sharly Chess_
+## Utiliser le Molter dans _Sharly Chess_ {#utiliser-le-molter-dans-sharly-chess}
 
 1. Créez un **tournoi par équipes** et choisissez le système d'appariement
    **Molter**.

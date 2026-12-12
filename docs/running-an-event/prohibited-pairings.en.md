@@ -15,7 +15,7 @@ each other: members of the same club, the same federation, the same affiliation,
 or any group you put together by hand. They are an option of the **Swiss**
 systems, individual and team.
 
-## Setting them up
+## Setting them up {#setting-them-up}
 
 Click **Prohibited** on the pairings screen. The badge on the button shows how
 many groups apply to the round.
@@ -35,7 +35,7 @@ Once a round is paired, the groups used to pair the round are frozen: the modal
 shows the groups that were used for that round, and changing the setting only 
 affects the rounds still to be paired.
 
-## Constraints
+## Constraints {#constraints}
 
 A **strict** constraint is always enforced. If the round cannot be paired
 without breaking it, _Sharly Chess_ refuses to pair the round and tells you so.
@@ -50,14 +50,14 @@ differ in what gives way when it cannot be kept:
 
 The groups of a round can mix the three constraints.
 
-## Soft: relaxed from the bottom of the standings
+## Soft: relaxed from the bottom of the standings {#soft-relaxed-from-the-bottom-of-the-standings}
 
 When the field cannot be paired with every one of these constraints in place,
 some of them are relaxed, just enough for the round to be paired, following one
 simple principle: **an unavoidable clash goes to the players doing worst, never
 to the leaders.**
 
-### How the constraints are relaxed
+### How the constraints are relaxed {#how-the-constraints-are-relaxed}
 
 Before each round, _Sharly Chess_ looks at the **standings entering the round**,
 tie-breaks included. In the first round, when nobody has played yet, the
@@ -89,7 +89,7 @@ and the other way round.
 After the round is paired, the **Prohibited** modal lists the players (or teams)
 that were **freed from their soft constraints** for that round.
 
-### Effect on the pairing
+### Effect on the pairing {#effect-on-the-pairing}
 
 The constraints that survive are handed to the pairing engine as strict
 prohibitions, before it applies the usual Swiss criteria. Keeping the protected
@@ -101,7 +101,7 @@ The engine itself then applies the _FIDE_ criteria unchanged among the pairings
 that remain possible: score differences, colours, and the usual tie-breaks
 between equivalent pairings.
 
-### A worked example
+### A worked example {#a-worked-example}
 
 A team Swiss over three rounds has ten teams. Six of them, **A1** to **A6**,
 come from the same club, A; two, **B1** and **B2**, from club B; **C** and
@@ -146,7 +146,7 @@ three protected club A teams and a single outside team, so only one of them can
 play B1. The other two meet teams from the score group below: the result is
 B1–A3, B2–A1 and C–A2.
 
-## Soft: avoided as much as the pairing rules allow
+## Soft: avoided as much as the pairing rules allow {#soft-avoided-as-much-as-the-pairing-rules-allow}
 
 This constraint is the pairing engine's **lowest-priority criterion**. The
 engine first applies every _FIDE_ criterion: score groups, floaters and colours.

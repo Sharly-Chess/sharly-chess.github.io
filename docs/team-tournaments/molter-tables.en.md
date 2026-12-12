@@ -25,7 +25,7 @@ selected for you automatically.
 
 ---
 
-## What problem does it solve?
+## What problem does it solve? {#what-problem-does-it-solve}
 
 Imagine a small team event — a handful of clubs, four players each, two or three
 rounds in an afternoon. You want:
@@ -45,7 +45,7 @@ strongest), and the table decides who plays whom.
 
 ---
 
-## When should you use it?
+## When should you use it? {#when-should-you-use-it}
 
 Molter is the right choice when:
 
@@ -67,7 +67,7 @@ board number and no floater is needed.
 
 ---
 
-## How it works
+## How it works {#how-it-works}
 
 - Each team fields **P players on boards 1…P**, board 1 being the strongest.
 - For each round the table fixes, **board by board, who faces whom** — always a
@@ -89,7 +89,7 @@ decisions to make** during the event — the table is fixed in advance.
 
 ---
 
-## Validity and quality
+## Validity and quality {#validity-and-quality}
 
 Every shipped Molter recipe is checked before it is used. A table is rejected if
 it breaks the hard rules:
@@ -130,7 +130,7 @@ high.
 
 ---
 
-## A small example
+## A small example {#a-small-example}
 
 Take **3 teams (A, B, C) of 4 players** over 2 rounds. Each round has 6 games,
 written _White – Black_ (so `A1` is team A's board-1 player):
@@ -159,7 +159,7 @@ _Sharly Chess_ produces this table for you — you don't transcribe anything.
 
 ---
 
-## Using Molter in _Sharly Chess_
+## Using Molter in _Sharly Chess_ {#using-molter-in-sharly-chess}
 
 1. Create a **team tournament** and choose the **Molter** pairing system.
 2. Set the **players per team** and the **number of rounds**.

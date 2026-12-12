@@ -81,6 +81,23 @@ defaults:
       type: help
     values:
       layout: help-redirect
+  # The documentation pages get an address that does not change when they move
+  # (/p/<page_id>/, see _plugins/page_links.rb), which their heading links copy.
+  -
+    scope:
+      path: docs
+    values:
+      stable_link: true
+  -
+    scope:
+      path: dev/faq.en.md
+    values:
+      stable_link: true
+  -
+    scope:
+      path: dev/faq.fr.md
+    values:
+      stable_link: true
 
 feed:
   icon: "/assets/images/sharly-chess.ico"

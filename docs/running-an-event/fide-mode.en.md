@@ -19,7 +19,7 @@ FIDE mode is available for **Swiss** tournaments, and is on by default. Other pa
 
 ---
 
-## Turning FIDE mode on or off
+## Turning FIDE mode on or off {#turning-fide-mode-on-or-off}
 
 FIDE mode is a switch in the **Pairings** section of the [tournament form]({% link docs/running-an-event/creating-a-tournament.en.md %}).
 
@@ -32,7 +32,7 @@ A tournament imported from a TRF file starts in FIDE mode.
 
 ---
 
-## Warnings
+## Warnings {#warnings}
 
 The warnings follow the levels defined by the _FIDE_ Technical Commission, and cannot be turned off:
 
@@ -47,7 +47,7 @@ For example, changing a result of a round older than the previous one is prohibi
 
 ---
 
-## Correcting the previous round
+## Correcting the previous round {#correcting-the-previous-round}
 
 The current round was paired from the results of the previous one, so each change to the previous round — a result, a bye, a colour or a pairing — asks for confirmation, one change at a time, and is logged as a **correction**. This applies to the keyboard shortcuts too.
 
@@ -55,7 +55,7 @@ Rounds older than the previous one cannot be changed in FIDE mode.
 
 ---
 
-## Correcting a game for the rating report
+## Correcting a game for the rating report {#correcting-a-game-for-the-rating-report}
 
 An error found after the end of the next round is corrected after the tournament, for the rating report only (_FIDE_ C.04.2:4.3): the pairings and the standings keep the game as it was recorded.
 
@@ -70,7 +70,7 @@ Choosing the game as it was recorded, or **Remove the correction**, removes it.
 
 ---
 
-## Manual pairing
+## Manual pairing {#manual-pairing}
 
 The first manual change to the pairings of the current or next round — pairing a player by hand, unpairing a board, swapping colours, or complementary pairings — starts a **manual pairing** of that round, after a confirmation.
 
@@ -87,7 +87,7 @@ While a round is being edited:
 
 ---
 
-## Settings that are fixed
+## Settings that are fixed {#settings-that-are-fixed}
 
 Once the tournament has started, in FIDE mode:
 
@@ -100,7 +100,7 @@ Setting a **maximum number of byes** above one — the _FIDE_ regulations allow 
 
 ---
 
-## Importing a TRF file
+## Importing a TRF file {#importing-a-trf-file}
 
 After a TRF file is imported, _Sharly Chess_ pairs each imported round again, from the rounds before it, and compares the result with the imported pairings. The rounds that differ are listed, and logged. When the file had to be completed to be imported (older TRF formats), the list of what was filled in is shown too, as a wrong assumption can make a round differ.
 

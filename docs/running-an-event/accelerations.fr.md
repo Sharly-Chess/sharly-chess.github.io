@@ -24,7 +24,7 @@ où l'on choisit le système d'appariement.
 
 ---
 
-## Méthodes
+## Méthodes {#méthodes}
 
 | Méthode | Remarques |
 |---|---|
@@ -37,7 +37,7 @@ où l'on choisit le système d'appariement.
 
 ---
 
-## Réglages
+## Réglages {#réglages}
 
 Les réglages dépendent de la méthode :
 
@@ -58,7 +58,7 @@ Les réglages dépendent de la méthode :
 
 ---
 
-## Score initial : enchaîner des tournois
+## Score initial : enchaîner des tournois {#score-initial-enchaîner-des-tournois}
 
 Le système **à score initial** donne aux joueur·euses un nombre de points
 d'appariement de départ. Ils peuvent être **repris d'un autre tournoi** — en

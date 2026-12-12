@@ -11,13 +11,13 @@ nav_order: 300
 
 Each tournament ranks its players on a **tournament rating**, the first rating the player holds among those set under **Rating retrieval** in the [tournament settings]({% link docs/running-an-event/creating-a-tournament.en.md %}#ratings).
 
-## How a rating is chosen
+## How a rating is chosen {#how-a-rating-is-chosen}
 
 _Sharly Chess_ tries the ratings of the sequence in order and takes the first one the player holds; the highest and lowest options compare the first _FIDE_ rating and the first national rating instead. When the player holds none of them, the value typed by the arbiter is used; failing that, the value prescribed by the federation (for example the age-based estimate of the [_FFE_ plugin]({% link docs/plugins/france/ffe.en.md %})); failing that, the **Unrated players** value of the tournament or, failing that, of the event (1400 by default).
 
 For example, in a rapid tournament with _FIDE_'s default sequence _FIDE list: rapid › standard › blitz_, a player without a _FIDE_ rapid rating is ranked on their _FIDE_ standard rating (see [the FAQ entry]({% link dev/faq.en.md %}#standard-rating)).
 
-## Reading a rating
+## Reading a rating {#reading-a-rating}
 
 Wherever a player's rating is shown, a letter tells where it comes from:
 
@@ -32,7 +32,7 @@ Two markers may complete the letter:
 
 In the players table, hover a rating to see where it came from, for example _FIDE standard, 02/10/2026_ (the list and the version it was read from).
 
-## Tournament rating and official _FIDE_ rating
+## Tournament rating and official _FIDE_ rating {#tournament-rating-and-official-fide-rating}
 
 A player has two ratings in a tournament:
 
@@ -41,7 +41,7 @@ A player has two ratings in a tournament:
 
 A correction by the arbiter changes the tournament rating only: the official rating remains the one of the list.
 
-## The player form
+## The player form {#the-player-form}
 
 The **Ratings** section of the player form shows:
 
@@ -52,7 +52,7 @@ The **Ratings** section of the player form shows:
 {: .note }
 > :information_source: In a tournament reported to _FIDE_ in several periods, the ratings shown are those of the period being played; the player form lists the ratings of the earlier periods below it (see [Tournaments over 30 days]({% link docs/running-an-event/rating-periods.en.md %}#ratings)).
 
-## Checking the ratings against the lists
+## Checking the ratings against the lists {#checking-the-ratings-against-the-lists}
 
 The **Update** menu of the Players page (also in the **Actions** › **Update players** menu of a tournament) starts with **Player ratings**, which compares each player's ratings, for the period being played, with the _FIDE_ list (by _FIDE_ ID) and the player's national list (by national ID).
 
@@ -68,7 +68,7 @@ A change of source, version or K coefficient alone, without a change of rating, 
 {: .tip }
 > :point_right: The reminder shown before pairing round 1, or the first round of a new period, offers the same **Update** menu.
 
-### Automatic check
+### Automatic check {#automatic-check}
 
 When **Check the ratings against the lists** is on in the [event settings]({% link docs/running-an-event/creating-an-event.en.md %}) (the default), the Players page shows a banner such as _The rating lists give 3 players a different rating._ **Review** opens the window described above.
 

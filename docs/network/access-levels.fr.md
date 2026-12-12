@@ -11,11 +11,11 @@ nav_order: 372
 
 Chaque niveau d'accès correspond à un ensemble fixe et prédéfini d'actions autorisées.
 
-## Description des niveaux d'accès
+## Description des niveaux d'accès {#description-des-niveaux-daccès}
 
 {% include_relative access-levels-details-fr.md  %}
 
-## Actions autorisées par niveau d'accès
+## Actions autorisées par niveau d'accès {#actions-autorisées-par-niveau-daccès}
 
 <div class="before-access-level-actions"></div>
 

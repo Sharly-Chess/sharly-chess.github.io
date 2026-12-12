@@ -18,20 +18,20 @@ The more important the competition, the greater the risk.  It's very important t
 
 ---
 
-## Secure your accounts
+## Secure your accounts {#secure-your-accounts}
 
 * Give staff accounts only the access levels they need.
 * Use strong, unique passwords.
 
 ---
 
-## Control your network
+## Control your network {#control-your-network}
 
 * **Best**: create your own Wi-Fi (phone hotspot or travel router) with a strong password so that only you can connect.
 * **Acceptable**: use another password-protected Wi-Fi network, but make sure you trust everyone who has the password.
 * **Risky**: avoid public/open Wi-Fi unless you add another layer of protection such as a VPN...
 
-### Using a VPN
+### Using a VPN {#using-a-vpn}
 
 If your only solution is to use a public network then the best option is to use a **VPN**.
 

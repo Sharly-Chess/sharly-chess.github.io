@@ -20,7 +20,7 @@ The **Pairings** tab is where a tournament is run, round after round: you pair t
 
 ---
 
-## The tab at a glance
+## The tab at a glance {#the-tab-at-a-glance}
 
 ![The Pairings tab during a round](/assets/images/pairings/pairings-tab.en.webp)
 
@@ -53,7 +53,7 @@ A few details of the table:
 
 ---
 
-## Live updates
+## Live updates {#live-updates}
 
 The tab follows what happens elsewhere without being reloaded. A result entered on another computer, on a phone or on a [result entry screen]({% link docs/screens/screens.en.md %}#accepting-input), and a check-in made at the desk or on a check-in screen, appear at once: the boards whose result changes light up briefly, and the players who check in move between the lists. Once the last result of the round is in, the button to the next round appears.
 
@@ -63,7 +63,7 @@ The administration also works on a **phone**, so results can be entered, and the
 
 ---
 
-## The pairing information
+## The pairing information {#the-pairing-information}
 
 The **Info** button opens the pairing information of the round: the players grouped by score, with what the pairing engine takes into account for each of them.
 
@@ -82,7 +82,7 @@ Use it to understand a pairing, or to check a pairing made by hand.
 
 ---
 
-## The ranking
+## The ranking {#the-ranking}
 
 Once a tournament is finished, its **Ranking** is offered at the end of the round selector, after the last round.
 

@@ -14,7 +14,7 @@ Results are entered on the [Pairings tab]({% link docs/running-an-event/managing
 
 ---
 
-## The board window
+## The board window {#the-board-window}
 
 Click the result of a board to open its window.
 
@@ -35,7 +35,7 @@ Click the result of a board to open its window.
 
 ---
 
-## Entering results from the keyboard
+## Entering results from the keyboard {#entering-results-from-the-keyboard}
 
 With a printed list of results, the keyboard is the fastest way to enter them:
 
@@ -58,7 +58,7 @@ The number keys of the numeric keypad work too. The shortcuts are listed in the 
 
 ---
 
-## Checking the results
+## Checking the results {#checking-the-results}
 
 Once all the results are in, you can check them by typing them a second time:
 
@@ -75,7 +75,7 @@ As long as the result you type matches the one entered, the next board is select
 
 ---
 
-## Results entered by the players
+## Results entered by the players {#results-entered-by-the-players}
 
 Instead of entering the results yourself, you can let the players enter their own on a tablet or a computer in the playing hall: any pairings screen can be set to accept results (see [Accepting input]({% link docs/screens/screens.en.md %}#accepting-input)). This saves time at the arbiters' table and avoids errors, as each player checks the result of their own game.
 
@@ -86,7 +86,7 @@ The results entered on a screen, or by another arbiter, appear on your tab at on
 
 ---
 
-## Adjourned games
+## Adjourned games {#adjourned-games}
 
 In Swiss and round-robin tournaments, individual or team, a game that cannot be finished in time can be recorded as **Adjourned**. Its board shows **adj.**:
 
@@ -98,13 +98,13 @@ In [FIDE mode]({% link docs/running-an-event/fide-mode.en.md %}), and in team Sw
 
 ---
 
-## Results of a round not published yet
+## Results of a round not published yet {#results-of-a-round-not-published-yet}
 
 When the tournament is shown on screens or sent to online services, the results of a round are entered once the round is [published]({% link docs/running-an-event/pairing-a-round.en.md %}#publishing-the-pairings), so that the screens never show results for pairings the players have not seen. The board window of such a round says so, and its **Unlock** button lets you enter results anyway, for instance to record in advance the forfeits of a player you know will not come. Those results stay hidden from the public until the round is published.
 
 ---
 
-## Correcting results
+## Correcting results {#correcting-results}
 
 Any result can be corrected by opening its board window again.
 

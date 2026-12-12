@@ -18,7 +18,7 @@ force voisine tout au long.
 
 ---
 
-## Mode de calcul
+## Mode de calcul {#mode-de-calcul}
 
 Contrairement à un suisse, un score Keizer n'est **pas** un cumul de points de
 partie. Chaque joueur·euse porte une **valeur de classement** tirée de sa position
@@ -42,7 +42,7 @@ adversaires de force voisine.
 
 ---
 
-## Présence et absences
+## Présence et absences {#présence-et-absences}
 
 Keizer n'apparie que les joueur·euses marqué·es **présent·es** à la ronde (via le
 [pointage]({% link docs/running-an-event/check-in-process.fr.md %}) lorsqu'il est
@@ -56,7 +56,7 @@ on ne marque que les rondes réellement jouées.
 
 ---
 
-## Réglages
+## Réglages {#réglages}
 
 | Réglage | Rôle |
 |---|---|

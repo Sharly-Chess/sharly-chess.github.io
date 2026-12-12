@@ -13,7 +13,7 @@ nav_order: 200
 Le résultat d'une équipe dans un match se construit à partir de ses échiquiers
 individuels. Deux scores peuvent être tenus.
 
-## Points de partie et points de match
+## Points de partie et points de match {#points-de-partie-et-points-de-match}
 
 - **Points de partie (PP)** — la somme des résultats individuels des échiquiers
   (1 / ½ / 0). Toujours disponibles, sur tous les systèmes.
@@ -29,7 +29,7 @@ un gain sinon).
 
 ---
 
-## Score principal
+## Score principal {#score-principal}
 
 Vous choisissez le **score principal** du classement — points de match ou points
 de partie. Par défaut, ce sont les **points de match** (sur les systèmes qui en

@@ -13,7 +13,7 @@ A **rotator** shows several screens on one device in turn, automatically — for
 
 ---
 
-## Creating a rotator
+## Creating a rotator {#creating-a-rotator}
 
 The [setup assistant]({% link docs/screens/setup-assistant.en.md %}) creates a rotator for you when the grids of several round robins are to turn by themselves.
 
@@ -33,7 +33,7 @@ When the rotator reaches a **screen over several pages**, it shows each of its p
 
 ---
 
-## Showing a rotator
+## Showing a rotator {#showing-a-rotator}
 
 A rotator can be opened directly with its <i class="bi-eye"></i> **view** button, on this computer or on a device on the network, or sent to a [channel]({% link docs/screens/display-controllers.en.md %}) with its <i class="bi-box-arrow-in-right"></i> button, so that every device following the channel goes through its screens.
 

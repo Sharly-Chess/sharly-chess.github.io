@@ -18,7 +18,7 @@ strength throughout.
 
 ---
 
-## How it scores
+## How it scores {#how-it-scores}
 
 Unlike a Swiss, a Keizer score is **not** a running count of game points. Each
 player carries a **ranking value** derived from their current position in the
@@ -39,7 +39,7 @@ strength.
 
 ---
 
-## Presence and absences
+## Presence and absences {#presence-and-absences}
 
 Keizer pairs only the players marked **present** for the round (via
 [check-in]({% link docs/running-an-event/check-in-process.en.md %}) when it is in
@@ -52,7 +52,7 @@ rounds they actually played.
 
 ---
 
-## Settings
+## Settings {#settings}
 
 | Setting | What it does |
 |---|---|

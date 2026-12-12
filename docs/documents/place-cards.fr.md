@@ -20,7 +20,7 @@ Il imprime aussi des **diplômes** pour les joueur·euses d'une catégorie de pr
 
 Cette page explique comment personnaliser les chevalets et les diplômes.
 
-## L'éditeur de chevalets
+## L'éditeur de chevalets {#léditeur-de-chevalets}
 
 Les modèles de chevalets se gèrent depuis le bouton **Modèles** situé à côté du sélecteur de modèle, dans la section chevalets de la fenêtre [Documents]({% link docs/documents/index.fr.md %}). Les modèles sont communs à tous les évènements.
 
@@ -46,7 +46,7 @@ Les modifications sont enregistrées dans le modèle au fur et à mesure : la p
 
 ---
 
-## Diplômes
+## Diplômes {#diplômes}
 
 Les **diplômes** impriment un diplôme par joueur·euse d'une catégorie de prix. Dans la fenêtre Documents, choisissez le type **Diplômes**, puis le tournoi et une **Catégorie de prix** de l'un de ses groupes de prix :
 
@@ -58,17 +58,17 @@ En plus des champs du ou de la joueur·euse, les modèles de diplôme proposent 
 
 Un modèle de diplôme standard est fourni ; dupliquez-le pour créer le vôtre. Les évènements par équipes n'ont pas de prix : les diplômes n'y sont pas proposés.
 
-## Chevalets recto-verso
+## Chevalets recto-verso {#chevalets-recto-verso}
 
 Pour imprimer le même contenu sur les deux moitiés du chevalet, afin de pouvoir le plier en deux, cochez **Miroir (recto-verso)** dans le dialogue des documents.
 
 Pour un contenu différent sur chaque face, rendez le modèle **Recto verso (pliable)** dans l'éditeur : l'éditeur affiche alors les deux faces, et un élément glissé sur l'autre face y est déplacé.
 
-## Export des chevalets
+## Export des chevalets {#export-des-chevalets}
 
 Si vous souhaitez envoyer les chevalets que vous avez générés (par exemple pour les confier à quelqu'un pour l'impression), il suffit d'enregistrer le fichier HTML produit (tous les éléments y compris les images et les polices sont contenues dans un seul fichier HTML). 
 
-## Bibliothèque de chevalets
+## Bibliothèque de chevalets {#bibliothèque-de-chevalets}
 
 la bibliothèque ci-dessous comprend les chevalets standards de _Sharly Chess_ et quelques exemples. N'hésitez pas à contribuer en nous envoyant vos plus beaux chevalets !
 

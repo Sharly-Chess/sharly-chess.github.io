@@ -3,6 +3,7 @@ layout: page
 title: History
 permalink: /history/
 page_id: history
+stable_link: false
 nav_order: 2050
 ---
 
@@ -23,6 +24,6 @@ _Papi-web_ was thus created in September 2013 for the 7th edition of the Domloup
 ![First use of Papi-web in an official tournament in 2013](/assets/images/history/input-2013.jpg)
 {% endfigure %}
 
-## _Sharly Chess_
+## _Sharly Chess_ {#sharly-chess}
 
 In 2025 _Papi-web_ underwent a major overhaul of its code base, and saw the inclusion of many new features thanks to a larger development team.  In its drive to become a fully self-contained arbitration tool, it was time to leave behind it's heritage and take on a new name: _Sharly Chess_.

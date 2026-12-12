@@ -16,7 +16,7 @@ However, _Sharly Chess_ isn’t limited to the arbiter’s computer. Other devic
 * Allow players to check-in or enter their own results
 * Give access to assistant arbiters or staff
 
-## What is a network?
+## What is a network? {#what-is-a-network}
 
 A network is simply a group of devices that can talk to each other.
 
@@ -25,7 +25,7 @@ A network is simply a group of devices that can talk to each other.
 
 Once devices are on the same network, they can “see” each other and exchange information — which is exactly what _Sharly Chess_ needs.
 
-## How to get a network
+## How to get a network {#how-to-get-a-network}
 
 There are several ways to create or join a network:
 
@@ -41,7 +41,7 @@ There are several ways to create or join a network:
 
   Sometimes the venue already has Wi-Fi. You can connect all devices to it, but you must consider who else has access (see [security considerations]({% link docs/network/security.en.md %})).
 
-## The server’s IP address
+## The server’s IP address {#the-servers-ip-address}
 
 The **Networks** tab of the [application window]({% link docs/getting-started/accessing-ui.en.md %}#networks) lists the address of the server on each of the networks detected (Wi-Fi, Ethernet, etc.), with a QR code for each.
 
@@ -52,7 +52,7 @@ The **Networks** tab of the [application window]({% link docs/getting-started/ac
 Any other device on the **same** network can type that address into a browser to connect to _Sharly Chess_.
 The QR code is a shortcut: scanning it opens the address directly on that device.
 
-## What can connected devices do?
+## What can connected devices do? {#what-can-connected-devices-do}
 
 By default, connected devices **cannot see anything**.
 
@@ -64,7 +64,7 @@ Even then, devices will only see content if you also create a _Screen_ that is m
 
 Extra access can be given to staff members through [Staff Accounts]({% link docs/network/staff.en.md %}).
 
-## Troubleshooting
+## Troubleshooting {#troubleshooting}
 
 If you can’t connect to _Sharly Chess_, here are some things to check:
 

@@ -16,7 +16,7 @@ for detail.
 
 ---
 
-## Setting up teams
+## Setting up teams {#setting-up-teams}
 
 The **Teams** tab lists the teams of each tournament, with their check-in, their
 roster, their average rating and their affiliation.
@@ -63,7 +63,7 @@ unchanged; the change is written in the [journal]({% link docs/running-an-event/
 
 ---
 
-## Pairing systems
+## Pairing systems {#pairing-systems}
 
 Five systems pair teams; pick the one that fits your format (see [Team pairing systems]({% link docs/team-tournaments/pairing-systems.en.md %})):
 
@@ -83,7 +83,7 @@ Five systems pair teams; pick the one that fits your format (see [Team pairing s
 
 ---
 
-## Scoring
+## Scoring {#scoring}
 
 Team results aggregate across the boards:
 
@@ -101,7 +101,7 @@ encounter, …). See [Team scoring]({% link docs/team-tournaments/scoring-tie-br
 
 ---
 
-## Documents and screens
+## Documents and screens {#documents-and-screens}
 
 Team events add **team rankings**, **match sheets**, the **round-robin grid**
 (round-robin), and on-screen **team check-in**, **team matches** and **team

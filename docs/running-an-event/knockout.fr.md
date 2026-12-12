@@ -29,7 +29,7 @@ et la variante comme **variante d'appariement**.
 
 ---
 
-## Tirage du tableau
+## Tirage du tableau {#tirage-du-tableau}
 
 - **Têtes de série** — les joueur·euses sont classé·es selon leur **ordre de
   départ** (Elo, puis titre…), les équipes selon leur **numéro d'appariement**.
@@ -54,7 +54,7 @@ et la variante comme **variante d'appariement**.
 
 ---
 
-## Décider un match
+## Décider un match {#décider-un-match}
 
 Une **partie décisive** qualifie son·sa vainqueur·e. Lorsqu'une partie est
 **nulle** (ou qu'un match aller-retour se termine à égalité au cumul, ou qu'un
@@ -89,13 +89,13 @@ départage de qualification pour les deux camps, et lequel a décidé le match.
 
 ---
 
-## Variantes
+## Variantes {#variantes}
 
-### Élimination simple
+### Élimination simple {#élimination-simple}
 
 La coupe classique : une partie par match, une défaite et c'est fini.
 
-### Élimination simple — aller-retour
+### Élimination simple — aller-retour {#élimination-simple--aller-retour}
 
 Chaque match se joue en **deux parties**, couleurs inversées : la meilleure tête
 de série a les Blancs à l'aller et les Noirs au retour. Le match est décidé au
@@ -103,7 +103,7 @@ de série a les Blancs à l'aller et les Noirs au retour. Le match est décidé 
 départages de qualification, comme ci-dessus. Le tournoi compte deux fois plus
 de rondes.
 
-### Double élimination
+### Double élimination {#double-élimination}
 
 Deux tableaux se déroulent en parallèle :
 
@@ -120,14 +120,14 @@ est jouée. Cette ronde supplémentaire est réservée dans le calendrier (pour
 pouvoir lui donner une date et une heure) mais est sautée, et le tournoi se
 termine plus tôt, lorsqu'aucune belle n'est nécessaire.
 
-### Double élimination — aller-retour
+### Double élimination — aller-retour {#double-élimination--aller-retour}
 
 La double élimination avec chaque match joué en deux parties, couleurs
 inversées.
 
 ---
 
-## Réglages
+## Réglages {#réglages}
 
 Les réglages d'appariement dépendent de la variante :
 
@@ -138,7 +138,7 @@ Les réglages d'appariement dépendent de la variante :
 | **Attribution des couleurs** | Variantes en une partie | Comment les couleurs de chaque match sont décidées (voir ci-dessous). En aller-retour, les couleurs sont imposées. |
 | **Grouper par** | Toutes | Répartir le tableau par groupe, de sorte que chaque groupe se joue d'abord en interne (voir ci-dessous). |
 
-### Attribution des couleurs
+### Attribution des couleurs {#attribution-des-couleurs}
 
 - **Alterner les couleurs** (par défaut) — chaque participant·e prend la couleur
   opposée à celle de son tour précédent ; lorsque deux participant·es qui
@@ -151,7 +151,7 @@ Les réglages d'appariement dépendent de la variante :
 Dans un match par équipes, la couleur est celle du **premier échiquier** (les
 autres échiquiers alternent comme d'habitude).
 
-### Grouper par
+### Grouper par {#grouper-par}
 
 Le tirage par groupe — par **club** ou **fédération** pour les individuel·les,
 par **affiliation** ou **fédération** pour les équipes (les plug-ins peuvent
@@ -172,7 +172,7 @@ groupes de même taille — idéalement 2, 4, 8 ou 16 participant·es chacun.
 
 ---
 
-## Pendant le tournoi
+## Pendant le tournoi {#pendant-le-tournoi}
 
 - La colonne de gauche de l'écran d'appariement liste qui est **en lice**, par
   tableau (supérieur et inférieur en double élimination), et replie les
@@ -193,7 +193,7 @@ groupes de même taille — idéalement 2, 4, 8 ou 16 participant·es chacun.
 
 ---
 
-## Documents
+## Documents {#documents}
 
 Le document **Tableau de la coupe**, proposé pour les tournois en coupe dans la
 fenêtre [Documents]({% link docs/documents/index.fr.md %}), imprime le **tableau**
@@ -203,7 +203,7 @@ l'heure de chaque ronde lorsqu'elles ont été définies.
 
 ---
 
-## Coupe par équipes
+## Coupe par équipes {#coupe-par-équipes}
 
 Une coupe par équipes fonctionne de la même façon, avec des **équipes** à la
 place des joueur·euses : chaque match est un match par équipes, joué sur les

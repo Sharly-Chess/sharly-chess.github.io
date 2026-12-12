@@ -8,7 +8,7 @@ nav_order: 360
 
 # Championships
 
-## Overview
+## Overview {#overview}
 
 A **Championship** is an aggregated ranking built from tournaments that belong to
 several **independent events** — a season-long circuit, a grand prix, a schools
@@ -23,7 +23,7 @@ championship only team tournaments).
 
 ---
 
-## The four tabs
+## The four tabs {#the-four-tabs}
 
 A championship is organised into four tabs:
 
@@ -37,7 +37,7 @@ A championship is organised into four tabs:
 
 ---
 
-## Sources
+## Sources {#sources}
 
 A **source** is one tournament, identified by its event and its tournament within
 that event. Add sources on the **Sources** tab with **Add a tournament**: pick an
@@ -62,7 +62,7 @@ event and tournament are never deleted by removing a source from a championship.
 
 ---
 
-## Competitors
+## Competitors {#competitors}
 
 On the **Players** or **Teams** tab, _Sharly Chess_ **reconciles** the competitors
 across all sources: the same player or team appearing in several tournaments is
@@ -77,7 +77,7 @@ correct it by hand:
 
 ---
 
-## Rankings and categories
+## Rankings and categories {#rankings-and-categories}
 
 The **General ranking** includes every competitor and is always available. On top
 of it you can create **categories**: filtered rankings that show only the
@@ -106,7 +106,7 @@ match points, or game points.
 <i class="bi-pencil"></i> button next to its name), leaves out of the rankings the
 competitors who have played in fewer stages. Leave it empty for no minimum.
 
-## Printing
+## Printing {#printing}
 
 **Documents**, in the sidebar of the championship, offers three documents, which
 are printed or exported to PDF or Word as the documents of an event (see

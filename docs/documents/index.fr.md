@@ -30,14 +30,14 @@ Certains documents se modifient dans le navigateur avant d'être imprimés : les
 
 ---
 
-## Liste des joueur·euses
+## Liste des joueur·euses {#liste-des-joueureuses}
 
 Dans les tournois _FIDE_, il est obligatoire d’afficher la liste complète des joueur·euses.
 Ce document inclut le nom, le classement, la catégorie d’âge, le genre, la fédération et le club de chaque joueur·euse.
 
 ---
 
-## Liste de pointage
+## Liste de pointage {#liste-de-pointage}
 
 _Sharly Chess_ propose plusieurs façons de pointer les joueur·euses avant le début du tournoi. L’arbitre·e peut :
 
@@ -53,62 +53,62 @@ Vous pouvez également utiliser une méthode plus traditionnelle avec une liste 
 
 ---
 
-## Appariements
+## Appariements {#appariements}
 
 Une fois le tournoi lancé, vous voudrez probablement afficher les appariements de chaque ronde.
 Cette liste affiche tous les appariements de la ronde sélectionnée, avec les numéros de table et les points des joueur·euses. L’option **Format d’appariement** les présente échiquier par échiquier (**Échiquiers**), ou joueur·euse par joueur·euse (**Joueur·euses**), ce qui aide chacun·e à trouver son échiquier.
 
 ---
 
-## Grille toutes-rondes
+## Grille toutes-rondes {#grille-toutes-rondes}
 
 Utilisée pour les tournois toutes-rondes, cette grille montre chaque joueur·euse face à tou·tes les autres, avec le résultat de chacune de leurs parties. Les tournois par équipes ont une grille des rencontres entre équipes, qui peut être détaillée par joueur·euse.
 
 ---
 
-## Calendrier toutes-rondes
+## Calendrier toutes-rondes {#calendrier-toutes-rondes}
 
 Disponible pour les tournois toutes-rondes, individuels ou par équipes. Construit à partir des tables de Berger, il est disponible avant que les rondes ne soient appariées : une ligne par rencontre, une colonne par ronde, avec une légende qui associe chaque numéro Berger ou lettre d’équipe à son nom.
 
 ---
 
-## Tableau de la coupe
+## Tableau de la coupe {#tableau-de-la-coupe}
 
 Proposé pour les tournois en [système coupe]({% link docs/running-an-event/knockout.fr.md %}), ce document dessine le tableau avec les résultats obtenus jusque-là. Son option **programme** liste les mêmes matchs chronologiquement, ronde par ronde, avec la date et l'heure de chaque ronde lorsqu'elles ont été définies.
 
 ---
 
-## Règles d'accélération
+## Règles d'accélération {#règles-daccélération}
 
 Disponible pour les tournois suisses appariés avec un [système accéléré]({% link docs/running-an-event/accelerations.fr.md %}). Il décrit les règles du système, puis la façon dont elles s’appliquent au tournoi : les groupes, les points fictifs accordés à chaque groupe, ronde par ronde, et les joueur·euses avec leur groupe.
 
 ---
 
-## Résultats
+## Résultats {#résultats}
 
 Cette liste est identique à celle des appariements, mais inclut les résultats des parties.
 
 ---
 
-## Classement
+## Classement {#classement}
 
 Affiche le classement actuel du tournoi, avec les points et les départages des joueur·euses.
 
 ---
 
-## Classement individuel par équipe
+## Classement individuel par équipe {#classement-individuel-par-équipe}
 
 _Évènements individuels uniquement._ Classe des équipes formées à partir des joueur·euses du tournoi, par **Clubs** ou par **Fédérations** (**Type d'équipes**). Les options fixent le **Nombre de joueur·euses par équipe**, le **Nombre de F/H par équipe** (femmes et hommes), le nombre maximum d’équipes par club ou par fédération, et s’il faut **Inclure les équipes incomplètes**.
 
 ---
 
-## Table de résultats croisés
+## Table de résultats croisés {#table-de-résultats-croisés}
 
 Offre une vue détaillée du classement, avec les résultats de chaque ronde pour chaque joueur·euse.
 
 ---
 
-## Indicateur de performance pour la ronde
+## Indicateur de performance pour la ronde {#indicateur-de-performance-pour-la-ronde}
 
 Ce document classe les joueur·euses en fonction de leur performance lors d’une **ronde spécifique** (_et non sur l’ensemble du tournoi_).
 
@@ -123,32 +123,32 @@ Ce système peut être utile pour récompenser les meilleures performances par r
 
 ---
 
-## Liste des prix
+## Liste des prix {#liste-des-prix}
 
 Affiche la liste des prix définis pour le tournoi.
 Selon le règlement _FIDE_, cette liste doit être affichée au plus tard à mi-parcours du tournoi.
 
 ---
 
-## Attribution des prix
+## Attribution des prix {#attribution-des-prix}
 
 Une fois le tournoi terminé, vous pouvez générer la liste des gagnant·es pour chaque prix, selon le classement final.
 
 ---
 
-## Reçus financiers des prix
+## Reçus financiers des prix {#reçus-financiers-des-prix}
 
 _Évènements individuels uniquement._ Un reçu par prix gagné, avec le mode de paiement (espèces, chèque ou virement) et un cadre de signature pour le ou la gagnant·e ou son mandataire. Seuls les prix monétaires sont inclus, sauf si **Inclure les prix non monétaires** est coché.
 
 ---
 
-## Statistiques
+## Statistiques {#statistiques}
 
 Les statistiques de participation des tournois sélectionnés : le nombre de joueur·euses par tournoi, les titré·es, les types de classement, les catégories d’âge, les genres, les fédérations et les clubs, et les tranches de classement avec le classement moyen. L’option **Seuil pour les clubs** masque les clubs ayant moins de joueur·euses.
 
 ---
 
-## Normes de titre
+## Normes de titre {#normes-de-titre}
 
 Disponibles pour les tournois en cadence standard comptant des titré·es permettant des normes (voir [Normes de titre _FIDE_]({% link docs/features.fr.md %}#normes-de-titre-fide)) :
 
@@ -158,7 +158,7 @@ Disponibles pour les tournois en cadence standard comptant des titré·es permet
 
 ---
 
-## Attestation de performance Elo
+## Attestation de performance Elo {#attestation-de-performance-elo}
 
 Disponible pour les tournois comptant des joueur·euses classé·es _FIDE_. L’attestation indique le classement _FIDE_ intermédiaire le plus élevé atteint pendant le tournoi par le·la **Joueur·euse** choisi·e, quel que soit l’usage qu’il·elle veut en faire. Elle s’arrête à la première ronde terminée après laquelle le classement intermédiaire est au plus haut, et liste les parties jouées jusque-là avec le classement de l’adversaire, le résultat, le score attendu et la différence, suivis du calcul de la variation de classement.
 
@@ -166,19 +166,19 @@ L’attestation est signée par l’arbitre principal·e du tournoi, sauf si un�
 
 ---
 
-## QR Code
+## QR Code {#qr-code}
 
 Un QR code à imprimer et à afficher : une fois connectés au **Réseau** choisi, les appareils le scannent pour ouvrir le serveur _Sharly Chess_. Les [plug-ins]({% link docs/plugins/index.fr.md %}) ajoutent d’autres cibles, comme le tournoi sur [_Chess-Results_]({% link docs/plugins/chess-results.fr.md %}) ou l’évènement sur [_Sharly-Chess.com_]({% link docs/events/index.fr.md %}).
 
 ---
 
-## Documents par équipes
+## Documents par équipes {#documents-par-équipes}
 
 Les évènements par équipes ont leurs propres documents : feuilles de match, appariements des équipes, classements par équipes, grilles toutes-rondes par équipes, et tables Molter et Scheveningen. Voir [Documents & écrans par équipes]({% link docs/team-tournaments/documents-and-screens.fr.md %}).
 
 ---
 
-## Chevalets et diplômes
+## Chevalets et diplômes {#chevalets-et-diplômes}
 
 Le document **Chevalets et diplômes** imprime :
 
@@ -195,7 +195,7 @@ Les chevalets et les diplômes sont construits à partir de **modèles**, que vo
 
 ---
 
-## Documents des plug-ins
+## Documents des plug-ins {#documents-des-plug-ins}
 
 Les [plug-ins]({% link docs/plugins/index.fr.md %}) ajoutent leurs propres documents, par exemple :
 

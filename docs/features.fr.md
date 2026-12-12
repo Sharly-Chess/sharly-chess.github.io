@@ -10,7 +10,7 @@ nav_order: 150
 
 Cette page présente les fonctionnalités de _Sharly Chess_, suite complète de gestion de compétitions d'échecs.
 
-## Événements et tournois
+## Événements et tournois {#événements-et-tournois}
 
 - **Plusieurs tournois par événement** — regroupez les tournois comme vous le souhaitez (par exemple par tranches de classement) au sein d'un même événement. Voir [Créer un événement]({% link docs/running-an-event/creating-an-event.fr.md %}).
 - **Événements individuels ou par équipes** — chaque événement est de l'un ou l'autre type, choisi à la création.
@@ -27,7 +27,7 @@ Cette page présente les fonctionnalités de _Sharly Chess_, suite complète de 
 - **Statistiques** — décomptes par genre, fédération, club, catégorie et type de classement, ainsi que les classements min / max / moyen.
 - **Arbitres** — arbitre principal·e, adjoint·e et liste agrégée des arbitres.
 
-## Appariements
+## Appariements {#appariements}
 
 - **Suisse conforme _FIDE_** — appariements par le système hollandais via le moteur _BbpPairings_, avec un vérificateur de cohérence intégré.
 - **Toutes-Rondes et double Toutes-Rondes** — matchs simples ou aller-retour avec couleurs inversées, avec la règle de participation _FIDE_ 6.6.
@@ -39,19 +39,19 @@ Cette page présente les fonctionnalités de _Sharly Chess_, suite complète de 
 - **Appariements interdits** — empêchez la rencontre de joueur·euses du même club, de la même fédération ou de la même équipe ; règles strictes, ou règles souples qui se relâchent depuis le bas du classement tout en protégeant les premiers échiquiers.
 - **Mode sécurité** — les actions sont classées sûres, non sûres ou incompatibles _FIDE_, et conditionnées selon l'état de chaque ronde, pour éviter d'endommager par accident une ronde déjà appariée.
 
-## Départages
+## Départages {#départages}
 
 Tous les départages _FIDE_ sont pris en charge, aussi bien pour les tournois individuels que par équipes — Buchholz et ses variantes, Sonneborn-Berger, Koya, confrontation directe, performances, et bien d'autres. Les modes d'écrêtage (aucun, Cut-1, Cut-2, Median-1, Median-2) et des ensembles recommandés prédéfinis (_Sharly Chess_ et _FIDE_) sont disponibles, et vous pouvez composer vos propres ensembles.
 
 Voir [Les départages par équipes]({% link docs/running-an-event/tie-breaks.fr.md %}#team-tie-breaks) pour les spécificités par équipes.
 
-## Championnats et Grand Prix
+## Championnats et Grand Prix {#championnats-et-grand-prix}
 
 Agrégez les classements de plusieurs tournois ou événements en un classement général, pour les championnats individuels comme par équipes. De nombreuses règles de score sont disponibles — points totaux, points pondérés, points selon le classement, points de classement avec bonus, points ou rang moyen, décompte des places ou des victoires, basé sur les départages, et manuel. Les joueur·euses sont mis·es en correspondance automatiquement entre les tournois sources.
 
 Voir [Championnats]({% link docs/championship/index.fr.md %}) et [Score et départages des championnats]({% link docs/championship/scoring-tie-breaks.fr.md %}).
 
-## Prix
+## Prix {#prix}
 
 Un module complet de gestion des prix :
 
@@ -61,11 +61,11 @@ Un module complet de gestion des prix :
 
 Voir [Liste des prix]({% link docs/running-an-event/prize-list.fr.md %}).
 
-## Normes de titre _FIDE_
+## Normes de titre _FIDE_ {#normes-de-titre-fide}
 
 Détection et calcul automatiques des normes de GM, MI, GMF et MIF selon l'ensemble complet des règles _FIDE_ 1.4 — nombre minimum de parties, diversité des fédérations, part de titré·es, score minimum, planchers de classement et marges de performance. Inclut une piste d'audit par ronde pour le rapport IT1, un chercheur de sous-ensembles pour les parties pouvant être retirées, et un simulateur montrant les résultats encore nécessaires pour viser une norme.
 
-## Joueur·euses et équipes
+## Joueur·euses et équipes {#joueureuses-et-équipes}
 
 - **Fiches joueur·euse** — nom, date de naissance, sexe, coordonnées, fédération, club, identifiant _FIDE_ et numéro de table fixe, ainsi que les sommes dues et payées.
 - **Double système de titres** — titres open (GM/MI/MF/CM) et titres féminins (GMF/MIF/MFF/CMF), affichés ensemble le cas échéant.
@@ -74,7 +74,7 @@ Détection et calcul automatiques des normes de GM, MI, GMF et MIF selon l'ensem
 - **Gestion des joueur·euses** — tableau triable et filtrable avec recherche _FIDE_ (affinée par fédération, genre, catégorie d'âge et club) et import avec comparaison. Voir [Gérer les joueur·euses]({% link docs/running-an-event/managing-players.fr.md %}).
 - **Gestion des équipes** — compositions avec plafonds d'effectif et réordonnancement, capitaines joueur·euses ou non, groupes d'équipes, alignements par ronde, numérotation stable des échiquiers, byes d'équipe, et score au point de match configurable (par exemple Olympiade 2/1/0). Voir [Événements par équipes]({% link docs/team-tournaments/index.fr.md %}) et [Dérouler les rondes par équipes]({% link docs/team-tournaments/running-team-rounds.fr.md %}).
 
-## Écrans et affichage public
+## Écrans et affichage public {#écrans-et-affichage-public}
 
 _Sharly Chess_ intègre un serveur web offrant un ensemble complet d'écrans pour l'affichage public et la saisie des résultats.
 
@@ -87,19 +87,19 @@ _Sharly Chess_ intègre un serveur web offrant un ensemble complet d'écrans pou
 - **Comptes à rebours** — minuteurs publics avec couleurs et délais configurables. Voir [Chronomètres]({% link docs/screens/timers.fr.md %}).
 - **Chess 960** — affichage des positions de départ aux joueur·euses.
 
-## Documents et impression
+## Documents et impression {#documents-et-impression}
 
 Une vaste bibliothèque de documents imprimables : listes de joueur·euses et de pointage, appariements, calendriers de Toutes-Rondes, tableaux de coupe, tables Molter et Scheveningen, feuilles de partie, résultats, classements individuels et par équipes, grilles américaines, grilles toutes-rondes, listes de prix et reçus, statistiques, rapports de normes, QR codes et cartons de table. Voir [Documents]({% link docs/documents/index.fr.md %}) pour la liste complète.
 
 Les [chevalets de table]({% link docs/documents/place-cards.fr.md %}) — chevalets des joueur·euses, des échiquiers, des appariements et des équipes — sont construits à partir de modèles personnalisables, conçus dans l'éditeur visuel intégré, avec repères de coupe optionnels.
 
-## Import, export et sources de données
+## Import, export et sources de données {#import-export-et-sources-de-données}
 
 - **Import** — prise en charge complète du TRF26 ; import direct des événements et des joueur·euses depuis notre [plateforme d'inscription aux tournois](https://sharly-chess.com) ; CSV ; et formats spécifiques aux fédérations via des plugins.
 - **Export** — TRF26 (rapport de classement _FIDE_) et PGN ; export des joueur·euses en CSV, ODS, XLSX et vCard.
 - **Sources de données** — recherchez les joueur·euses dans la base _FIDE_ locale, dans les listes de classement de quinze fédérations nationales converties sur votre machine et, via des plug-ins, dans des sources en ligne (par exemple le site de la _FFE_). Voir [Sources de données]({% link docs/player-databases/index.fr.md %}).
 
-## Réseau et contrôle d'accès
+## Réseau et contrôle d'accès {#réseau-et-contrôle-daccès}
 
 _Sharly Chess_ peut être accessible par d'autres arbitres sur le réseau local, avec un contrôle fin de qui peut faire quoi.
 
@@ -107,7 +107,7 @@ _Sharly Chess_ peut être accessible par d'autres arbitres sur le réseau local,
 - **Comptes du staff** — déléguez les tâches d'organisation et d'arbitrage. Voir [Comptes du staff]({% link docs/network/staff.fr.md %}).
 - **Sécurité** — comptes protégés par mot de passe et accès par session. Voir [Sécurité]({% link docs/network/security.fr.md %}).
 
-## Interface web
+## Interface web {#interface-web}
 
 Un seul serveur s'adresse à trois publics à la fois :
 
@@ -117,7 +117,7 @@ Un seul serveur s'adresse à trois publics à la fois :
 
 Voir [Accéder à l'interface]({% link docs/getting-started/accessing-ui.fr.md %}).
 
-## Plugins et intégrations
+## Plugins et intégrations {#plugins-et-intégrations}
 
 _Sharly Chess_ peut être étendu par des plugins pour les fédérations nationales et les besoins spécialisés. Voir [Plugins]({% link docs/plugins/index.fr.md %}).
 
@@ -129,7 +129,7 @@ _Sharly Chess_ peut être étendu par des plugins pour les fédérations nationa
 - **[Parties à handicap]({% link docs/plugins/handicap-games.fr.md %})** — les joueur·euses les plus fort·es disposent de moins de temps, avec des pendules par ronde modifiées par la différence de classement.
 - **Envoi personnalisé** — envoyez les documents générés vers votre propre emplacement FTP.
 
-## Plateforme
+## Plateforme {#plateforme}
 
 - **Multiplateforme** — fonctionne sous Windows, macOS et Linux, avec une interface identique.
 - **Fonctionne hors-ligne** — aucune connexion internet n'est nécessaire pour gérer un tournoi.

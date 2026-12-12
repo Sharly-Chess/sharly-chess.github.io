@@ -19,7 +19,7 @@ Les canaux ne sont pas obligatoires, et beaucoup d'évènements s'en passent. Qu
 
 ---
 
-## Créer un canal
+## Créer un canal {#créer-un-canal}
 
 Dans l'onglet **Affichage → Canaux**, cliquez sur **Créer un canal** et donnez-lui un nom qui vous aidera à reconnaître l'appareil, comme _iPad_, _Vidéoprojecteur_, _Salle_, _Entrée_ ou _Arbitres_. Le nom est vide au départ, et ces exemples s'affichent dans le champ tant que vous n'en avez pas saisi un.
 
@@ -31,7 +31,7 @@ Ce qui est conçu pour un canal porte un badge au nom du canal partout où il es
 
 ---
 
-## Connecter un appareil
+## Connecter un appareil {#connecter-un-appareil}
 
 Pour un vidéoprojecteur ou un écran branché sur cet ordinateur, ouvrez le canal avec son bouton <i class="bi-eye"></i> **Aller au canal**, puis déplacez la fenêtre sur le vidéoprojecteur et affichez-la en plein écran. Aucun réseau n'est nécessaire.
 
@@ -43,7 +43,7 @@ Les joueur·euses et les spectateur·ices trouvent aussi les canaux publics sur 
 
 ---
 
-## Choisir ce qu'affiche un canal
+## Choisir ce qu'affiche un canal {#choisir-ce-quaffiche-un-canal}
 
 Un canal affiche une seule chose à la fois, et ce que vous envoyez détermine son comportement :
 
@@ -62,7 +62,7 @@ Chaque appareil qui suit le canal change en quelques secondes.
 
 ---
 
-## Surveiller les canaux
+## Surveiller les canaux {#surveiller-les-canaux}
 
 L'onglet **Canaux** peut afficher les canaux sous forme de **liste**, de **cartes** ou d'**aperçus** : une miniature en direct de ce que chaque canal affiche, qui vous permet de vérifier tous les appareils de la salle depuis la table d'arbitrage.
 

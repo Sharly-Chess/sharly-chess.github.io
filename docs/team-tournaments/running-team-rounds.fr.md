@@ -51,14 +51,14 @@ un **match** : un ensemble d'échiquiers entre deux équipes (ou, en
 [Molter]({% link docs/team-tournaments/molter-tables.fr.md %}), des échiquiers
 individuels entre équipes). Les couleurs suivent le système.
 
-## Saisie des résultats
+## Saisie des résultats {#saisie-des-résultats}
 
 Saisissez le résultat de chaque **échiquier** ; le résultat du match s'agrège
 automatiquement en points de partie — et en points de match sur les systèmes qui en
 ont. Comme pour un événement individuel, les joueur·euses peuvent saisir leurs
 résultats depuis un écran, l'arbitre confirmant.
 
-## Exempts
+## Exempts {#exempts}
 
 - **Exempt d'appariement (PAB)** — avec un nombre impair d'équipes, le **Suisse par
   équipes** attribue un exempt à une équipe chaque ronde. Son score est configurable

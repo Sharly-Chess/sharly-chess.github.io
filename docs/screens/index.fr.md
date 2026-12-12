@@ -35,7 +35,7 @@ Il y a deux questions à se poser : **quoi afficher**, et **comment l'amener su
 
 {% include display_diagram.html lang="fr" %}
 
-### Quoi afficher
+### Quoi afficher {#quoi-afficher}
 
 Tout commence par un **écran**. Un écran affiche un type d'information — les appariements, les derniers résultats, le classement, le pointage, une grille toutes-rondes ou une image — de l'une de deux façons :
 
@@ -49,7 +49,7 @@ Les écrans peuvent ensuite être regroupés, sans que ce soit obligatoire :
 
 Un écran peut faire partie d'autant d'écrans rotatifs et de menus que vous le souhaitez. Un **chronomètre** peut être ajouté à n'importe quel écran ou écran rotatif.
 
-### Comment l'amener sur un appareil
+### Comment l'amener sur un appareil {#comment-lamener-sur-un-appareil}
 
 Un appareil est soit :
 

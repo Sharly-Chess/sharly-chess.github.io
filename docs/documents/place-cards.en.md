@@ -22,7 +22,7 @@ This page explains how to create and customize your own templates.
 
 ---
 
-## The place card editor
+## The place card editor {#the-place-card-editor}
 
 Place card templates are managed from the **Templates** button next to the template selector, in the place cards section of the [Documents]({% link docs/documents/index.en.md %}) dialog. Templates are shared by all events.
 
@@ -48,7 +48,7 @@ Changes are saved to the template as you go: the next generation of place cards 
 
 ---
 
-## Appreciation certificates
+## Appreciation certificates {#appreciation-certificates}
 
 **Appreciation certificates** print one certificate per player of a prize category. In the Documents dialog, choose **Appreciation Certificates** as the type, then the tournament and a **Prize category** of one of its prize groups:
 
@@ -60,18 +60,18 @@ Besides the player fields, certificate templates offer the fields of the **Prize
 
 A standard certificate template is provided; duplicate it to make your own. Team events have no prizes, so certificates are not offered for them.
 
-## Foldable cards
+## Foldable cards {#foldable-cards}
 
 To print the same content on both halves of the card, so that it can be folded in two, tick **Foldable (mirrored top)** in the Documents dialog.
 
 For different content on each side, make the template **Two-sided (foldable)** in the editor: the editor then shows both faces, and an item dragged onto the other face moves there.
 
-## Exporting place cards
+## Exporting place cards {#exporting-place-cards}
 
 If you want to share your generated place cards (for example, with someone printing them), simply save the produced **HTML file**.
 All resources — including images and fonts — are embedded within a single, self-contained file.
 
-## Place Cards Library
+## Place Cards Library {#place-cards-library}
 
 The library below includes standard _Sharly Chess_ place cards and a few examples. Feel free to contribute by sending us your best cards!
 

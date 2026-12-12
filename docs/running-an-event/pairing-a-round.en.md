@@ -14,7 +14,7 @@ A round goes through three steps on the [Pairings tab]({% link docs/running-an-e
 
 ---
 
-## Before pairing
+## Before pairing {#before-pairing}
 
 Before the round is paired, the left column lists the players **to pair**, with their check-in status, and the players who are absent or have a bye.
 
@@ -30,7 +30,7 @@ The **Pair** button cannot be used, and says why, when:
 
 ---
 
-## Pairing
+## Pairing {#pairing}
 
 Click **Pair**. Its menu offers two choices:
 
@@ -43,7 +43,7 @@ The button keeps the choice you made last, for the whole event.
 
 Depending on the round, one or more windows open before the pairings are generated.
 
-### The ratings reminder
+### The ratings reminder {#the-ratings-reminder}
 
 Before the first round, and before the first round of each [rating period]({% link docs/running-an-event/rating-periods.en.md %}), a window reminds you that the players' ratings may need to be brought up to date. Its **Update** menu opens the ratings update or a data source; **Continue** goes on with the pairing.
 
@@ -51,7 +51,7 @@ Before the first round, and before the first round of each [rating period]({% li
 
 See [Ratings]({% link docs/running-an-event/ratings.en.md %}#checking-the-ratings-against-the-lists).
 
-### The absent players
+### The absent players {#the-absent-players}
 
 When players are marked absent, the **Absent players** window asks what to do with each of them:
 
@@ -65,7 +65,7 @@ When players are marked absent, the **Absent players** window asks what to do wi
 
 When more than half of the players are absent, which usually means that the check-in was not done, the window offers two choices instead: **Mark as "Present" (recommended)**, to pair everyone, or **Do not pair for round N**, to pair only the players present. Each says how many players will be paired.
 
-### The pairing settings
+### The pairing settings {#the-pairing-settings}
 
 Before the first round, when the pairing system has settings, the **Pairing settings** window lets you check them one last time. They cannot be changed once the first round is paired.
 
@@ -76,7 +76,7 @@ Before the first round, when the pairing system has settings, the **Pairing sett
 - For a [round-robin]({% link docs/running-an-event/pairing-systems.en.md %}#round-robin): how the pairing numbers are chosen (they can be drawn at random) and, for a double round-robin, whether the last two rounds of the first cycle are reversed.
 - For a [Keizer]({% link docs/running-an-event/keizer.en.md %}) or [knock-out]({% link docs/running-an-event/knockout.en.md %}) tournament, the settings of the system, described on its page.
 
-### Other warnings
+### Other warnings {#other-warnings}
 
 _Sharly Chess_ stops before pairing, and says why, when:
 
@@ -90,7 +90,7 @@ When an earlier game is [adjourned]({% link docs/running-an-event/entering-resul
 
 ---
 
-## Publishing the Pairings
+## Publishing the Pairings {#publishing-the-pairings}
 
 A round you have just paired is not public yet: the screens keep showing the previous round, and the online services (_Sharly-Chess.com_, _Chess-Results_, the _FFE_ website, custom uploads) do not receive it. You can check the pairings, change them, and print them, before anyone sees them. A banner says so as long as the tournament is shown on a screen or set up for an online service.
 
@@ -111,7 +111,7 @@ In the systems whose pairings are known in advance (Round-Robin, Team Round-Robi
 
 ---
 
-## Pairing all the tournaments at once
+## Pairing all the tournaments at once {#pairing-all-the-tournaments-at-once}
 
 When an event has several tournaments, the **All tournaments** button, at the top right of the tab, pairs or publishes them in one go. Its badge tells how many tournaments are ready.
 
@@ -127,13 +127,13 @@ Tick the tournaments and rounds to handle, then choose **Pair**, **Pair and publ
 
 ---
 
-## Pairing the players left out
+## Pairing the players left out {#pairing-the-players-left-out}
 
 When players are left out of a round that is already paired, such as a player whose bye you cancelled, **Complementary pairings** pairs the players to pair with each other, without changing the boards already paired. To pair a single player by hand, see [Late arrivals]({% link docs/running-an-event/byes-and-late-arrivals.en.md %}#late-arrivals).
 
 ---
 
-## Unpairing a round
+## Unpairing a round {#unpairing-a-round}
 
 **Unpair** deletes all the pairings of the round. It is offered as long as no game of the round has a result.
 

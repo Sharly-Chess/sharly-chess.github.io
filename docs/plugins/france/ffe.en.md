@@ -31,7 +31,7 @@ Enabling the plugin adds a number of a features to _Sharly Chess_:
 - Generating _FFE_ forms needed to manage French tournaments.
 - Rule sets for the French **team** competitions, with their roster rules and the _Loubatière_ pairing sheet.
 
-## Ratings
+## Ratings {#ratings}
 
 With the _FFE_ plugin, the tournaments look for the _FIDE_ ratings first, then the national ones, and the **Rating retrieval** is locked to the _FFE_ sequence of the cadence:
 
@@ -63,11 +63,11 @@ For [team events]({% link docs/team-tournaments/index.en.md %}), the _FFE_ plugi
 
 The league of the players can also be set as the [affiliation of their team]({% link docs/team-tournaments/index.en.md %}#affiliations), with **Set affiliations** › **League** on the **Teams** tab. The rule sets also take game points away for forfeited boards: see [Points set by the rule set]({% link docs/running-an-event/bonus-and-penalty-points.en.md %}#points-set-by-the-rule-set).
 
-### Loubatière pairing sheet
+### Loubatière pairing sheet {#loubatière-pairing-sheet}
 
 When a team tournament uses the **Jean-Claude Loubatière Cup** rule set, the plugin adds the **Loubatière pairing sheet** document — one page per team, laid out as the FFE's _fiche d'appariement_ for the arbiter to fill in.
 
-### Sending team competitions to the _FFE_ website
+### Sending team competitions to the _FFE_ website {#sending-team-competitions-to-the-ffe-website}
 
 Team tournaments are not sent to the _FFE_ website as a _Papi_ file, but through the site's **team module**: _Sharly Chess_ logs in with the group account, registers the tournament's teams, and fills in one **match report** per match and round with the players' licence numbers, the results and the adjusted scores. Reports that no longer match a pairing are removed, the standings are recomputed on the site and each team's place is set to its _Sharly Chess_ rank. The reports are saved as visible.
 
@@ -88,11 +88,11 @@ Every player must have an _FFE_ licence number and every team must have players:
 {: .note }
 > :information_source: On [Molter]({% link docs/team-tournaments/molter-tables.en.md %}) rounds, the site expects one report per pair of teams: _Sharly Chess_ splits each round accordingly, spreads a team's forfeit penalty over its reports so that none goes below zero, and posts no match points, as the cup ranks Molter phases on game points only.
 
-### Exporting team tournaments to _Papi_
+### Exporting team tournaments to _Papi_ {#exporting-team-tournaments-to-papi}
 
 Team tournaments can also be exported to a _Papi_ file. As the _Papi_ format has no team play, the file describes an **individual Swiss tournament**, where each board is a game of its own and the players are ranked on their game points. The teams, the match points and the bonus / penalty points are left out, and a roster player who was not fielded in a round gets a zero-point bye.
 
-## Tournaments over 30 days
+## Tournaments over 30 days {#tournaments-over-30-days}
 
 This section covers the _FFE_ side of [tournaments over 30 days]({% link docs/running-an-event/rating-periods.en.md %}), split into periods for _FIDE_.
 
@@ -109,7 +109,7 @@ Only the tournament is made visible on the _FFE_ website; the tranches are regis
 
 One thing to plan for: the _FFE_ closes a registration once its tranche has been sent to _FIDE_. Ask the federation to reopen the first one, so that the complete results of the tournament can go on being published there.
 
-## Tournament Display on the _FFE_ Website
+## Tournament Display on the _FFE_ Website {#tournament-display-on-the-ffe-website}
 
 Tournament displays in Sharly Chess and on the _FFE_ website may differ:
 - _Sharly Chess_ saves board numbers during round pairing and subsequent manual pairings, while the _FFE_ website calculates board numbers each time the tournament is displayed; therefore, the board numbers and order may differ.
@@ -118,7 +118,7 @@ Tournament displays in Sharly Chess and on the _FFE_ website may differ:
 
 In all cases, the ranking displayed by _Sharly Chess_ and on the _FFE_ website are exactly the same.
 
-## Frequently Asked Questions
+## Frequently Asked Questions {#frequently-asked-questions}
 
 {% details Why do the player rankings not match between the online and the local _FFE_ databases? %}
 

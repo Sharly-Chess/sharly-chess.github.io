@@ -9,45 +9,45 @@ nav_order: 52
 
 # Installer _Sharly Chess_ sur Linux
 
-## Prérequis
+## Prérequis {#prérequis}
 
 - Un ordinateur Intel/AMD ou ARM avec une distribution Linux (voir les distributions testées ci-dessous).
 
-## Étape 1 : Installer Flatpak
+## Étape 1 : Installer Flatpak {#étape-1-installer-flatpak}
 
 La version Linux de _Sharly Chess_ est distribuée en tant qu'application [Flatpak](https://flatpak.org). Flatpak doit peut-être être installé au préalable :
 
-###  Fedora / Linux Mint / Pop!_OS
+###  Fedora / Linux Mint / Pop!_OS {#fedora--linux-mint--pop_os}
 
 Flatpak est **déjà installé** par défaut. Passez à l'étape 2.
 
-### Ubuntu / Debian
+### Ubuntu / Debian {#ubuntu--debian}
 
 ```bash
 sudo apt update && sudo apt install -y flatpak
 ```
 
-### Arch Linux / Manjaro
+### Arch Linux / Manjaro {#arch-linux--manjaro}
 
 ```bash
 sudo pacman -S flatpak
 ```
 
-### openSUSE
+### openSUSE {#opensuse}
 
 ```bash
 sudo zypper install flatpak
 ```
 
-### Autres distributions
+### Autres distributions {#autres-distributions}
 
 Consultez [flathub.org/setup](https://flathub.org/setup) pour votre distribution.
 
-## Étape 2 : Intégration graphique (optionnel)
+## Étape 2 : Intégration graphique (optionnel) {#étape-2-intégration-graphique-optionnel}
 
 Pour installer des applications depuis le centre de logiciels et ouvrir les fichiers `.flatpakrepo` par double-clic :
 
-### GNOME (Ubuntu, Fedora Workstation)
+### GNOME (Ubuntu, Fedora Workstation) {#gnome-ubuntu-fedora-workstation}
 
 ```bash
 sudo apt install gnome-software-plugin-flatpak    # Ubuntu/Debian
@@ -56,7 +56,7 @@ sudo dnf install gnome-software                   # Fedora (déjà inclus)
 
 > Sur Ubuntu, cela ajoute « Logiciels » (icône bleue/blanche), distinct de « Ubuntu Software » (Snap Store).
 
-### KDE Plasma (Kubuntu, KDE Neon)
+### KDE Plasma (Kubuntu, KDE Neon) {#kde-plasma-kubuntu-kde-neon}
 
 ```bash
 sudo apt install plasma-discover-backend-flatpak   # Ubuntu/Debian
@@ -65,7 +65,7 @@ sudo dnf install discover                          # Fedora (déjà inclus)
 
 ---
 
-## Étape 3 : Activer Flathub
+## Étape 3 : Activer Flathub {#étape-3-activer-flathub}
 
 Flathub n'est **pas configuré par défaut** sur la plupart des distributions. Il doit être ajouté manuellement. _Sharly Chess_ en a besoin pour télécharger ses dépendances (environnement GNOME).
 
@@ -85,7 +85,7 @@ flatpak remotes --user
 
 ---
 
-## Étape 4 : Redémarrer (obligatoire)
+## Étape 4 : Redémarrer (obligatoire) {#étape-4-redémarrer-obligatoire}
 
 Si vous venez d'installer Flatpak pour la **première fois**, vous **devez redémarrer** votre ordinateur. Sans cela :
 
@@ -95,7 +95,7 @@ Si vous venez d'installer Flatpak pour la **première fois**, vous **devez redé
 
 ---
 
-## Étape 5 : Installer _Sharly Chess_
+## Étape 5 : Installer _Sharly Chess_ {#étape-5-installer-sharly-chess}
 
 ```bash
 flatpak remote-add --user --if-not-exists sharly-chess \
@@ -106,7 +106,7 @@ flatpak install --user sharly-chess com.sharlychess.SharlyChess
 
 ---
 
-## Lancer _Sharly Chess_
+## Lancer _Sharly Chess_ {#lancer-sharly-chess}
 
 Vous trouverez _Sharly Chess_ dans le menu de démarrage. Vous pouvez également le lancer depuis le terminal :
 
@@ -118,7 +118,7 @@ Au premier lancement, _Sharly Chess_ ouvre sa fenêtre et vous demande de confir
 
 ---
 
-## Mises à jour
+## Mises à jour {#mises-à-jour}
 
 _Sharly Chess_ se met à jour automatiquement en même temps que vos autres applications Flatpak. Pour forcer une mise à jour :
 
@@ -128,7 +128,7 @@ flatpak update --user
 
 ---
 
-## Revenir à une version précédente
+## Revenir à une version précédente {#revenir-à-une-version-précédente}
 
 ### 1. Lister les versions disponibles
 
@@ -158,7 +158,7 @@ flatpak pin --user --remove com.sharlychess.SharlyChess
 
 ---
 
-## Stockage des données
+## Stockage des données {#stockage-des-données}
 
 Les données de l'application sont conservées dans le bac à sable de l'application, avec un dossier par version :
 
@@ -179,7 +179,7 @@ Comme sous Windows et macOS, les évènements de la version précédente sont co
 
 ---
 
-## Désinstallation complète
+## Désinstallation complète {#désinstallation-complète}
 
 ```bash
 # Supprimer l'application (conserver les données)

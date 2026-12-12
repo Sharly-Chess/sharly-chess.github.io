@@ -11,7 +11,7 @@ nav_order: 100
 
 _Sharly-Chess.com_ offers on online platform for managing tournaments registrations and displaying their results.  If you're wondering why you might want to use _Sharly-Chess.com_, you should read this page...
 
-## Massive time savings for the arbiter
+## Massive time savings for the arbiter {#massive-time-savings-for-the-arbiter}
 
 *“What does this change in practice?”*
 
@@ -30,7 +30,7 @@ Depending on the country, players can register by searching for themselves in a 
 
 Overall, the time saved is significant. It often represents several hours.
 
-## Always up-to-date list of registered players
+## Always up-to-date list of registered players {#always-up-to-date-list-of-registered-players}
 
 - each registration appears immediately on the website. Experience shows that players are much more likely to register quickly when they see that others are already registered
 - changes are reflected in real time
@@ -38,7 +38,7 @@ Overall, the time saved is significant. It often represents several hours.
 
 A constantly up-to-date list makes organisation much easier.
 
-## Online check-in
+## Online check-in {#online-check-in}
 
 *“No more queue at the desk.”*
 
@@ -49,7 +49,7 @@ A constantly up-to-date list makes organisation much easier.
 
 The arbiter only deals with the players who did not check in. An internet connection is needed at the venue: see [Online check-in]({% link docs/events/check-in.en.md %}).
 
-## Improved player experience
+## Improved player experience {#improved-player-experience}
 
 Players benefit from a simple and modern interface:
 
@@ -59,7 +59,7 @@ Players benefit from a simple and modern interface:
 
 This improves the overall perception of the tournament.
 
-## Easier teamwork
+## Easier teamwork {#easier-teamwork}
 
 - shared access between organisers
 - centralised messaging accessible to the team
@@ -67,7 +67,7 @@ This improves the overall perception of the tournament.
 
 The organisation no longer depends on a single person or a single inbox.
 
-## Integrated arbiter access
+## Integrated arbiter access {#integrated-arbiter-access}
 
 The arbiter can be added directly to the event:
 
@@ -77,7 +77,7 @@ The arbiter can be added directly to the event:
 
 This greatly improves coordination between organisers and the arbiter, without having to send files back and forth.
 
-## Clear and high-quality display of results and pairings
+## Clear and high-quality display of results and pairings {#clear-and-high-quality-display-of-results-and-pairings}
 
 Perfect synchronisation between the arbitration software and the information displayed on _Sharly-Chess.com_:
 
@@ -94,7 +94,7 @@ This avoids last-minute reorganisation and saves valuable time.
 
 These details make a real difference on the day of the event.
 
-## A model that sustains the project
+## A model that sustains the project {#a-model-that-sustains-the-project}
 
 The registration credits bought by the users of the platform allows us to:
 

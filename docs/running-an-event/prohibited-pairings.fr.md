@@ -16,7 +16,7 @@ d'une même fédération, d'une même affiliation, ou de tout groupe que vous
 constituez vous-même. Elles sont une option des systèmes **suisses**,
 individuels et par équipes.
 
-## Configuration
+## Configuration {#configuration}
 
 Cliquez sur **Protections** dans l'écran des appariements. Le badge du bouton
 indique le nombre de groupes appliqués à la ronde.
@@ -38,7 +38,7 @@ Une fois une ronde appariée, les groupes utilisés pour apparier la ronde sont
 figés : la fenêtre affiche les groupes utilisés pour cette ronde, et un 
 changement de réglage ne concerne que les rondes restant à apparier.
 
-## Contraintes
+## Contraintes {#contraintes}
 
 Une contrainte **stricte** est toujours respectée. Si la ronde ne peut pas être
 appariée sans l'enfreindre, _Sharly Chess_ refuse d'apparier la ronde et vous
@@ -54,14 +54,14 @@ contraintes souples diffèrent par ce qui cède lorsqu'elle ne peut pas l'être�
 
 Les groupes d'une ronde peuvent mêler les trois contraintes.
 
-## Souple : relâchée depuis le bas du classement
+## Souple : relâchée depuis le bas du classement {#souple-relâchée-depuis-le-bas-du-classement}
 
 Lorsque l'appariement est impossible avec toutes ces contraintes, certaines sont
 levées, juste ce qu'il faut pour que la ronde puisse être appariée, selon un
 principe simple : **une rencontre inévitable revient aux moins bien classé·es,
 jamais aux premier·ères du classement.**
 
-### Comment les contraintes sont levées
+### Comment les contraintes sont levées {#comment-les-contraintes-sont-levées}
 
 Avant chaque ronde, _Sharly Chess_ consulte le **classement à l'entrée de la
 ronde**, départages compris. À la première ronde, personne n'ayant encore joué,
@@ -94,7 +94,7 @@ résultat, et inversement.
 Une fois la ronde appariée, la fenêtre **Protections** liste les joueur·euses
 (ou équipes) **libéré·es de leurs contraintes souples** pour cette ronde.
 
-### Effet sur l'appariement
+### Effet sur l'appariement {#effet-sur-lappariement}
 
 Les contraintes maintenues sont transmises au moteur d'appariement comme des
 interdictions strictes, avant qu'il n'applique les critères habituels du système
@@ -107,7 +107,7 @@ Le moteur applique ensuite les critères _FIDE_ sans modification parmi les
 appariements encore possibles : écarts de points, couleurs, et départage habituel
 entre appariements équivalents.
 
-### Un exemple détaillé
+### Un exemple détaillé {#un-exemple-détaillé}
 
 Un système suisse par équipes en trois rondes réunit dix équipes. Six d'entre
 elles, **A1** à **A6**, viennent du même club A ; deux, **B1** et **B2**, du club
@@ -153,7 +153,7 @@ trois équipes protégées du club A et une seule équipe extérieure, si bien
 qu'une seule d'entre elles peut jouer B1. Les deux autres rencontrent des équipes
 du groupe de points inférieur : on obtient B1–A3, B2–A1 et C–A2.
 
-## Souple : évitée autant que les règles d'appariement le permettent
+## Souple : évitée autant que les règles d'appariement le permettent {#souple-évitée-autant-que-les-règles-dappariement-le-permettent}
 
 Cette contrainte est le **critère de plus faible priorité** du moteur
 d'appariement. Le moteur applique d'abord tous les critères _FIDE_ : groupes de

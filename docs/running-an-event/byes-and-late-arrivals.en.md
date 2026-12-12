@@ -14,7 +14,7 @@ Not every player plays every round: some ask for a bye, some do not turn up, som
 
 ---
 
-## The kinds of bye
+## The kinds of bye {#the-kinds-of-bye}
 
 | Bye | Points | When |
 |---|---|---|
@@ -25,7 +25,7 @@ Not every player plays every round: some ask for a bye, some do not turn up, som
 
 ---
 
-## Players who are not on a board
+## Players who are not on a board {#players-who-are-not-on-a-board}
 
 Before the round is paired, and as long as some players are not on a board, the left column of the tab lists the players **to pair**, the **absent** players, and the players with a **bye**. Click a player to open their window:
 
@@ -45,7 +45,7 @@ The _FIDE_ regulations allow one half-point bye per player and tournament: givin
 
 ---
 
-## Late arrivals
+## Late arrivals {#late-arrivals}
 
 A player who arrives after the round was paired can still play, if there is an opponent for them:
 
@@ -57,7 +57,7 @@ A player who arrives after the round was paired can still play, if there is an o
 
 If several players are left to pair, **Complementary pairings** pairs them with each other (see [Pairing the players left out]({% link docs/running-an-event/pairing-a-round.en.md %}#pairing-the-players-left-out)).
 
-### In FIDE mode
+### In FIDE mode {#in-fide-mode}
 
 In [FIDE mode]({% link docs/running-an-event/fide-mode.en.md %}#manual-pairing), the first change to the pairings of the round starts a **manual pairing** of the round, after a warning:
 
@@ -75,7 +75,7 @@ The pairings are then checked against those of the pairing engine. When they dif
 
 ---
 
-## The player's record
+## The player's record {#the-players-record}
 
 Click a player's name, on a board or in the left column, to open their **tournament record**.
 
@@ -95,7 +95,7 @@ The <i class=\"bi-plus-slash-minus\"></i> button of a round gives the player bon
 
 ---
 
-## Players who leave the tournament
+## Players who leave the tournament {#players-who-leave-the-tournament}
 
 A player who leaves for good can be withdrawn:
 

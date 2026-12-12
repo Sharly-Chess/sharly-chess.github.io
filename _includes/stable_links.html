@@ -1,7 +1,8 @@
 {%- comment -%}
 The link icon of a heading gives a link that keeps working when the pages move:
 the help name (/h/<name>/) that leads to this section, when there is one, or
-else the address of the page and the section. Clicking the icon copies the link.
+else the stable address of the page (/p/<page_id>/, see _plugins/page_links.rb)
+and the section. Clicking the icon copies the link.
 
 The help names are found from their help_url: it is the English address of a
 page, which is the permalink of an English page, and one of the addresses a
@@ -43,7 +44,7 @@ French page redirects from (polyglot adds them).
     {%- endfor -%}
   {%- endfor -%}
 {%- endcapture -%}
-<script type="application/json" id="stable-links">{"page":{{ stable_site | append: page.url | jsonify }},"copied":{{ site.data.stable_links.copied[site.active_lang] | jsonify }},"help":{ {{ stable_entries | strip }}"-":null}}</script>
+<script type="application/json" id="stable-links">{"page":{% if page.page_id and page.stable_link %}{{ stable_site | append: "/p/" | append: page.page_id | append: "/" | jsonify }}{% else %}{{ stable_site | append: page.url | jsonify }}{% endif %},"copied":{{ site.data.stable_links.copied[site.active_lang] | jsonify }},"help":{ {{ stable_entries | strip }}"-":null}}</script>
 <script>
 (function () {
   var data = JSON.parse(document.getElementById('stable-links').textContent);
@@ -78,8 +79,9 @@ French page redirects from (polyglot adds them).
   document.querySelectorAll('main a.anchor-heading').forEach(function (anchor) {
     var id = anchor.getAttribute('href').slice(1);
     var heading = anchor.parentElement;
-    var key = heading && heading.tagName === 'H1' && help[''] ? '' : id;
-    var link = help[key] || data.page + '#' + id;
+    var link = heading && heading.tagName === 'H1'
+      ? help[''] || data.page
+      : help[id] || data.page + '#' + id;
     anchor.setAttribute('href', link);
     anchor.setAttribute('title', link);
     anchor.addEventListener('click', function (event) {
