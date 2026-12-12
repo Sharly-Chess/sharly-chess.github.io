@@ -22,7 +22,7 @@ Chacun apparie des **joueur·euses** entre elles. Les tournois par équipes ont 
 
 ---
 
-## Suisse {#suisse}
+## Suisse {#swiss}
 
 Les joueur·euses sont apparié·es ronde par ronde selon leur classement, de sorte
 que celles et ceux de scores voisins se rencontrent. Il gère n'importe quel
@@ -71,7 +71,7 @@ _Variations :_
 - **Calendrier personnalisé aller-retour** — toutes‑rondes double sur un
   calendrier que vous établissez vous‑même.
 
-### Le calendrier {#le-calendrier}
+### Le calendrier {#the-schedule}
 
 Un tournoi Berger s'apparie avec **Apparier le tournoi**, qui apparie toutes les
 rondes selon les tables de Berger, d'après les numéros de Berger fixés dans les
@@ -189,7 +189,7 @@ responsable du classement avant d'envoyer le tournoi.
 
 ---
 
-## Système coupe {#système-coupe}
+## Système coupe {#knock-out}
 
 Un format de **coupe** : les joueur·euses sont réparti·es dans un **tableau**
 selon leur ordre de départ, le·la perdant·e de chaque match est éliminé·e et
@@ -229,7 +229,7 @@ _Variation :_ Keizer.
 
 ---
 
-## Lequel choisir ? {#lequel-choisir}
+## Lequel choisir ? {#which-one-should-i-use}
 
 - **Plus de joueur·euses que de rondes** → Suisse (ajoutez une [accélération]({% link docs/running-an-event/accelerations.fr.md %}) pour un grand plateau en peu de rondes).
 - **Un petit plateau où chacun·e doit rencontrer tout le monde** → Toutes‑rondes.

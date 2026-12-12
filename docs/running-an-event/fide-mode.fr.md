@@ -19,7 +19,7 @@ Les tournois **suisses par équipes** n'ont pas de mode FIDE, mais conservent le
 
 ---
 
-## Activer ou quitter le mode FIDE {#activer-ou-quitter-le-mode-fide}
+## Activer ou quitter le mode FIDE {#turning-fide-mode-on-or-off}
 
 Le mode FIDE est un interrupteur de la section **Appariements** du [formulaire du tournoi]({% link docs/running-an-event/creating-a-tournament.fr.md %}).
 
@@ -32,7 +32,7 @@ Un tournoi importé depuis un fichier TRF est en mode FIDE.
 
 ---
 
-## Les avertissements {#les-avertissements}
+## Les avertissements {#warnings}
 
 Les avertissements suivent les niveaux définis par la Commission technique de la _FIDE_, et ne peuvent pas être désactivés :
 
@@ -47,7 +47,7 @@ Par exemple, modifier un résultat d'une ronde antérieure à la ronde précéde
 
 ---
 
-## Corriger la ronde précédente {#corriger-la-ronde-précédente}
+## Corriger la ronde précédente {#correcting-the-previous-round}
 
 La ronde en cours a été appariée d'après les résultats de la ronde précédente : chaque modification de la ronde précédente — un résultat, une exemption, une couleur ou un appariement — demande une confirmation, une modification à la fois, et est consignée comme une **correction**. C'est aussi le cas avec les raccourcis clavier.
 
@@ -55,7 +55,7 @@ Les rondes antérieures à la ronde précédente ne peuvent pas être modifiées
 
 ---
 
-## Corriger une partie pour le rapport Elo {#corriger-une-partie-pour-le-rapport-elo}
+## Corriger une partie pour le rapport Elo {#correcting-a-game-for-the-rating-report}
 
 Une erreur découverte après la fin de la ronde suivante est corrigée après le tournoi, pour le rapport Elo uniquement (_FIDE_ C.04.2:4.3) : les appariements et le classement conservent la partie telle qu'elle a été saisie.
 
@@ -70,7 +70,7 @@ Choisir la partie telle qu'elle a été saisie, ou **Supprimer la correction**, 
 
 ---
 
-## Appariement manuel {#appariement-manuel}
+## Appariement manuel {#manual-pairing}
 
 La première modification manuelle des appariements de la ronde en cours ou de la ronde suivante — apparier un·e joueur·euse à la main, désapparier un échiquier, inverser les couleurs ou lancer un appariement complémentaire — ouvre un **appariement manuel** de cette ronde, après confirmation.
 
@@ -87,7 +87,7 @@ Pendant la modification d'une ronde :
 
 ---
 
-## Les paramètres figés {#les-paramètres-figés}
+## Les paramètres figés {#settings-that-are-fixed}
 
 Une fois le tournoi commencé, en mode FIDE :
 
@@ -100,7 +100,7 @@ Fixer un **nombre maximum de demi-points joker** supérieur à un — le règlem
 
 ---
 
-## Importer un fichier TRF {#importer-un-fichier-trf}
+## Importer un fichier TRF {#importing-a-trf-file}
 
 Après l'import d'un fichier TRF, _Sharly Chess_ apparie à nouveau chaque ronde importée, d'après les rondes précédentes, et compare le résultat aux appariements importés. Les rondes qui diffèrent sont listées et consignées. Quand le fichier a dû être complété pour être importé (anciens formats TRF), la liste de ce qui a été ajouté est aussi affichée, car une hypothèse erronée peut expliquer qu'une ronde diffère.
 

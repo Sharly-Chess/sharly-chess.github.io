@@ -25,7 +25,7 @@ les ordonner.
 
 ---
 
-## Meilleures étapes {#meilleures-étapes}
+## Meilleures étapes {#best-stages}
 
 La plupart des règles peuvent être limitées aux **N meilleures étapes** d'un
 compétiteur au lieu de toutes (laissez le champ vide pour toutes les compter).
@@ -39,7 +39,7 @@ qu'une règle *classement moyen, meilleures 5* retient les cinq mieux placées.
 
 ---
 
-## Coefficient d'étape {#coefficient-détape}
+## Coefficient d'étape {#stage-coefficient}
 
 Les règles de type valeur (points et valeurs de départage) peuvent être pondérées
 par le [coefficient]({% link docs/championship/index.fr.md %}) de chaque source.
@@ -49,7 +49,7 @@ victoires) ne sont jamais pondérées — une place ou un décompte ne se multip
 
 ---
 
-## Types de règles {#types-de-règles}
+## Types de règles {#rule-types}
 
 **Basées sur le score**
 
@@ -101,7 +101,7 @@ victoires) ne sont jamais pondérées — une place ou un décompte ne se multip
 
 ---
 
-## Affichage des égalités {#affichage-des-égalités}
+## Affichage des égalités {#how-ties-are-shown}
 
 Dans l'onglet **Classements**, chaque règle est une colonne. Une valeur est
 affichée en gras quand cette règle a effectivement départagé le compétiteur des

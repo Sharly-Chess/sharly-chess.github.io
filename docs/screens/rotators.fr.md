@@ -13,7 +13,7 @@ Un **écran rotatif** affiche plusieurs écrans à tour de rôle sur un même ap
 
 ---
 
-## Créer un écran rotatif {#créer-un-écran-rotatif}
+## Créer un écran rotatif {#creating-a-rotator}
 
 L'[assistant de création]({% link docs/screens/setup-assistant.fr.md %}) crée un écran rotatif pour vous quand les grilles de plusieurs toutes-rondes doivent tourner toutes seules.
 
@@ -33,7 +33,7 @@ Quand l'écran rotatif arrive à un **écran sur plusieurs pages**, il affiche c
 
 ---
 
-## Afficher un écran rotatif {#afficher-un-écran-rotatif}
+## Afficher un écran rotatif {#showing-a-rotator}
 
 Un écran rotatif peut être ouvert directement avec son bouton <i class="bi-eye"></i> **voir**, sur cet ordinateur ou sur un appareil du réseau, ou envoyé à un [canal]({% link docs/screens/display-controllers.fr.md %}) avec son bouton <i class="bi-box-arrow-in-right"></i>, pour que chaque appareil qui suit le canal affiche ses écrans à tour de rôle.
 

@@ -8,7 +8,7 @@ nav_order: 360
 
 # Grands Prix
 
-## Vue d'ensemble {#vue-densemble}
+## Vue d'ensemble {#overview}
 
 Un **Grand Prix** est un classement agrégé construit à partir de tournois
 appartenant à plusieurs **événements indépendants** — un circuit sur une saison,
@@ -24,7 +24,7 @@ Grand Prix par équipes que des tournois par équipes).
 
 ---
 
-## Les quatre onglets {#les-quatre-onglets}
+## Les quatre onglets {#the-four-tabs}
 
 Un Grand Prix est organisé en quatre onglets :
 
@@ -67,7 +67,7 @@ d'un Grand Prix ne supprime jamais l'événement ni le tournoi source.
 
 ---
 
-## Compétiteurs {#compétiteurs}
+## Compétiteurs {#competitors}
 
 Dans l'onglet **Joueurs** ou **Équipes**, _Sharly Chess_ **rapproche** les
 compétiteurs de toutes les sources : un même joueur ou une même équipe apparaissant
@@ -84,7 +84,7 @@ identifiant FIDE absent —, vous pouvez le corriger à la main :
 
 ---
 
-## Classements et catégories {#classements-et-catégories}
+## Classements et catégories {#rankings-and-categories}
 
 Le **classement général** inclut tous les compétiteurs et est toujours disponible.
 Par-dessus, vous pouvez créer des **catégories** : des classements filtrés qui
@@ -115,7 +115,7 @@ principal de chaque tournoi source, les points de match, ou les points de partie
 bouton <i class="bi-pencil"></i> à côté de son nom), écarte des classements les
 compétiteurs qui ont joué moins d'étapes. Laissez vide pour aucun minimum.
 
-## Impression {#impression}
+## Impression {#printing}
 
 **Documents**, dans le menu latéral du Grand Prix, propose trois documents, qui
 s'impriment ou s'exportent en PDF ou en Word comme les documents d'un évènement

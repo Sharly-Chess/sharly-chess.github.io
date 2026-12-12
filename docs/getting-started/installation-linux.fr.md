@@ -9,11 +9,11 @@ nav_order: 52
 
 # Installer _Sharly Chess_ sur Linux
 
-## Prérequis {#prérequis}
+## Prérequis {#requirements}
 
 - Un ordinateur Intel/AMD ou ARM avec une distribution Linux (voir les distributions testées ci-dessous).
 
-## Étape 1 : Installer Flatpak {#étape-1-installer-flatpak}
+## Étape 1 : Installer Flatpak {#step-1-install-flatpak}
 
 La version Linux de _Sharly Chess_ est distribuée en tant qu'application [Flatpak](https://flatpak.org). Flatpak doit peut-être être installé au préalable :
 
@@ -39,11 +39,11 @@ sudo pacman -S flatpak
 sudo zypper install flatpak
 ```
 
-### Autres distributions {#autres-distributions}
+### Autres distributions {#other-distributions}
 
 Consultez [flathub.org/setup](https://flathub.org/setup) pour votre distribution.
 
-## Étape 2 : Intégration graphique (optionnel) {#étape-2-intégration-graphique-optionnel}
+## Étape 2 : Intégration graphique (optionnel) {#step-2-graphical-integration-optional}
 
 Pour installer des applications depuis le centre de logiciels et ouvrir les fichiers `.flatpakrepo` par double-clic :
 
@@ -65,7 +65,7 @@ sudo dnf install discover                          # Fedora (déjà inclus)
 
 ---
 
-## Étape 3 : Activer Flathub {#étape-3-activer-flathub}
+## Étape 3 : Activer Flathub {#step-3-enable-flathub}
 
 Flathub n'est **pas configuré par défaut** sur la plupart des distributions. Il doit être ajouté manuellement. _Sharly Chess_ en a besoin pour télécharger ses dépendances (environnement GNOME).
 
@@ -85,7 +85,7 @@ flatpak remotes --user
 
 ---
 
-## Étape 4 : Redémarrer (obligatoire) {#étape-4-redémarrer-obligatoire}
+## Étape 4 : Redémarrer (obligatoire) {#step-4-restart-required}
 
 Si vous venez d'installer Flatpak pour la **première fois**, vous **devez redémarrer** votre ordinateur. Sans cela :
 
@@ -95,7 +95,7 @@ Si vous venez d'installer Flatpak pour la **première fois**, vous **devez redé
 
 ---
 
-## Étape 5 : Installer _Sharly Chess_ {#étape-5-installer-sharly-chess}
+## Étape 5 : Installer _Sharly Chess_ {#step-5-install-sharly-chess}
 
 ```bash
 flatpak remote-add --user --if-not-exists sharly-chess \
@@ -106,7 +106,7 @@ flatpak install --user sharly-chess com.sharlychess.SharlyChess
 
 ---
 
-## Lancer _Sharly Chess_ {#lancer-sharly-chess}
+## Lancer _Sharly Chess_ {#running-sharly-chess}
 
 Vous trouverez _Sharly Chess_ dans le menu de démarrage. Vous pouvez également le lancer depuis le terminal :
 
@@ -118,7 +118,7 @@ Au premier lancement, _Sharly Chess_ ouvre sa fenêtre et vous demande de confir
 
 ---
 
-## Mises à jour {#mises-à-jour}
+## Mises à jour {#updates}
 
 _Sharly Chess_ se met à jour automatiquement en même temps que vos autres applications Flatpak. Pour forcer une mise à jour :
 
@@ -128,7 +128,7 @@ flatpak update --user
 
 ---
 
-## Revenir à une version précédente {#revenir-à-une-version-précédente}
+## Revenir à une version précédente {#rolling-back-to-a-previous-version}
 
 ### 1. Lister les versions disponibles
 
@@ -158,7 +158,7 @@ flatpak pin --user --remove com.sharlychess.SharlyChess
 
 ---
 
-## Stockage des données {#stockage-des-données}
+## Stockage des données {#data-storage}
 
 Les données de l'application sont conservées dans le bac à sable de l'application, avec un dossier par version :
 
@@ -179,7 +179,7 @@ Comme sous Windows et macOS, les évènements de la version précédente sont co
 
 ---
 
-## Désinstallation complète {#désinstallation-complète}
+## Désinstallation complète {#complete-uninstall}
 
 ```bash
 # Supprimer l'application (conserver les données)

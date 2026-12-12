@@ -12,7 +12,7 @@ Notre intégration avec [_Sharly-Chess.com_](https://sharly-chess.com) vous perm
 
 La plateforme réunit organisateur·ices, joueur·euses et arbitres dans une interface unique et moderne — couvrant tout, de la création d'événements et l'inscription des joueur·euses à l'affichage des résultats en direct.
 
-## Pour les organisateur·ices {#pour-les-organisateurices}
+## Pour les organisateur·ices {#for-organisers}
 
 - **Gestion d'événements** — Créez et gérez des événements d'échecs avec plusieurs tournois et des limites de capacité flexibles.
 - **Inscription des joueurs** — Processus d'inscription simplifié avec gestion des tarifs et détection des doublons.
@@ -23,21 +23,21 @@ La plateforme réunit organisateur·ices, joueur·euses et arbitres dans une int
 - **Messagerie intégrée** — Communiquez directement avec les joueur·euses via la messagerie intégrée, accessible et partagée par toute l'équipe organisatrice.
 - **Appariements et résultats en direct** — Affichez les appariements et les résultats en temps réel pendant les tournois pour les joueur·euses et les spectateur·ices.
 
-## Pour les joueur·euses {#pour-les-joueureuses}
+## Pour les joueur·euses {#for-players}
 
 - **Interface moderne** — Design épuré et responsive pour découvrir et parcourir facilement les tournois.
 - **Inscription facile** — Accès rapide pour acheter et s'inscrire aux événements à venir.
 - **Notifications géographiques** — Soyez informé des nouveaux tournois dans vos zones d'intérêt pour ne jamais manquer un événement local.
 - **Vue personnalisée du tournoi** — Consultez votre classement et vos appariements pendant les événements organisés avec le logiciel d'arbitrage.
 
-## Pour les arbitres {#pour-les-arbitres}
+## Pour les arbitres {#for-arbiters}
 
 - **Synchronisation facile** — Intégration transparente avec le logiciel d'arbitrage.
 - **Appariements conformes** — Les appariements téléchargés correspondent exactement à ceux du logiciel d'arbitrage, sans aucune divergence.
 - **Téléversement complet des résultats** — Envoyez des résultats complets avec tous les détails nécessaires.
 - **Départages illimités** — Aucune limite sur le nombre ou le format des départages ; toutes les variantes sont prises en charge.
 
-## Découvrez _Sharly-Chess.com_ {#découvrez-sharly-chesscom}
+## Découvrez _Sharly-Chess.com_ {#learn-sharly-chesscom}
 
 Quelques tutoriels sont à votre disposition en complément de cette documentation :
 - [Créer son compte sur la plateforme _Sharly-Chess.com_ et se connecter avec un PassKey]({% link _posts/2026-04-07-tutorial-sharly-chess-com-connect.fr.md %})

@@ -31,12 +31,12 @@ Dans l'onglet **Tournois**, ouvrez le menu **Actions** du tournoi, puis **Export
 
 | Format | Contenu |
 |---|---|
-| **TRF26 (final)** | Le rapport final du tournoi, au format TRF26 de la _FIDE_, avec les parties [corrigées pour le rapport Elo]({% link docs/running-an-event/fide-mode.fr.md %}#corriger-une-partie-pour-le-rapport-elo). Proposé une fois que toutes les parties de la dernière ronde ont leur résultat. |
+| **TRF26 (final)** | Le rapport final du tournoi, au format TRF26 de la _FIDE_, avec les parties [corrigées pour le rapport Elo]({% link docs/running-an-event/fide-mode.fr.md %}#correcting-a-game-for-the-rating-report). Proposé une fois que toutes les parties de la dernière ronde ont leur résultat. |
 | **TRF26 (ITDX)** | Avant cela, un TRF partiel, pour échanger des données en cours de tournoi : les parties sans résultat sont exportées comme résultats inconnus. Le nom du fichier se termine par `-itdx`. |
 | **PGN (dernière ronde)** | Les parties de la ronde en cours, avec leurs résultats, pour transmettre les appariements à une retransmission ou saisir les coups des parties. |
 | **PGN (toutes les rondes)** | La même chose pour toutes les rondes appariées jusqu'ici. |
 
-Un tournoi déclaré à la _FIDE_ sur plusieurs [périodes de classement]({% link docs/running-an-event/rating-periods.fr.md %}) a aussi un fichier TRF par période, listé sous l'entrée TRF26 (voir [Exporter une tranche]({% link docs/running-an-event/rating-periods.fr.md %}#exporter-une-tranche)). Les [plugins]({% link docs/plugins/index.fr.md %}) peuvent ajouter leurs propres formats, comme **PAPI** avec le [plugin FFE]({% link docs/plugins/france/ffe.fr.md %}).
+Un tournoi déclaré à la _FIDE_ sur plusieurs [périodes de classement]({% link docs/running-an-event/rating-periods.fr.md %}) a aussi un fichier TRF par période, listé sous l'entrée TRF26 (voir [Exporter une tranche]({% link docs/running-an-event/rating-periods.fr.md %}#exporting-a-slice)). Les [plugins]({% link docs/plugins/index.fr.md %}) peuvent ajouter leurs propres formats, comme **PAPI** avec le [plugin FFE]({% link docs/plugins/france/ffe.fr.md %}).
 
 L'export TRF n'est pas proposé pour les systèmes d'appariement dont le score n'est pas un décompte de points de partie, comme le Keizer.
 

@@ -31,7 +31,7 @@ types habituels.
   systèmes, une ligne par échiquier et une colonne par ronde, disponible dès que les
   équipes sont saisies (voir [Tableaux Molter]({% link docs/team-tournaments/molter-tables.fr.md %})).
 
-## Écrans {#écrans}
+## Écrans {#screens}
 
 Les affichages à l'écran pour les événements par équipes sont :
 

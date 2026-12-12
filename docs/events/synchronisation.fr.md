@@ -13,7 +13,7 @@ Un événement créé sur _Sharly-Chess.com_ est importé dans _Sharly Chess_, q
 
 ---
 
-## Connecter un événement {#connecter-un-événement}
+## Connecter un événement {#connecting-an-event}
 
 Dans la liste des événements, **Importer depuis Sharly-Chess.com** ouvre le site dans votre navigateur. Connectez-vous, choisissez l’événement et autorisez _Sharly Chess_ : l’événement est créé avec ses tournois et leurs inscriptions.
 
@@ -80,7 +80,7 @@ Le lien ne fonctionne que pour les événements individuels.
 
 ---
 
-## Plusieurs ordinateurs sur un même événement {#plusieurs-ordinateurs-sur-un-même-événement}
+## Plusieurs ordinateurs sur un même événement {#several-computers-on-one-event}
 
 Plusieurs ordinateurs peuvent être connectés au même événement en même temps : les organisateur·rices qui gèrent les inscriptions, les arbitres qui dirigent chacun·e leurs tournois. Un ordinateur peut contenir tous les tournois de l’événement, ou seulement certains.
 
@@ -92,7 +92,7 @@ Le site est le point de rencontre : chaque ordinateur envoie ce qu’il a modif
 - **La même donnée modifiée sur deux ordinateurs** avant leur synchronisation est un conflit, résolu sur l’ordinateur qui synchronise en second.
 - **Un seul ordinateur apparie un tournoi et en met les résultats en ligne.** Les résultats mis en ligne depuis deux ordinateurs pour le même tournoi se remplacent l’un l’autre sur le site.
 
-### Un·e joueur·euse retiré·e en ligne après avoir joué {#une-joueureuse-retirée-en-ligne-après-avoir-joué}
+### Un·e joueur·euse retiré·e en ligne après avoir joué {#a-player-removed-online-after-playing}
 
 Une inscription peut être annulée ou supprimée sur le site — par le·la joueur·euse, ou par un·e organisateur·rice sur un autre ordinateur — alors que le·la joueur·euse a déjà joué. L’ordinateur qui détient les appariements ne le·la retire pas de lui-même : le·la joueur·euse reste dans le tournoi tel·le quel·le, et **Joueur·euses retiré·es sur Sharly-Chess.com** le·la liste dans la fenêtre **Sharly-Chess.com**. Le menu **Transfert de données** affiche un badge d’erreur tant que chaque cas n’est pas traité :
 
@@ -101,11 +101,11 @@ Une inscription peut être annulée ou supprimée sur le site — par le·la jou
 
 Vérifiez cette liste avant d’apparier la ronde suivante.
 
-### Un·e joueur·euse déplacé·e dans un autre tournoi {#une-joueureuse-déplacée-dans-un-autre-tournoi}
+### Un·e joueur·euse déplacé·e dans un autre tournoi {#a-player-moved-to-another-tournament}
 
 Quand un·e joueur·euse est déplacé·e, en ligne ou sur un autre ordinateur, dans un tournoi que cet ordinateur ne contient pas, il·elle quitte le tournoi de cet ordinateur. Un·e joueur·euse qui a déjà joué reste où il·elle est, et est replacé·e dans son tournoi sur le site.
 
-### Les modifications refusées par le site {#les-modifications-refusées-par-le-site}
+### Les modifications refusées par le site {#changes-the-site-refuses}
 
 Si le site refuse une modification — une valeur qu’il n’accepte pas, ou une erreur passagère de son côté — la dernière synchronisation indique un échec, le menu **Transfert de données** affiche un badge d’erreur, et la modification est renvoyée à la prochaine synchronisation. Les logs indiquent quelle modification a été refusée et pourquoi.
 

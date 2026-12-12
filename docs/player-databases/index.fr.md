@@ -15,7 +15,7 @@ Il en existe deux sortes :
 - les **bases de données locales**, téléchargées sur votre machine et interrogées sans connexion internet pendant l'événement : la liste _FIDE_ et les listes de classement des fédérations nationales ;
 - les **sources en ligne**, interrogées en direct : par exemple le site de la _FFE_, fourni par son [plug-in]({% link docs/plugins/index.fr.md %}).
 
-## Bases de données disponibles {#bases-de-données-disponibles}
+## Bases de données disponibles {#available-databases}
 
 La **base de données _FIDE_** est construite à partir de la liste publiée chaque mois par la _FIDE_ : tou·tes les joueur·euses enregistré·es, avec leur identifiant, leur fédération, leurs titres, leurs classements standard, rapide et blitz et leurs coefficients K.
 
@@ -44,7 +44,7 @@ Lorsqu'un·e joueur·euse trouvé·e dans une liste nationale possède un identi
 
 Les noms sont recherchés sans tenir compte des accents ni de la casse, et une liste en cyrillique se recherche aussi depuis un clavier latin.
 
-## Choisir ses sources de données {#choisir-ses-sources-de-données}
+## Choisir ses sources de données {#choosing-your-data-sources}
 
 Seules les sources que vous utilisez apparaissent dans l'application. La fenêtre **Sources de données**, ouverte depuis le menu de navigation, liste les sources actives ; le bouton **Ajouter une source de données** propose les autres, et le bouton corbeille d'une source la retire (et supprime sa base).
 
@@ -54,7 +54,7 @@ Certaines sources sont activées pour vous :
 - les sources d'une fédération sont activées à la création du premier événement de cette fédération (ou lorsque vous la choisissez comme fédération par défaut) ;
 - un plug-in active les sources dont il a besoin.
 
-## Garder les bases à jour {#garder-les-bases-à-jour}
+## Garder les bases à jour {#keeping-the-databases-up-to-date}
 
 Pour chaque base locale, la fenêtre indique le nombre de joueur·euses qu'elle contient et vous permet de choisir :
 
@@ -72,6 +72,6 @@ Pendant l'installation ou la mise à jour d'une base, son bouton indique l'avanc
 
 Lorsque le fichier d'une fédération ne peut pas être téléchargé par l'application (une connexion à un compte est nécessaire), téléchargez-le vous-même et installez-le avec le bouton dossier de la base.
 
-## Identifiants nationaux {#identifiants-nationaux}
+## Identifiants nationaux {#national-identifiers}
 
 Un·e joueur·euse trouvé·e dans une liste nationale conserve l'identifiant de sa fédération (le numéro de licence _FFE_, le numéro de relation KNSB…) à côté de son identifiant _FIDE_. Il est affiché sur le formulaire du·de la joueur·euse, sur sa fiche avec un lien vers sa page sur le site de la fédération lorsqu'il en existe une, et il peut être imprimé sur les [chevalets]({% link docs/documents/place-cards.fr.md %}), importé et exporté dans la feuille de données des joueur·euses, et utilisé pour mettre à jour les joueur·euses depuis la liste de la fédération.

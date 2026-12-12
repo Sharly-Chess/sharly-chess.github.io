@@ -40,4 +40,4 @@ Le menu **Actions** en haut de l'onglet regroupe les actions sur tous les tourno
 
 ## Modifier un tournoi commencé {#changing-a-tournament-once-it-has-started}
 
-La plupart des réglages peuvent encore être modifiés une fois le tournoi commencé, comme le nombre de rondes pour en ajouter une, ou les départages. En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#les-paramètres-figés), les réglages dont dépendent les appariements sont figés, et les modifier demande un double avertissement et est consigné.
+La plupart des réglages peuvent encore être modifiés une fois le tournoi commencé, comme le nombre de rondes pour en ajouter une, ou les départages. En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#settings-that-are-fixed), les réglages dont dépendent les appariements sont figés, et les modifier demande un double avertissement et est consigné.

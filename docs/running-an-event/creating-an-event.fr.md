@@ -38,7 +38,7 @@ Seul le **Nom** est obligatoire : tous les autres champs ont une valeur par dé
 | **Nom** | Obligatoire. Un nom lisible, utilisé à des fins d’affichage (par exemple sur les [Écrans]({% link docs/screens/index.fr.md %})). |
 | **Récupération du classement par défaut** | La sorte de classement que la séquence par défaut des tournois recherche d’abord, et celle à laquelle elle se rabat, sauf s’ils [choisissent une autre séquence]({% link docs/running-an-event/creating-a-tournament.fr.md %}#ratings). |
 | **Non classé·es** | Le classement des joueur·euses qu’aucune liste ne classe et pour qui aucune valeur n’est saisie, 1400 par défaut. Chaque tournoi peut définir le sien (voir [Classements]({% link docs/running-an-event/creating-a-tournament.fr.md %}#ratings)). Lorsqu’un plug-in fédéral prescrit ce classement, le champ est désactivé. |
-| **Vérifier les classements avec les listes** | Activé par défaut. Avertit dans la page Joueur·euses lorsque les listes de classement donnent un classement différent à certain·es joueur·euses (voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#vérification-automatique)). |
+| **Vérifier les classements avec les listes** | Activé par défaut. Avertit dans la page Joueur·euses lorsque les listes de classement donnent un classement différent à certain·es joueur·euses (voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#automatic-check)). |
 | **Lieu** | Le lieu de l’événement (par exemple : ville ou salle). |
 | **Étiquettes** | Des libellés libres pour organiser et filtrer la liste des évènements. Les étiquettes sont communes à tous les évènements de cette installation, et sont retirées lorsqu’un évènement est exporté ou importé. |
 

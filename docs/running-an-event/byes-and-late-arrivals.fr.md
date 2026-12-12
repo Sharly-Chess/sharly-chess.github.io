@@ -59,7 +59,7 @@ Si plusieurs joueur·euses restent à apparier, **Appariements complémentaires*
 
 ### En mode FIDE {#in-fide-mode}
 
-En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#appariement-manuel), la première modification des appariements de la ronde ouvre un **appariement manuel** de la ronde, après un avertissement :
+En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#manual-pairing), la première modification des appariements de la ronde ouvre un **appariement manuel** de la ronde, après un avertissement :
 
 ![L'avertissement affiché avant de modifier les appariements à la main](/assets/images/pairings/manual-pairing-warning.fr.webp){: .window}
 

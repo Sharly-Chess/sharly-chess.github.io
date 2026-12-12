@@ -19,20 +19,20 @@ Il est donc essentiel d’avoir conscience de ce danger et de prendre des mesure
 
 ---
 
-## Sécuriser vos comptes {#sécuriser-vos-comptes}
+## Sécuriser vos comptes {#secure-your-accounts}
 
 * N’accordez aux comptes du staff que les niveaux d'accès dont ils ont réellement besoin.
 * Utilisez des mots de passe forts et uniques.
 
 ---
 
-## Contrôler votre réseau {#contrôler-votre-réseau}
+## Contrôler votre réseau {#control-your-network}
 
 * **Idéal** : créez votre propre Wi-Fi (partage de connexion du téléphone ou routeur de voyage) avec un mot de passe solide, afin que vous seul·e puissiez vous y connecter.
 * **Acceptable** : utilisez un autre réseau Wi-Fi protégé par mot de passe, mais assurez-vous de faire confiance à toutes les personnes qui disposent de ce mot de passe.
 * **Risque élevé** : évitez les Wi-Fi publics/ouverts, sauf si vous ajoutez une couche de protection supplémentaire comme un VPN…
 
-### Utiliser un VPN {#utiliser-un-vpn}
+### Utiliser un VPN {#using-a-vpn}
 
 Si votre seule solution est d’utiliser un réseau public, la meilleure option est d’employer un **VPN**.
 

@@ -92,7 +92,7 @@ Les critères d'une catégorie disent qui peut gagner ses prix : un·e joueur·e
 | **Age** | Celles et ceux des catégories d'âge choisies, comme U12. En dessous ou au-dessus d'une catégorie, comme U12 ou plus jeunes. |
 | **Genre** | Les femmes, ou les hommes. |
 | **Elo** | Celles et ceux dont le classement est entre un minimum et un maximum. La fourchette de classement du tournoi est donnée pour repère. |
-| **Type de classement** | Celles et ceux dont le classement est _FIDE_ (F), national (N) ou estimé (E) : pour réserver un prix aux non-classé·es, par exemple (voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#lire-un-classement)). |
+| **Type de classement** | Celles et ceux dont le classement est _FIDE_ (F), national (N) ou estimé (E) : pour réserver un prix aux non-classé·es, par exemple (voir [Classements]({% link docs/running-an-event/ratings.fr.md %}#reading-a-rating)). |
 | **Club**, **Fédération** | Celles et ceux des clubs ou fédérations choisis. |
 | **Commentaire** | Celles et ceux dont le commentaire est l'un de ceux choisis : donnez le même commentaire à quelques joueur·euses pour composer une catégorie à vous. |
 | **Joueur·euses** | Les joueur·euses que vous choisissez un·e par un·e. |

@@ -41,7 +41,7 @@ _Variation :_ Standard.
 
 ---
 
-## Toutes‑rondes par équipes {#toutesrondes-par-équipes}
+## Toutes‑rondes par équipes {#team-round-robin}
 
 Chaque équipe rencontre toutes les autres. Le calendrier complet, quelles équipes
 se rencontrent à chaque ronde, est fixé avant le début du tournoi : aucune
@@ -68,7 +68,7 @@ directement sur son calendrier tant qu'il n'est pas enregistré ; **Appariement
 manuel** permet ensuite de le changer. Le calendrier s'établit ronde par
 ronde, avec une liste pour chaque équipe de chaque match, et se modifie et se
 vérifie comme pour les toutes‑rondes individuels (voir
-[Le calendrier]({% link docs/running-an-event/pairing-systems.fr.md %}#le-calendrier)),
+[Le calendrier]({% link docs/running-an-event/pairing-systems.fr.md %}#the-schedule)),
 à ceci près qu'une ronde dont les matchs sont appariés est entièrement
 verrouillée : désappariez‑la pour la modifier. Une fois toutes les rondes
 appariées, **Appariement manuel** n'est plus disponible tant qu'aucune ronde
@@ -86,7 +86,7 @@ annulés — ils ne comptent plus dans les scores et départages des autres équ
 
 ---
 
-## Coupe par équipes {#coupe-par-équipes}
+## Coupe par équipes {#team-knock-out}
 
 Un format de **coupe** : les équipes sont réparties dans un **tableau** selon
 leur numéro d'appariement, l'équipe perdante de chaque match est éliminée et la
@@ -158,7 +158,7 @@ _Variation :_ Molter standard.
 
 ---
 
-## Lequel choisir ? {#lequel-choisir}
+## Lequel choisir ? {#which-one-should-i-use}
 
 - **Beaucoup d'équipes, quelques rondes** → Suisse par équipes.
 - **Peu d'équipes et chacune doit rencontrer toutes les autres** → Toutes‑rondes.

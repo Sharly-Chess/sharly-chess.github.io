@@ -53,7 +53,7 @@ Avec une liste de résultats imprimée, le clavier est le moyen le plus rapide d
 | **Maj** + **←** / **→** | La ronde précédente ou suivante |
 | **Maj** + **↑** / **↓** | Le tournoi précédent ou suivant |
 
-Les chiffres du pavé numérique fonctionnent aussi. Les raccourcis sont rappelés dans l'infobulle de **Raccourcis clavier**, au-dessus des boutons. Voir [Raccourcis clavier]({% link docs/getting-started/keyboard-shortcuts.fr.md %}) pour tous les autres. En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#corriger-la-ronde-précédente), un résultat modifié dans la ronde précédente est confirmé échiquier par échiquier.
+Les chiffres du pavé numérique fonctionnent aussi. Les raccourcis sont rappelés dans l'infobulle de **Raccourcis clavier**, au-dessus des boutons. Voir [Raccourcis clavier]({% link docs/getting-started/keyboard-shortcuts.fr.md %}) pour tous les autres. En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#correcting-the-previous-round), un résultat modifié dans la ronde précédente est confirmé échiquier par échiquier.
 
 ---
 
@@ -109,4 +109,4 @@ Tout résultat peut être corrigé en rouvrant la fenêtre de son échiquier.
 
 Pour éviter les modifications accidentelles, _Sharly Chess_ vous avertit avant que vous ne modifiiez une ronde passée. Vous pouvez alors passer en **mode non sécurisé**, qui permet les autres modifications de la même ronde sans avertissement. Afficher une autre ronde fait sortir de ce mode.
 
-En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#corriger-la-ronde-précédente), il n'y a pas de mode non sécurisé : chaque modification de la ronde précédente est confirmée et consignée, et les rondes plus anciennes ne peuvent pas être modifiées sans quitter le mode FIDE. Un résultat erroné d'une ronde plus ancienne peut toutefois être [corrigé pour le rapport Elo]({% link docs/running-an-event/fide-mode.fr.md %}#corriger-une-partie-pour-le-rapport-elo), sans modifier les appariements ni le classement.
+En [mode FIDE]({% link docs/running-an-event/fide-mode.fr.md %}#correcting-the-previous-round), il n'y a pas de mode non sécurisé : chaque modification de la ronde précédente est confirmée et consignée, et les rondes plus anciennes ne peuvent pas être modifiées sans quitter le mode FIDE. Un résultat erroné d'une ronde plus ancienne peut toutefois être [corrigé pour le rapport Elo]({% link docs/running-an-event/fide-mode.fr.md %}#correcting-a-game-for-the-rating-report), sans modifier les appariements ni le classement.

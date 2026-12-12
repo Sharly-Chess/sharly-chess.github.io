@@ -38,7 +38,7 @@ Les phrases sont composées dans la langue de la personne qui lit le journal, ma
 
 | Catégorie | Actions |
 |---|---|
-| **Résultats** | Résultats saisis, modifiés ou effacés ; vainqueurs des matchs à élimination directe ; points de bonus et de pénalité ; coups illégaux ; parties [corrigées pour le rapport Elo]({% link docs/running-an-event/fide-mode.fr.md %}#corriger-une-partie-pour-le-rapport-elo) ; le départage manuel. |
+| **Résultats** | Résultats saisis, modifiés ou effacés ; vainqueurs des matchs à élimination directe ; points de bonus et de pénalité ; coups illégaux ; parties [corrigées pour le rapport Elo]({% link docs/running-an-event/fide-mode.fr.md %}#correcting-a-game-for-the-rating-report) ; le départage manuel. |
 | **Appariements** | Rondes appariées, désappariées, publiées et dépubliées ; échiquiers appariés ou désappariés à la main ; appariement manuel ; couleurs permutées ; byes ; paramètres d'appariement ; [appariements interdits]({% link docs/running-an-event/prohibited-pairings.fr.md %}) ; calendriers des tournois toutes rondes. |
 | **Joueur·euses** | Joueur·euses ajouté·es, modifié·es, renommé·es, déplacé·es, remplacé·es, supprimé·es, retiré·es ou réintégré·es ; pointage ; imports ; renumérotation ; mises à jour depuis une source de données. |
 | **Équipes** | La même chose pour les équipes, leurs compositions et leurs joueur·euses. |

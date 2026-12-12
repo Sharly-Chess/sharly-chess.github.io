@@ -8,7 +8,7 @@ nav_order: 800
 
 # Foire Aux Questions
 
-## L'application {#lapplication}
+## L'application {#the-tournament-manager}
 
 {% details Peut-on restreindre l'accès à l'interface d'arbitrage ? %}
   L'interface d'administration, qui permet toutes les opérations sur le serveur, est accessible depuis le serveur seulement, sur l'URL locale (`http://localhost` ou `http://127.0.0.1`).
@@ -64,12 +64,12 @@ Ceci est encore plus important si vous utilisez un départage basé sur les clas
 
 {% details id:updating caption:"Comment mettre à jour Sharly Chess ?" %}
   - **Windows** et **macOS** : quand une version plus récente sort, **Des mises à jour sont disponibles !** apparaît dans la fenêtre de l'application : cliquez sur **Installer** (voir [Mises à jour]({% link docs/getting-started/installation.fr.md %}#updates)). L'onglet **À propos** cherche les mises à jour à la demande.
-  - **Linux** : _Sharly Chess_ est mis à jour avec vos autres applications Flatpak, ou avec `flatpak update --user` (voir le [guide d'installation Linux]({% link docs/getting-started/installation-linux.fr.md %}#mises-à-jour)).
+  - **Linux** : _Sharly Chess_ est mis à jour avec vos autres applications Flatpak, ou avec `flatpak update --user` (voir le [guide d'installation Linux]({% link docs/getting-started/installation-linux.fr.md %}#updates)).
 
   Vos évènements et vos paramètres sont copiés dans la nouvelle version, et les données de la version précédente sont conservées.
 {% enddetails %}
 
-## Problèmes sous Windows {#problèmes-sous-windows}
+## Problèmes sous Windows {#windows-issues}
 
 Pour l'installation elle-même, y compris _Microsoft Defender SmartScreen_ et les antivirus, voir le [guide d'installation]({% link docs/getting-started/installation.fr.md %}).
 

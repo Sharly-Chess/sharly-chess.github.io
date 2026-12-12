@@ -15,7 +15,7 @@ Un chronomètre contient une liste d'**horaires**. Avant chaque horaire, il fait
 
 ---
 
-## Créer un chronomètre {#créer-un-chronomètre}
+## Créer un chronomètre {#creating-a-timer}
 
 Dans l'onglet **Affichage → Chronomètres**, ou dans le **Guide**, cliquez sur **Créer un chronomètre**. Son nom est d'abord _Chronomètre_, puis _Chronomètre (2)_ et ainsi de suite. La fenêtre liste aussi les écrans et écrans rotatifs de l'évènement : cochez ceux qui doivent afficher le chronomètre. Un écran ou un écran rotatif affiche un seul chronomètre : en cocher un qui en affichait un autre remplace ce dernier.
 
@@ -23,7 +23,7 @@ Quand l'évènement n'a pas encore de chronomètre et qu'un tournoi a un calendr
 
 ---
 
-## Couleurs et délais {#couleurs-et-délais}
+## Couleurs et délais {#colours-and-delays}
 
 Autour de chaque horaire, un chronomètre passe par trois couleurs :
 
@@ -37,11 +37,11 @@ Les délais s'écrivent dans des phrases, au-dessus d'une barre colorée comme l
 
 ---
 
-## Programmer les horaires {#programmer-les-horaires}
+## Programmer les horaires {#scheduling-the-hours}
 
 Cliquez sur le nombre d'horaires d'un chronomètre pour voir sa liste d'horaires, groupés par jour. Chaque ligne indique l'heure, ce qu'est l'horaire, et les textes que les écrans afficheront avant et après.
 
-### Ajouter un horaire {#ajouter-un-horaire}
+### Ajouter un horaire {#adding-an-hour}
 
 Cliquez sur **Ajouter**. Un horaire est de l'un de deux types :
 
@@ -52,7 +52,7 @@ La fenêtre montre un aperçu de ce qu'afficheront les écrans. Pour écrire les
 
 Pendant l'évènement, un nouvel horaire commence au quart d'heure suivant. Un horaire peut être fixé n'importe quel jour entre aujourd'hui et le dernier jour de l'évènement, pour qu'un compte à rebours puisse tourner pendant la préparation de l'évènement. Deux horaires d'un même chronomètre ne peuvent pas avoir la même heure, puisqu'un chronomètre affiche un horaire à la fois.
 
-### Copier le calendrier d'un tournoi {#copier-le-calendrier-dun-tournoi}
+### Copier le calendrier d'un tournoi {#copying-a-tournaments-schedule}
 
 **Copier un calendrier** compare les horaires des rondes d'un tournoi avec les horaires de rondes du chronomètre, reconnus par leur numéro de ronde. Chaque ronde est marquée :
 
@@ -63,13 +63,13 @@ Pendant l'évènement, un nouvel horaire commence au quart d'heure suivant. Un h
 
 Décochez les rondes que vous ne voulez pas, puis cliquez sur **Copier**. Le chronomètre n'est pas lié au tournoi : quand le calendrier du tournoi change, copiez-le à nouveau pour mettre le chronomètre à jour. Comme les rondes sont reconnues par leur numéro, un chronomètre qui fait le compte à rebours de plusieurs tournois commençant aux mêmes heures n'a besoin que du calendrier de l'un d'eux ; mieux vaut donner un chronomètre à chacun des tournois joués à des heures différentes.
 
-### Reporter {#reporter}
+### Reporter {#postponing}
 
 Quand une ronde commence en retard, cliquez sur **Reporter** sur son horaire. Choisissez 5, 10, 15 ou 30 minutes, ou saisissez un autre nombre. Les horaires suivants du même jour sont reportés avec lui, sauf si vous décochez cette case. Un horaire ne peut pas être reporté à l'heure d'un autre horaire qui ne bouge pas.
 
 ---
 
-## Compte à rebours rapide {#compte-à-rebours-rapide}
+## Compte à rebours rapide {#quick-countdown}
 
 Pour afficher « Ronde suivante dans 10 minutes » sans rien préparer, cliquez sur **Compte à rebours rapide**, dans l'onglet **Chronomètres** ou dans la barre des autres onglets d'Affichage. Indiquez un libellé — _Ronde suivante_ par défaut — puis choisissez 5, 10, 15 ou 30 minutes, ou une heure de la journée. Cochez les chronomètres auxquels l'ajouter : par défaut, ceux déjà affichés sur un écran ou un écran rotatif. **Un nouveau chronomètre** en crée un pour lui, dont les écrans sont choisis ensuite.
 
@@ -77,7 +77,7 @@ Le compte à rebours est un horaire ordinaire de chaque chronomètre choisi, qui
 
 ---
 
-## Afficher un chronomètre {#afficher-un-chronomètre}
+## Afficher un chronomètre {#displaying-a-timer}
 
 Il y a trois façons de choisir où un chronomètre apparaît :
 

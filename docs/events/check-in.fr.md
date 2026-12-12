@@ -27,7 +27,7 @@ Les joueur·euses reçoivent un lien personnel vers la page de pointage, qui ne 
 
 ---
 
-## Comment les joueur·euses se pointent {#comment-les-joueureuses-se-pointent}
+## Comment les joueur·euses se pointent {#how-players-check-in}
 
 Les joueur·euses ouvrent la page de pointage de l’événement depuis :
 
@@ -37,17 +37,17 @@ Les joueur·euses ouvrent la page de pointage de l’événement depuis :
 
 Ils et elles se pointent ensuite pour chacun de leurs tournois, et peuvent l’annuler jusqu’à la fermeture du pointage.
 
-### Preuve de présence {#preuve-de-présence}
+### Preuve de présence {#proof-of-presence}
 
 Pour s’assurer que les joueur·euses se pointent depuis le lieu du tournoi, et non depuis chez eux, vous pouvez définir un **code de présence** sur la page **Pointage** de l’événement : il faut alors le saisir pour se pointer. Sans code, on peut se pointer de n’importe où. Affichez-le sur place ; le QR code imprimé l’indique aussi, et le remplit pour les joueur·euses qui le scannent.
 
-### Joueur·euses qui doivent se pointer à l’accueil {#joueureuses-qui-doivent-se-pointer-à-laccueil}
+### Joueur·euses qui doivent se pointer à l’accueil {#players-who-must-check-in-at-the-desk}
 
 Le pointage en ligne d’un·e joueur·euse peut être désactivé (**Désactiver le pointage en ligne** dans la fiche du joueur ou de la joueuse sur le site) : il ou elle doit alors se pointer à l’accueil.
 
 ---
 
-## Dans _Sharly Chess_ {#dans-sharly-chess}
+## Dans _Sharly Chess_ {#in-sharly-chess}
 
 Tant qu’un pointage en ligne est ouvert et que **Synchroniser automatiquement** est activé (voir [Synchronisation]({% link docs/events/synchronisation.fr.md %}#registrations-and-tournament-settings)), _Sharly Chess_ récupère les pointages toutes les minutes, et à chaque affichage de la liste de pointage. Les joueur·euses pointé·es en ligne apparaissent pointé·es, comme celles et ceux pointé·es à l’accueil, et un·e joueur·euse pointé·e à l’accueil apparaît pointé·e sur le site.
 

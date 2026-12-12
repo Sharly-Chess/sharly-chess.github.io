@@ -15,7 +15,7 @@ _Sharly Chess_ appelle ces tranches des **périodes**. Vous cochez la ronde qui 
 
 ---
 
-## Découper un tournoi {#découper-un-tournoi}
+## Découper un tournoi {#splitting-a-tournament}
 
 Le bouton **Découper pour la FIDE (30 jours maximum)** se trouve sous les dates du [formulaire du tournoi]({% link docs/running-an-event/creating-a-tournament.fr.md %}), et n'apparaît que lorsque ces dates s'étendent sur plus de 30 jours.
 
@@ -34,7 +34,7 @@ Une période de plus de 30 jours est refusée à l'enregistrement, et le message
 
 ---
 
-## Classements {#classements}
+## Classements {#ratings}
 
 Chaque tranche est homologuée avec les classements en vigueur au moment où elle est jouée (manuel _FIDE_ `B.01` `1.1.4` : dans un tournoi de plus de 30 jours, les classements **et les titres** des adversaires sont ceux applicables lorsque les parties ont été jouées).
 
@@ -55,7 +55,7 @@ Les normes lisent chaque adversaire tel·le que la ronde jouée l'a connu·e : 
 
 ---
 
-## Départages {#départages}
+## Départages {#tie-breaks}
 
 La règle `C.07:10` déconseille les départages au classement dans un tournoi où un·e joueur·euse peut avoir plusieurs classements, et un départage qui lit un classement le signale sur sa ligne dans la fenêtre des départages.
 
@@ -67,7 +67,7 @@ Si vous en utilisez un malgré tout, **Classement utilisé par les départages**
 
 ---
 
-## Exporter une tranche {#exporter-une-tranche}
+## Exporter une tranche {#exporting-a-slice}
 
 Le menu d'export du tournoi propose un fichier **TRF** par période, sous l'entrée du tournoi entier.
 
@@ -78,4 +78,4 @@ C'est la forme que produisent les logiciels des fédérations, et le serveur d'h
 ---
 
 {: .note }
-> :information_source: Pour les tournois français, l'envoi des périodes sur le site de la _FFE_ est décrit dans [Le plug-in _FFE_]({% link docs/plugins/france/ffe.fr.md %}#tournois-de-plus-de-30-jours).
+> :information_source: Pour les tournois français, l'envoi des périodes sur le site de la _FFE_ est décrit dans [Le plug-in _FFE_]({% link docs/plugins/france/ffe.fr.md %}#tournaments-over-30-days).

@@ -15,7 +15,7 @@ Rien n'est à configurer : les sauvegardes sont actives, et chacune est une cop
 
 ---
 
-## Quand une sauvegarde est effectuée {#quand-une-sauvegarde-est-effectuée}
+## Quand une sauvegarde est effectuée {#when-a-backup-is-taken}
 
 **Au fil des modifications.** Chaque modification enregistrée dans un évènement demande une sauvegarde. Les modifications d'une même série sont regroupées, et une sauvegarde automatique est effectuée au plus toutes les cinq minutes : saisir cinquante résultats à la suite laisse une copie, pas cinquante.
 
@@ -32,7 +32,7 @@ Rien n'est à configurer : les sauvegardes sont actives, et chacune est une cop
 
 ---
 
-## Trouver et restaurer une sauvegarde {#trouver-et-restaurer-une-sauvegarde}
+## Trouver et restaurer une sauvegarde {#finding-and-restoring-a-backup}
 
 Les sauvegardes d'un évènement sont accessibles depuis l'icône d'horloge sur sa carte ou sa ligne dans la liste des évènements, et depuis le bouton **Sauvegardes** de sa fenêtre de configuration.
 
@@ -52,7 +52,7 @@ Une sauvegarde effectuée par une version plus récente de _Sharly Chess_ ne peu
 
 ---
 
-## Évènements liés à un site {#évènements-liés-à-un-site}
+## Évènements liés à un site {#events-linked-to-a-site}
 
 La restauration ramène ce que _Sharly Chess_ détient. Elle ne ramène pas ce que vous avez déjà envoyé ailleurs.
 
@@ -64,7 +64,7 @@ Les tournois envoyés sur [_Chess-Results_]({% link docs/plugins/chess-results.f
 
 ---
 
-## Où sont conservées les sauvegardes, et combien de temps {#où-sont-conservées-les-sauvegardes-et-combien-de-temps}
+## Où sont conservées les sauvegardes, et combien de temps {#where-the-backups-are-kept-and-for-how-long}
 
 Par défaut, _Sharly Chess_ les conserve dans un dossier qui lui est propre, en dehors de votre dossier de données. C'est volontaire : le dossier de données est souvent synchronisé (OneDrive, Google Drive, Dropbox), et un client de synchronisation est libre de laisser un ancien fichier dans le nuage plutôt que sur le disque — ce qui est précisément là où une sauvegarde ne sert à rien, sur un lieu de compétition sans réseau. Dans la version Flatpak, les sauvegardes sont conservées dans le dossier de données, dans un dossier `snapshots`.
 
@@ -83,7 +83,7 @@ Un évènement supprimé conserve ses sauvegardes avec son archive, et les retro
 
 ---
 
-## Lorsqu'une sauvegarde ne peut pas être écrite {#lorsquune-sauvegarde-ne-peut-pas-être-écrite}
+## Lorsqu'une sauvegarde ne peut pas être écrite {#when-a-backup-cannot-be-written}
 
 Un dossier devenu inaccessible — une clé USB retirée, un partage déconnecté, des droits modifiés — est signalé là où vous travaillez : la page de l'évènement indique qu'il n'est plus sauvegardé, avec un lien vers le panneau, et le panneau indique ce qui s'est passé.
 

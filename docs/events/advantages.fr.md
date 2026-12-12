@@ -11,7 +11,7 @@ nav_order: 100
 
 _Sharly-Chess.com_ propose une plateforme en ligne permettant de gérer les inscriptions aux tournois et d’afficher leurs résultats. Si vous vous demandez pourquoi utiliser _Sharly-Chess.com_, vous devriez lire cette page…
 
-## Gain de temps massif pour l’arbitre {#gain-de-temps-massif-pour-larbitre}
+## Gain de temps massif pour l’arbitre {#massive-time-savings-for-the-arbiter}
 
 *« Qu’est-ce que ça change concrètement ? »*
 
@@ -30,7 +30,7 @@ Selon les pays, les joueur·euses peuvent s’inscrire en se recherchant dans un
 
 Au final, le temps gagné est considérable. C’est souvent plusieurs heures économisées.
 
-## Liste des inscrit·es toujours à jour {#liste-des-inscrites-toujours-à-jour}
+## Liste des inscrit·es toujours à jour {#always-up-to-date-list-of-registered-players}
 
 - chaque inscription apparaît immédiatement sur le site. L’expérience montre que les joueur·euses sont beaucoup plus susceptibles de s’inscrire rapidement lorsqu’ils voient que d’autres joueur·euses sont déjà inscrit·es ;
 - les modifications sont prises en compte en temps réel ;
@@ -38,7 +38,7 @@ Au final, le temps gagné est considérable. C’est souvent plusieurs heures é
 
 Une liste fiable en permanence facilite toute l’organisation.
 
-## Pointage en ligne {#pointage-en-ligne}
+## Pointage en ligne {#online-check-in}
 
 *« Fini la queue à l’accueil. »*
 
@@ -49,7 +49,7 @@ Une liste fiable en permanence facilite toute l’organisation.
 
 L’arbitre ne s’occupe plus que des joueur·euses qui ne se sont pas pointé·es. Une connexion Internet est nécessaire sur place : voir [Pointage en ligne]({% link docs/events/check-in.fr.md %}).
 
-## Expérience améliorée pour les joueur·euses {#expérience-améliorée-pour-les-joueureuses}
+## Expérience améliorée pour les joueur·euses {#improved-player-experience}
 
 Les joueur·euses bénéficient d’un accès simple et moderne :
 
@@ -59,7 +59,7 @@ Les joueur·euses bénéficient d’un accès simple et moderne :
 
 Cela améliore la perception globale du tournoi.
 
-## Travail en équipe facilité {#travail-en-équipe-facilité}
+## Travail en équipe facilité {#easier-teamwork}
 
 - accès partagé entre organisateur·ices ;
 - messagerie centralisée consultable par l’équipe ;
@@ -67,7 +67,7 @@ Cela améliore la perception globale du tournoi.
 
 L’organisation ne dépend plus d’une seule personne ni d’une boîte mél unique.
 
-## Accès arbitre intégré {#accès-arbitre-intégré}
+## Accès arbitre intégré {#integrated-arbiter-access}
 
 L’arbitre peut être ajouté directement à l’événement :
 
@@ -77,7 +77,7 @@ L’arbitre peut être ajouté directement à l’événement :
 
 Cela améliore fortement la coordination entre organisateur·ices et arbitre, sans avoir à s’échanger des fichiers dans tous les sens.
 
-## Affichage clair et de qualité des résultats et des appariements {#affichage-clair-et-de-qualité-des-résultats-et-des-appariements}
+## Affichage clair et de qualité des résultats et des appariements {#clear-and-high-quality-display-of-results-and-pairings}
 
 Synchronisation parfaite entre le logiciel d’arbitrage et les informations affichées sur _Sharly-Chess.com_ :
 
@@ -92,7 +92,7 @@ Avec _Sharly Chess_, il est possible de numéroter toutes les tables à la suite
 
 Cela évite toute réorganisation de dernière minute, cela fait gagner un temps précieux et permet une grande fluidité de l'organisation.
 
-## Un modèle qui permet de faire vivre le projet {#un-modèle-qui-permet-de-faire-vivre-le-projet}
+## Un modèle qui permet de faire vivre le projet {#a-model-that-sustains-the-project}
 
 Les crédits d'inscription achetés par les utilisateur·ices de la plateforme permettent :
 

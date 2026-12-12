@@ -11,13 +11,13 @@ nav_order: 300
 
 Chaque tournoi range ses joueur·euses selon un **classement du tournoi**, le premier classement que possède le·la joueur·euse parmi ceux définis sous **Récupération du classement** dans les [paramètres du tournoi]({% link docs/running-an-event/creating-a-tournament.fr.md %}#ratings).
 
-## Choix du classement {#choix-du-classement}
+## Choix du classement {#how-a-rating-is-chosen}
 
 _Sharly Chess_ essaie les classements de la séquence dans l'ordre et retient le premier que possède le·la joueur·euse ; les options « le plus élevé » et « le plus bas » comparent plutôt le premier classement _FIDE_ et le premier classement national. Lorsque le·la joueur·euse n'en possède aucun, la valeur saisie par l'arbitre est utilisée ; à défaut, la valeur prescrite par la fédération (par exemple l'estimation selon l'âge du [plug-in _FFE_]({% link docs/plugins/france/ffe.fr.md %})) ; à défaut, la valeur **Non classé·es** du tournoi ou, à défaut, de l'événement (1400 par défaut).
 
 Par exemple, dans un tournoi rapide avec la séquence par défaut de la _FIDE_ _Liste FIDE : rapide › standard › blitz_, un·e joueur·euse sans classement _FIDE_ rapide est rangé·e selon son classement _FIDE_ standard (voir [l'entrée FAQ correspondante]({% link dev/faq.fr.md %}#standard-rating)).
 
-## Lire un classement {#lire-un-classement}
+## Lire un classement {#reading-a-rating}
 
 Partout où le classement d'un·e joueur·euse est affiché, une lettre indique sa provenance :
 
@@ -32,7 +32,7 @@ Deux marques peuvent compléter la lettre :
 
 Dans le tableau des joueur·euses, survolez un classement pour voir sa provenance, par exemple _FIDE standard, 02/10/2026_ (la liste et la version dans laquelle il a été lu).
 
-## Classement du tournoi et classement _FIDE_ officiel {#classement-du-tournoi-et-classement-fide-officiel}
+## Classement du tournoi et classement _FIDE_ officiel {#tournament-rating-and-official-fide-rating}
 
 Un·e joueur·euse a deux classements dans un tournoi :
 
@@ -41,7 +41,7 @@ Un·e joueur·euse a deux classements dans un tournoi :
 
 Une correction de l'arbitre ne modifie que le classement du tournoi : le classement officiel reste celui de la liste.
 
-## La fiche du·de la joueur·euse {#la-fiche-dude-la-joueureuse}
+## La fiche du·de la joueur·euse {#the-player-form}
 
 La section **Classements** de la fiche du·de la joueur·euse affiche :
 
@@ -50,7 +50,7 @@ La section **Classements** de la fiche du·de la joueur·euse affiche :
 | **Classement FIDE officiel** | En lecture seule. Pour les joueur·euses ayant un classement _FIDE_, le champ **K** à sa droite contient leur coefficient _FIDE_ ; laissé vide, le coefficient affiché est estimé à partir du classement et de l'âge du·de la joueur·euse. |
 
 {: .note }
-> :information_source: Dans un tournoi déclaré à la _FIDE_ en plusieurs périodes, les classements affichés sont ceux de la période en cours ; le formulaire du·de la joueur·euse liste en dessous les classements des périodes précédentes (voir [Tournois de plus de 30 jours]({% link docs/running-an-event/rating-periods.fr.md %}#classements)).
+> :information_source: Dans un tournoi déclaré à la _FIDE_ en plusieurs périodes, les classements affichés sont ceux de la période en cours ; le formulaire du·de la joueur·euse liste en dessous les classements des périodes précédentes (voir [Tournois de plus de 30 jours]({% link docs/running-an-event/rating-periods.fr.md %}#ratings)).
 
 ## Vérifier les classements avec les listes {#checking-the-ratings-against-the-lists}
 
@@ -68,7 +68,7 @@ Un simple changement de source, de version ou de coefficient K, sans changement 
 {: .tip }
 > :point_right: Le rappel affiché avant l'appariement de la ronde 1, ou de la première ronde d'une nouvelle période, propose le même menu **Mettre à jour**.
 
-### Vérification automatique {#vérification-automatique}
+### Vérification automatique {#automatic-check}
 
 Lorsque **Vérifier les classements avec les listes** est activé dans les [paramètres de l'événement]({% link docs/running-an-event/creating-an-event.fr.md %}) (par défaut), la page Joueur·euses affiche un bandeau tel que _Les listes de classement donnent un classement différent à 3 joueur·euses._ **Examiner** ouvre la fenêtre décrite ci-dessus.
 

@@ -21,7 +21,7 @@ Le menu **Créer un écran** ouvre toujours le formulaire habituel de l'écran, 
 
 ---
 
-## Choisir ce que vous mettez en place {#choisir-ce-que-vous-mettez-en-place}
+## Choisir ce que vous mettez en place {#choosing-what-to-put-up}
 
 L'assistant commence par le choix d'un objectif :
 
@@ -37,11 +37,11 @@ Les écrans d'appariements par ordre alphabétique n'existent pas dans un évèn
 
 ---
 
-## Répondre aux questions {#répondre-aux-questions}
+## Répondre aux questions {#answering-the-questions}
 
 L'assistant pose ensuite ses questions une à une. À gauche, les étapes — **Contenu**, **Présentation**, **Canal**, **Créer** — montrent la question posée sous son étape, et rassemblent les réponses déjà données : cliquez sur l'une d'elles pour revenir à sa question, ou utilisez **Retour**. Depuis la première question, **Retour** ramène au choix de l'objectif. Les réponses sont formulées en mots quand elles ne diraient pas seules à quoi elles répondent : _Joueur·euses non apparié·es masqué·es_ plutôt que _Non_, _3 pages_ plutôt que _3_.
 
-### Afficher des informations {#afficher-des-informations}
+### Afficher des informations {#showing-something}
 
 Pour les objectifs qui affichent des informations sur un écran, l'assistant demande :
 
@@ -52,7 +52,7 @@ Pour les objectifs qui affichent des informations sur un écran, l'assistant dem
 
 Les objectifs d'appariements ajoutent quelques questions qui leur sont propres, comme le format d'affichage des joueur·euses ou, dans un évènement par équipes, l'affichage des seules rencontres.
 
-### Afficher le classement {#afficher-le-classement}
+### Afficher le classement {#showing-the-standings}
 
 L'objectif de classement demande d'abord **ce qu'il faut montrer** :
 
@@ -61,7 +61,7 @@ L'objectif de classement demande d'abord **ce qu'il faut montrer** :
 
 Avec plusieurs toutes-rondes, l'assistant demande **comment afficher les grilles** : toutes sur une seule page, l'une au-dessus de l'autre ; une page par grille, qui tournent toutes seules, ce qui crée un [écran rotatif]({% link docs/screens/rotators.fr.md %}) qui les affiche à tour de rôle ; ou une page par grille, avec un menu pour choisir la grille.
 
-### Permettre aux joueur·euses de saisir {#permettre-aux-joueureuses-de-saisir}
+### Permettre aux joueur·euses de saisir {#letting-the-players-enter-something}
 
 Pour les objectifs où les joueur·euses pointent ou saisissent leurs résultats, l'assistant demande :
 
@@ -71,7 +71,7 @@ Pour les objectifs où les joueur·euses pointent ou saisissent leurs résultats
 
 Quand l'évènement n'a qu'un tournoi, l'assistant saute les questions sur les tournois, et les objectifs commencent directement par une page ou plusieurs.
 
-### Choisir le canal {#choisir-le-canal}
+### Choisir le canal {#choosing-the-channel}
 
 Chaque objectif se termine par le [canal]({% link docs/screens/display-controllers.fr.md %}) pour lequel l'écran est conçu. Un canal est une adresse que vous ouvrez une seule fois sur un affichage — un vidéoprojecteur, une télévision, une tablette —, après quoi vous choisissez depuis _Sharly Chess_ ce que l'affichage montre, sans retourner à l'appareil. Vous pouvez :
 
@@ -83,7 +83,7 @@ Ce que crée l'assistant est marqué comme **conçu pour** le canal : il est pr
 
 ---
 
-## Tout créer {#tout-créer}
+## Tout créer {#creating-everything}
 
 La dernière étape liste ce que les réponses vont créer : d'abord un nouveau canal, avec son nom, puis les écrans et les tournois qu'ils affichent, le menu ou l'écran rotatif avec son nom, et lequel d'entre eux est conçu pour le canal. À côté de **Retour** :
 

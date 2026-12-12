@@ -28,7 +28,7 @@ Lorsqu’il est activé pour un évènement, il :
 * Crée les établissements lors de l'import depuis ChessEvent et _Papi_
 * Inclut l’établissement dans les exports vers le site web de la _FFE_
 
-## Utilisation {#utilisation}
+## Utilisation {#usage}
 
 Pour profiter pleinement de ce module, commencez par télécharger la **base de données des établissements scolaires** sur votre machine via la section **_Sources de données_** de la barre latérale.
 
