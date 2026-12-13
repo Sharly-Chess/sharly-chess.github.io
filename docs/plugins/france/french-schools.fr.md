@@ -12,7 +12,7 @@ nav_order: 500
 {: .note }
 > :information_source: **Dépendance :** _FFE_
 
-Le module **Écoles françaises** est conçu pour aider les arbitres et organisateurs·rices à gérer les tournois des **Championnats scolaires**.
+Le module **Écoles françaises** est conçu pour aider les arbitres et organisateur·ices à gérer les tournois des **Championnats scolaires**.
 
 Lorsqu’il est activé pour un évènement, il :
 

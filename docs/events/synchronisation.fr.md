@@ -82,7 +82,7 @@ Le lien ne fonctionne que pour les événements individuels.
 
 ## Plusieurs ordinateurs sur un même événement {#several-computers-on-one-event}
 
-Plusieurs ordinateurs peuvent être connectés au même événement en même temps : les organisateur·rices qui gèrent les inscriptions, les arbitres qui dirigent chacun·e leurs tournois. Un ordinateur peut contenir tous les tournois de l’événement, ou seulement certains.
+Plusieurs ordinateurs peuvent être connectés au même événement en même temps : les organisateur·ices qui gèrent les inscriptions, les arbitres qui dirigent chacun·e leurs tournois. Un ordinateur peut contenir tous les tournois de l’événement, ou seulement certains.
 
 **Connectez chaque ordinateur séparément**, avec **Importer depuis Sharly-Chess.com**, plutôt que de copier le fichier de l’événement de l’un à l’autre (voir [copier un événement](#copying-an-event-to-another-computer) plus bas). Un ordinateur qui ne dirige que certains tournois peut supprimer les autres une fois l’événement importé : leurs joueur·euses restent inscrit·es sur le site. **Importer un tournoi Sharly-Chess.com** permet d’en récupérer un plus tard.
 
@@ -94,7 +94,7 @@ Le site est le point de rencontre : chaque ordinateur envoie ce qu’il a modif
 
 ### Un·e joueur·euse retiré·e en ligne après avoir joué {#a-player-removed-online-after-playing}
 
-Une inscription peut être annulée ou supprimée sur le site — par le·la joueur·euse, ou par un·e organisateur·rice sur un autre ordinateur — alors que le·la joueur·euse a déjà joué. L’ordinateur qui détient les appariements ne le·la retire pas de lui-même : le·la joueur·euse reste dans le tournoi tel·le quel·le, et **Joueur·euses retiré·es sur Sharly-Chess.com** le·la liste dans la fenêtre **Sharly-Chess.com**. Le menu **Transfert de données** affiche un badge d’erreur tant que chaque cas n’est pas traité :
+Une inscription peut être annulée ou supprimée sur le site — par le·la joueur·euse, ou par un·e organisateur·ice sur un autre ordinateur — alors que le·la joueur·euse a déjà joué. L’ordinateur qui détient les appariements ne le·la retire pas de lui-même : le·la joueur·euse reste dans le tournoi tel·le quel·le, et **Joueur·euses retiré·es sur Sharly-Chess.com** le·la liste dans la fenêtre **Sharly-Chess.com**. Le menu **Transfert de données** affiche un badge d’erreur tant que chaque cas n’est pas traité :
 
 - **Forfait définitif** déclare le·la joueur·euse forfait pour chaque ronde où rien n’est encore enregistré pour lui·elle ; les rondes déjà jouées, et les byes qu’il·elle avait demandés, sont conservés.
 - **Conserver** laisse le·la joueur·euse dans le tournoi et l’inscrit de nouveau sur le site à la prochaine synchronisation.

@@ -271,7 +271,7 @@ separator: true
 - Un seul _Sharly Chess_ fonctionne sur un dossier de données : le relancer ouvre celui qui tourne dans le navigateur au lieu de démarrer un second serveur sur un autre port, qui écrirait dans les mêmes évènements
 - Sous Windows, les données sont enregistrées dans les données locales des applications (`%LOCALAPPDATA%\Sharly Chess\data`) au lieu des Documents, que des services cloud comme OneDrive peuvent synchroniser et ainsi bloquer les évènements pendant que _Sharly Chess_ y écrit
   - Les données de l'ancien dossier par défaut sont déplacées au premier démarrage, l'ancien dossier étant supprimé une fois la copie vérifiée
-  - Un dossier choisi dans OneDrive, Google Drive, Dropbox ou iCloud Drive est déplacé si l'utilisateur·rice l'accepte
+  - Un dossier choisi dans OneDrive, Google Drive, Dropbox ou iCloud Drive est déplacé si l'utilisateur·ice l'accepte
 - Les paramètres de mise à jour de la fenêtre principale de l'application sont déplacés dans un nouvel onglet À propos
 - Fermer la fenêtre principale de l'application pendant que le serveur fonctionne demande une confirmation, puisque les navigateurs, les écrans et les autres ordinateurs ne peuvent alors plus joindre l'application
 
