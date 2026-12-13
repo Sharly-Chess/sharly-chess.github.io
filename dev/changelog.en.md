@@ -9,6 +9,11 @@ separator: true
 
 # Changelog
 
+## Version 5.3.7 - December 13, 2026
+- The championship pages, the lists of events and championships and more windows have a "Documentation" button
+- Clicking "Create a Prize Bracket" in the prizes tab creates the bracket again
+- In the Documents window, an error shown under a field goes away once the field is changed or the document is generated
+
 ## Version 5.3.6 - December 12, 2026
 - More windows and tabs of the administration link to their page of the documentation
 - In a team Swiss, a round unpaired after absent teams were given a bye can be paired again

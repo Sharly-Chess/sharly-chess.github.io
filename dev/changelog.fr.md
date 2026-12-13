@@ -9,6 +9,11 @@ separator: true
 
 # Changelog
 
+## Version 5.3.7 - 13 décembre 2026
+- Les pages des championnats, les listes des évènements et des championnats et davantage de fenêtres ont un bouton « Documentation »
+- Cliquer sur « Créer un groupe non cumulable » dans l'onglet des prix crée de nouveau le groupe
+- Dans la fenêtre Documents, une erreur affichée sous un champ disparaît dès que le champ est modifié ou que le document est généré
+
 ## Version 5.3.6 - 12 décembre 2026
 - Davantage de fenêtres et d'onglets de l'administration renvoient à leur page de la documentation
 - Dans un tournoi suisse par équipes, une ronde désappariée après l'attribution d'exemptions aux équipes absentes peut de nouveau être appariée
