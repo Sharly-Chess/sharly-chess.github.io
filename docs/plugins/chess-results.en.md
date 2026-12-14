@@ -66,7 +66,7 @@ Your computer's creator ID becomes yours on _Sharly-Chess.com_ if nobody holds i
 
 ## A restored or imported event
 
-A backup restored as a separate copy, or an event imported again, no longer knows its tournaments on _Chess-Results.com_, so that it does not update them by mistake. To update them again, use **Attach an existing tournament** in the _Chess-Results.com_ menu of each card: choose the tournament in the list of the tournaments of the event's owner (the list shows once you have chosen who the event uploads as), or give its number. The next upload updates that tournament, at the same address. A tournament already attached to another event on this computer is marked as such, so that you do not attach two events to it by mistake.
+A backup restored as a separate copy, a duplicated event, or an event imported again, no longer knows its tournaments on _Chess-Results.com_, so that it does not update them by mistake, nor who it uploads as: sign in to _Sharly-Chess.com_ from it again. To update the tournaments of the original rather than create new ones, use **Attach an existing tournament** in the _Chess-Results.com_ menu of each card: choose the tournament in the list of the tournaments of the event's owner (the list shows once you have chosen who the event uploads as), or give its number. The next upload updates that tournament, at the same address. A tournament already attached to another event on this computer is marked as such, so that you do not attach two events to it by mistake.
 
 ## A tournament deleted on _Chess-Results.com_
 

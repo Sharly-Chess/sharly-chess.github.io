@@ -66,7 +66,7 @@ L'identifiant de votre ordinateur devient le vôtre sur _Sharly-Chess.com_ si pe
 
 ## Un évènement restauré ou importé
 
-Une sauvegarde restaurée comme une copie séparée, ou un évènement importé de nouveau, ne connaît plus ses tournois sur _Chess-Results.com_, pour ne pas les mettre à jour par erreur. Pour les mettre de nouveau à jour, utilisez **Rattacher un tournoi existant** dans le menu _Chess-Results.com_ de chaque carte : choisissez le tournoi dans la liste des tournois du ou de la propriétaire de l'évènement (la liste s'affiche une fois choisi au nom de qui l'évènement est mis en ligne), ou indiquez son numéro. La prochaine mise en ligne met à jour ce tournoi, à la même adresse. Un tournoi déjà rattaché à un autre évènement de cet ordinateur est signalé, pour que vous n'y rattachiez pas deux évènements par erreur.
+Une sauvegarde restaurée comme une copie séparée, un évènement dupliqué, ou un évènement importé de nouveau, ne connaît plus ses tournois sur _Chess-Results.com_, pour ne pas les mettre à jour par erreur, ni au nom de qui il est mis en ligne : connectez-vous de nouveau à _Sharly-Chess.com_ depuis cette copie. Pour mettre à jour les tournois de l'original plutôt que d'en créer de nouveaux, utilisez **Rattacher un tournoi existant** dans le menu _Chess-Results.com_ de chaque carte : choisissez le tournoi dans la liste des tournois du ou de la propriétaire de l'évènement (la liste s'affiche une fois choisi au nom de qui l'évènement est mis en ligne), ou indiquez son numéro. La prochaine mise en ligne met à jour ce tournoi, à la même adresse. Un tournoi déjà rattaché à un autre évènement de cet ordinateur est signalé, pour que vous n'y rattachiez pas deux évènements par erreur.
 
 ## Un tournoi supprimé sur _Chess-Results.com_
 
