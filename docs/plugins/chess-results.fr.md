@@ -31,18 +31,18 @@ Chaque personne et chaque organisateur sur _Sharly-Chess.com_ a un identifiant d
 | Le ou la propriétaire de l'évènement, et la clé avec laquelle il met en ligne | Dans l'évènement, sur l'ordinateur |
 | L'identifiant de créateur·rice de chaque personne et organisateur | Sur _Sharly-Chess.com_ |
 | La liste des tournois mis en ligne pour chaque personne et organisateur | Sur _Sharly-Chess.com_ |
-| La liste des évènements connectés pour chaque personne et organisateur | Sur _Sharly-Chess.com_ |
+| La liste des évènements mis en ligne au nom de chaque personne et organisateur | Sur _Sharly-Chess.com_ |
 
-## Connecter un évènement à _Sharly-Chess.com_
+## Au nom de qui un évènement est mis en ligne
 
-Pour mettre en ligne un nouveau tournoi, l'évènement doit être connecté à _Sharly-Chess.com_, une fois :
+Les nouveaux tournois sont mis en ligne sur _Chess-Results.com_ au nom d'une personne ou d'un organisateur sur _Sharly-Chess.com_, pour pouvoir y être retrouvés si l'ordinateur ou l'évènement est perdu :
 
-- **Un évènement sur _Sharly-Chess.com_** est connecté tout seul, par son lien avec le site, à l'ouverture de la fenêtre _Chess-Results.com_. Il appartient à son organisateur : ses tournois sont mis en ligne pour l'organisateur, sous son identifiant de créateur·rice, sans rien à choisir.
-- **Tout autre évènement** se connecte avec le bouton **Connecter cet évènement à Sharly-Chess.com** de la fenêtre _Chess-Results.com_. Il ouvre le site dans votre navigateur ; une fois connecté·e, vous revenez à l'évènement et choisissez pour qui ses tournois sont mis en ligne : vous-même, ou l'un des organisateurs dont vous êtes arbitre. **Connecter** enregistre ce choix.
+- **Un évènement sur _Sharly-Chess.com_** est mis en ligne au nom de son organisateur, sous son identifiant de créateur·rice, sans connexion et sans rien à choisir.
+- **Tout autre évènement** : cliquez sur **Se connecter à Sharly-Chess.com** dans la fenêtre _Chess-Results.com_, une fois par évènement. Le site s'ouvre dans votre navigateur ; une fois connecté·e, vous revenez à l'évènement, choisissez **Mettre en ligne cet évènement au nom de** vous-même ou de l'un des organisateurs dont vous êtes arbitre, puis **Enregistrer**. La fenêtre affiche alors **Mis en ligne au nom de** avec le nom et l'identifiant de créateur·rice.
 
-L'évènement garde une clé qui lui permet de mettre en ligne pour ce ou cette propriétaire, et rien d'autre : votre connexion n'est pas gardée sur l'ordinateur. Deux évènements d'un même ordinateur peuvent donc être mis en ligne pour des personnes ou des organisateurs différents, et une copie du fichier de l'évènement envoyée à quelqu'un ne lui donne aucun accès à votre compte.
+L'évènement garde une clé qui lui permet de mettre en ligne au nom de cette personne ou de cet organisateur, et rien d'autre : votre connexion n'est pas gardée sur l'ordinateur. Deux évènements d'un même ordinateur peuvent donc être mis en ligne pour des personnes ou des organisateurs différents, et une copie du fichier de l'évènement envoyée à quelqu'un ne lui donne aucun accès à votre compte.
 
-Le ou la propriétaire peut être changé·e avec **Changer** tant qu'aucun tournoi de l'évènement n'est sur _Chess-Results.com_ ; ensuite, il ou elle ne peut plus changer.
+Ce choix peut être modifié avec **Changer** tant qu'aucun tournoi de l'évènement n'est sur _Chess-Results.com_ ; ensuite, il ne peut plus changer.
 
 Un tournoi déjà sur _Chess-Results.com_ continue d'être mis en ligne sans connexion : tout ce dont ses mises en ligne ont besoin est dans l'évènement.
 
@@ -52,7 +52,7 @@ Pour chaque tournoi, la fenêtre _Chess-Results.com_ affiche son numéro, son id
 
 Les tournois mis en ligne pour vous sont listés sur _Sharly-Chess.com_ dans **Compte** > **Tournois Chess-Results.com**, et ceux d'un organisateur sur sa page **Chess-Results.com**, avec l'identifiant de créateur·rice en haut. **Gérer** ouvre la page de gestion d'un tournoi sur _Chess-Results.com_, pour le modifier ou le supprimer, depuis n'importe quel ordinateur.
 
-La même page liste les évènements connectés pour mettre en ligne pour vous ou pour l'organisateur, avec qui les a connectés et leur dernière utilisation. Si un ordinateur ou un fichier d'évènement est perdu, **Révoquer** désactive sa clé : ses tournois restent sur _Chess-Results.com_, et l'évènement peut être connecté de nouveau.
+La même page liste les évènements mis en ligne à votre nom ou au nom de l'organisateur, avec qui l'a choisi et leur dernière utilisation. Si un ordinateur ou un fichier d'évènement est perdu, **Révoquer** désactive sa clé : ses tournois restent sur _Chess-Results.com_, et il suffit de se connecter de nouveau depuis l'évènement.
 
 ## Plusieurs ordinateurs sur le même évènement
 
@@ -60,13 +60,13 @@ Quand plusieurs ordinateurs ont le même évènement _Sharly-Chess.com_, le prem
 
 ## Les tournois mis en ligne avant la connexion
 
-Avant que _Sharly-Chess.com_ n'attribue les identifiants de créateur·rice, chaque ordinateur utilisait le sien. Un évènement connecté ajoute ses anciens tournois à la liste de son ou sa propriétaire. Pendant que vous êtes connecté·e pour connecter un évènement, la fenêtre _Chess-Results.com_ liste aussi les autres évènements de cet ordinateur dont les tournois ne sont encore dans aucune liste, et vous laisse connecter chacun pour la personne ou l'organisateur pour qui il a été mis en ligne : son organisateur sur _Sharly-Chess.com_ est proposé en premier, sinon vous-même. Les tournois gardent l'identifiant sous lequel ils ont été créés, et leurs pages sur _Chess-Results.com_ ne changent pas ; les arbitres du ou de la propriétaire choisi·e verront cet identifiant.
+Avant que _Sharly-Chess.com_ n'attribue les identifiants de créateur·rice, chaque ordinateur utilisait le sien. Une fois choisi au nom de qui un évènement est mis en ligne, ses anciens tournois sont aussi listés sur _Sharly-Chess.com_. Pendant que vous êtes connecté·e, la fenêtre _Chess-Results.com_ liste aussi les autres évènements de cet ordinateur dont les tournois ne peuvent pas encore être retrouvés sur _Sharly-Chess.com_, et vous laisse choisir au nom de qui chacun a été mis en ligne : son organisateur sur _Sharly-Chess.com_ est proposé en premier, sinon vous-même. Les tournois gardent l'identifiant sous lequel ils ont été créés, et leurs pages sur _Chess-Results.com_ ne changent pas ; les arbitres du ou de la propriétaire choisi·e verront cet identifiant.
 
 L'identifiant de votre ordinateur devient le vôtre sur _Sharly-Chess.com_ si personne ne l'a encore, pour que vos anciens tournois et les nouveaux le partagent. Il ne devient jamais celui d'un organisateur : les organisateurs ont toujours leur propre identifiant.
 
 ## Un évènement restauré ou importé
 
-Une sauvegarde restaurée comme une copie séparée, ou un évènement importé de nouveau, ne connaît plus ses tournois sur _Chess-Results.com_, pour ne pas les mettre à jour par erreur. Pour les mettre de nouveau à jour, utilisez **Rattacher un tournoi existant** dans le menu _Chess-Results.com_ de chaque carte : choisissez le tournoi dans la liste des tournois du ou de la propriétaire de l'évènement (l'évènement doit être connecté pour que la liste s'affiche), ou indiquez son numéro. La prochaine mise en ligne met à jour ce tournoi, à la même adresse. Un tournoi déjà rattaché à un autre évènement de cet ordinateur est signalé, pour que vous n'y rattachiez pas deux évènements par erreur.
+Une sauvegarde restaurée comme une copie séparée, ou un évènement importé de nouveau, ne connaît plus ses tournois sur _Chess-Results.com_, pour ne pas les mettre à jour par erreur. Pour les mettre de nouveau à jour, utilisez **Rattacher un tournoi existant** dans le menu _Chess-Results.com_ de chaque carte : choisissez le tournoi dans la liste des tournois du ou de la propriétaire de l'évènement (la liste s'affiche une fois choisi au nom de qui l'évènement est mis en ligne), ou indiquez son numéro. La prochaine mise en ligne met à jour ce tournoi, à la même adresse. Un tournoi déjà rattaché à un autre évènement de cet ordinateur est signalé, pour que vous n'y rattachiez pas deux évènements par erreur.
 
 ## Un tournoi supprimé sur _Chess-Results.com_
 
