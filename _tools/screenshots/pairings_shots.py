@@ -124,7 +124,7 @@ async def main():
             # Round 1, before pairing.
             await go(R(1))
             await shot('round-to-pair')
-            for i, name in enumerate(['BUSNEL Laurent', 'CASTILLA Thomas', 'BONNET Oscar']):
+            for i, name in enumerate(['VASSEUR Gaël', 'MOULIN Gaël', 'GUÉRIN Denis']):
                 await pg.locator('tr', has_text=name).first.locator('td').last.click()
                 await pg.wait_for_timeout(1500)
                 if i == 0:
@@ -176,7 +176,7 @@ async def main():
             await pg.wait_for_timeout(800)
 
             # A late arrival paired against the player waiting with the bye.
-            await pg.locator('tr', has_text='BUSNEL Laurent').first.locator('td').last.click()
+            await pg.locator('tr', has_text='VASSEUR Gaël').first.locator('td').last.click()
             await pg.wait_for_timeout(1800)
             await shot('late-arrival', '.modal.show .modal-content')
             await modal.locator('button', has_text=re.compile(re.escape(L('Pair as BLACK')))).first.click()

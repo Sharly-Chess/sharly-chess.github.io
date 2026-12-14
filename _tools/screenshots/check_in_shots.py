@@ -34,8 +34,8 @@ def L(s):
 
 HIDE = '#messages,#backup-message{display:none!important}'
 # The players of tournament A left absent, given a bye, or checked in.
-ABSENT = ['AUVRAY Honorine', 'BAILET Pierre', 'BALAJI Aaravamudhan']
-BYE = 'BAILLET Antoine'
+ABSENT = ['GAUTHIER Adèle', 'LEMAIRE Didier', 'JOHNSON Ben']
+BYE = 'MALLET Denis'
 
 
 async def main():

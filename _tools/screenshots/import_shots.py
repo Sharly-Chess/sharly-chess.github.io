@@ -47,13 +47,13 @@ DUVAL,Hugo,1987-11-02,M,FRA,Echiquier de Liffre,1735,,
 # A file of FIDE identifiers, with a name that differs from the database and
 # an identifier that is not in it.
 BY_ID = '''fide_id,last_name,mail
-653059891,ADAM,
-80473296,ALBESSARD,
-653008944,ALBESARD,
-672980,ALIAGA PEREZ,
-23731311,ALIDIS,myron@example.org
-652043681,ANDRE,
-999999990,DUPONT,
+381281071,THIBAULT,
+88035266,ROY,
+877831778,BRUNNET,
+632862,LEDUC,
+28256051,LECOMTE,marc@example.org
+433914081,LEMAIRE,
+999925052,DUPONT,
 '''
 
 

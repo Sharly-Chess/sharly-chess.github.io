@@ -79,7 +79,7 @@ async def main():
 
         # The player form, with made-up contact details.
         await go(f'/event/{uid}/players')
-        row = pg.locator('#players-table tbody tr[id^="player-"]').filter(has_text='CARNAC').first
+        row = pg.locator('#players-table tbody tr[id^="player-"]').filter(has_text='DEVAUX Gilles').first
         await row.locator('[data-sc-row-open]').first.click()
         await pg.wait_for_timeout(2000)
         for name, value in (('mail', 'player@my-chess-club.org'), ('phone', '+33 6 12 34 56 78'), ('date_of_birth', '2008-03-14')):
@@ -90,7 +90,7 @@ async def main():
 
         # The tournament record.
         await go(f'/event/{uid}/players')
-        row = pg.locator('#players-table tbody tr[id^="player-"]').filter(has_text='CARNAC').first
+        row = pg.locator('#players-table tbody tr[id^="player-"]').filter(has_text='DEVAUX Gilles').first
         await row.locator('[hx-get*="/record-modal/"]').last.click()
         await pg.wait_for_timeout(2000)
         await shot('record-window')

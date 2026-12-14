@@ -66,9 +66,25 @@ Each script works on a fresh copy of an example event:
        --example-events --locale en --federation FRA --theme dark --port 8099
    ```
 
-2. Copy the example event `liffre-2025-norme` to an event named `demo` in that
-   data folder. The script duplicates it, with its players only, before each
-   run.
+2. Stop the application, and copy the example event `liffre-2025-norme` to an
+   event named `demo` in that data folder. The script duplicates it, with its
+   players only, before each run.
+
+   Then replace the people of the data folder with made-up ones, and start the
+   application again:
+
+   ```
+   python anonymise.py /tmp/sc-data
+   ```
+
+   The example events are copies of real tournaments, and the FFE and FIDE
+   databases list real players: no real name may appear in the documentation.
+   `anonymise.py` gives every player, arbiter and organiser a made-up name,
+   FIDE ID, FFE licence and date of birth, and every club a made-up name, the
+   same in the events and in the databases; ratings, titles and results are
+   kept. Run it once only, on a fresh data folder. The names that the scripts
+   look for (such as the absent players of `check_in_shots.py`) are the
+   made-up ones.
 
 3. Capture the screenshots, once per language (here for the pairings pages):
 
