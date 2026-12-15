@@ -42,7 +42,7 @@ Les nouveaux tournois sont mis en ligne sur _Chess-Results.com_ au nom d'une per
 
 L'évènement garde une clé qui lui permet de mettre en ligne au nom de cette personne ou de cet organisateur, et rien d'autre : votre connexion n'est pas gardée sur l'ordinateur. Deux évènements d'un même ordinateur peuvent donc être mis en ligne pour des personnes ou des organisateurs différents, et une copie du fichier de l'évènement envoyée à quelqu'un ne lui donne aucun accès à votre compte.
 
-Ce choix peut être modifié avec **Changer** tant qu'aucun tournoi de l'évènement n'est sur _Chess-Results.com_ ; ensuite, il ne peut plus changer.
+Ce choix peut être modifié avec **Changer**. Une fois des tournois de l'évènement sur _Chess-Results.com_, ils gardent l'identifiant de créateur·ice sous lequel ils ont été créés : **Changer** les liste donc d'abord. Ceux qui ne sont pas terminés sont supprimés de _Chess-Results.com_ quand vous confirmez avec **Supprimer et choisir à nouveau**, et leur prochaine mise en ligne crée de nouveaux tournois. Un tournoi terminé depuis plus d'une semaine environ ne peut plus être supprimé sur _Chess-Results.com_ : cochez la case pour l'y laisser tel quel, et sa prochaine mise en ligne crée un nouveau tournoi.
 
 Un tournoi déjà sur _Chess-Results.com_ continue d'être mis en ligne sans connexion : tout ce dont ses mises en ligne ont besoin est dans l'évènement.
 
@@ -68,6 +68,8 @@ L'identifiant de votre ordinateur devient le vôtre sur _Sharly-Chess.com_ si pe
 
 Une sauvegarde restaurée comme une copie séparée, un évènement dupliqué, ou un évènement importé de nouveau, ne connaît plus ses tournois sur _Chess-Results.com_, pour ne pas les mettre à jour par erreur, ni au nom de qui il est mis en ligne : connectez-vous de nouveau à _Sharly-Chess.com_ depuis cette copie. Pour mettre à jour les tournois de l'original plutôt que d'en créer de nouveaux, utilisez **Rattacher un tournoi existant** dans le menu _Chess-Results.com_ de chaque carte : choisissez le tournoi dans la liste des tournois du ou de la propriétaire de l'évènement (la liste s'affiche une fois choisi au nom de qui l'évènement est mis en ligne), ou indiquez son numéro. La prochaine mise en ligne met à jour ce tournoi, à la même adresse. Un tournoi déjà rattaché à un autre évènement de cet ordinateur est signalé, pour que vous n'y rattachiez pas deux évènements par erreur.
 
-## Un tournoi supprimé sur _Chess-Results.com_
+## Supprimer un tournoi de _Chess-Results.com_
 
-Si vous supprimez un tournoi sur _Chess-Results.com_, utilisez **Oublier le tournoi Chess-Results.com** dans le menu _Chess-Results.com_ de sa carte : la prochaine mise en ligne crée un nouveau tournoi, à une nouvelle adresse.
+Utilisez **Supprimer de Chess-Results.com** dans le menu _Chess-Results.com_ de la carte du tournoi. Le tournoi est supprimé de _Chess-Results.com_ et sa mise en ligne automatique désactivée ; sa prochaine mise en ligne crée un nouveau tournoi, à une nouvelle adresse. _Chess-Results.com_ ne permet plus de supprimer un tournoi une semaine environ après sa fin : la fenêtre propose alors de l'oublier, en le laissant en ligne tel quel.
+
+À l'ouverture de la fenêtre _Chess-Results.com_, les tournois de l'évènement sont vérifiés sur _Chess-Results.com_. Un tournoi qui y a été supprimé, par exemple depuis sa page de configuration, est oublié : _Chess-Results.com_ donne son numéro au prochain tournoi créé, par n'importe qui, et ses liens mèneraient sinon au tournoi de quelqu'un d'autre. La fenêtre l'indique, et la prochaine mise en ligne crée un nouveau tournoi. Un tournoi terminé est signalé comme tel.

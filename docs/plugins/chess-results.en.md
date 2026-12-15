@@ -42,7 +42,7 @@ New tournaments are uploaded to _Chess-Results.com_ as a person or an organiser 
 
 The event keeps a key that lets it upload as that person or organiser, and nothing else: your sign-in is not kept on the computer. Two events on the same computer can therefore be uploaded for different people or organisers, and a copy of the event file sent to someone else gives them no access to your account.
 
-The choice can be changed with **Change** until a tournament of the event is on _Chess-Results.com_; after that, it can no longer change.
+The choice can be changed with **Change**. Once tournaments of the event are on _Chess-Results.com_, they keep the creator ID they were created under, so **Change** lists them first: those not finished are deleted from _Chess-Results.com_ when you confirm with **Delete and choose again**, and their next upload creates new tournaments. A tournament finished for more than about a week can no longer be deleted on _Chess-Results.com_: tick the box to leave it there as it is, and its next upload creates a new tournament.
 
 A tournament already on _Chess-Results.com_ keeps uploading without signing in: everything its uploads need is in the event.
 
@@ -68,6 +68,8 @@ Your computer's creator ID becomes yours on _Sharly-Chess.com_ if nobody holds i
 
 A backup restored as a separate copy, a duplicated event, or an event imported again, no longer knows its tournaments on _Chess-Results.com_, so that it does not update them by mistake, nor who it uploads as: sign in to _Sharly-Chess.com_ from it again. To update the tournaments of the original rather than create new ones, use **Attach an existing tournament** in the _Chess-Results.com_ menu of each card: choose the tournament in the list of the tournaments of the event's owner (the list shows once you have chosen who the event uploads as), or give its number. The next upload updates that tournament, at the same address. A tournament already attached to another event on this computer is marked as such, so that you do not attach two events to it by mistake.
 
-## A tournament deleted on _Chess-Results.com_
+## Deleting a tournament from _Chess-Results.com_
 
-If you delete a tournament on _Chess-Results.com_, use **Forget the Chess-Results.com tournament** in the _Chess-Results.com_ menu of its card: the next upload creates a new tournament, at a new address.
+Use **Delete from Chess-Results.com** in the _Chess-Results.com_ menu of the tournament's card. The tournament is deleted from _Chess-Results.com_ and its automatic upload turned off; its next upload creates a new tournament, at a new address. _Chess-Results.com_ no longer lets a tournament be deleted about a week after it ends: the window then offers to forget it, leaving it online as it is.
+
+When the _Chess-Results.com_ window opens, it checks the event's tournaments on _Chess-Results.com_. A tournament deleted there, for example from its settings page, is forgotten: _Chess-Results.com_ gives its number to the next tournament created, by anyone, so its links would otherwise lead to someone else's tournament. The window says so, and the next upload creates a new tournament. A finished tournament is shown as such.
