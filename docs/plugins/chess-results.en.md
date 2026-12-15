@@ -70,4 +70,4 @@ A backup restored as a separate copy, a duplicated event, or an event imported a
 
 ## A tournament deleted on _Chess-Results.com_
 
-If you delete a tournament on _Chess-Results.com_, use **Upload as a new tournament** in the _Chess-Results.com_ menu of its card: the next upload creates a new tournament, at a new address.
+If you delete a tournament on _Chess-Results.com_, use **Forget the Chess-Results.com tournament** in the _Chess-Results.com_ menu of its card: the next upload creates a new tournament, at a new address.

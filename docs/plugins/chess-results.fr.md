@@ -70,4 +70,4 @@ Une sauvegarde restaurée comme une copie séparée, un évènement dupliqué, o
 
 ## Un tournoi supprimé sur _Chess-Results.com_
 
-Si vous supprimez un tournoi sur _Chess-Results.com_, utilisez **Mettre en ligne comme un nouveau tournoi** dans le menu _Chess-Results.com_ de sa carte : la prochaine mise en ligne crée un nouveau tournoi, à une nouvelle adresse.
+Si vous supprimez un tournoi sur _Chess-Results.com_, utilisez **Oublier le tournoi Chess-Results.com** dans le menu _Chess-Results.com_ de sa carte : la prochaine mise en ligne crée un nouveau tournoi, à une nouvelle adresse.
