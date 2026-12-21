@@ -9,6 +9,36 @@ separator: true
 
 # Changelog
 
+## Version 5.3.8 - 21 décembre 2026
+- Sous Windows, le fichier de journal continue d'être écrit lorsqu'un autre programme le garde ouvert
+- Les fichiers envoyés avec un formulaire sont supprimés avec leur dossier temporaire
+- L'application refuse les requêtes que lui envoient les pages web d'autres sites
+- Sous Windows, le fichier d'une mise à jour est vérifié avant d'être installé
+- La ligne de version et de copyright est écrite plus tôt dans la console
+- La page d'erreur d'un évènement ou d'une adresse inconnus est de nouveau affichée au lieu d'une erreur interne du serveur
+- L'export d'un évènement ne contient plus aucun mot de passe, et est réservé à celles et ceux qui gèrent les évènements
+- Le formulaire de l'évènement peut de nouveau être enregistré par un compte autorisé à modifier l'évènement mais pas à le renommer
+- Chaque action et chaque fenêtre demande la permission correspondante du compte, pour le tournoi concerné
+- Après trois mots de passe erronés, un ordinateur doit attendre une minute avant de tenter de se connecter à nouveau
+- Le mot de passe _ChessEvent_ et la connexion du téléversement personnalisé ne sont affichés qu'à celles et ceux qui peuvent modifier l'évènement
+- Un nom ou une note commençant comme une formule est écrit comme du texte dans les exports pour tableurs
+- « Supprimer les joueur·euses non apparié·es » liste les joueur·euses et demande une confirmation
+- Les joueur·euses exporté·es au format CSV sont lu·es correctement par _Excel_
+- Le bouton Apparier apparie et publie la ronde par défaut
+- Les erreurs des fenêtres de modification des écrans sont affichées dans la langue de l'utilisateur·ice
+- Le menu qui envoie un écran sur un canal indique les écrans qui permettent une saisie et reste dans la fenêtre
+- La fenêtre de connexion d'un appareil à un canal a des boutons pour copier les adresses
+- Le message qui défile en bas des écrans avance régulièrement
+- Un rotatif sans écran affiche une page d'attente au lieu d'une erreur interne du serveur
+- L'image d'un écran image peut être changée ou retirée après le téléversement d'une image
+- Les chevalets de table peuvent afficher les couleurs des deux joueur·euses
+- Les chevalets et les fiches d'appariement d'un match par équipes sont numérotés par table et par échiquier
+- Dans l'éditeur de cartes, la couleur de chaque joueur·euse des fiches d'appariement est un « Carré de couleur »
+- Importer un fichier _Papi_ dont le nom contient des accents n'écrit plus d'erreur sous Windows
+- Un tournoi dont des joueur·euses ont des numéros de licence mal formés peut de nouveau être exporté vers _Papi_ et envoyé sur le site de la _FFE_
+- Un évènement lié à _Sharly-Chess.com_ prend son option « Compétition scolaire » des réglages du site
+- Les joueur·euses d'un évènement scolaire importé de _Sharly-Chess.com_ ont tout de suite leur établissement scolaire
+
 ## Version 5.3.7 - 13 décembre 2026
 - Les pages des championnats, les listes des évènements et des championnats et davantage de fenêtres ont un bouton « Documentation »
 - Cliquer sur « Créer un groupe non cumulable » dans l'onglet des prix crée de nouveau le groupe

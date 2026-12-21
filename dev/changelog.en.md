@@ -9,6 +9,36 @@ separator: true
 
 # Changelog
 
+## Version 5.3.8 - December 21, 2026
+- On Windows, the log file goes on being written when another program holds it open
+- The files sent with a form are removed together with their temporary folder
+- The application refuses the requests sent to it by the web pages of other sites
+- On Windows, the file of an update is checked before it is installed
+- The version and copyright line is written to the console sooner
+- The error page of an unknown event or address is shown again instead of an internal server error
+- An event export no longer holds any password, and is reserved to those who manage the events
+- The event form can be saved again by an account that may update the event but not rename it
+- Every action and window asks for the matching permission of the staff account, for the tournament concerned
+- After three wrong passwords, a computer has to wait one minute before trying to log in again
+- The _ChessEvent_ password and the custom upload connection are shown only to those who can update the event
+- A name or a note starting like a formula is written as text in the spreadsheet exports
+- "Delete unpaired players" lists the players and asks for a confirmation
+- The players exported in CSV format are read correctly by _Excel_
+- The Pair button pairs and publishes the round by default
+- The errors of the screen edit windows are shown in the language of the user
+- The menu sending a screen to a channel tells which screens take entries and stays within the window
+- The window connecting a device to a channel has buttons to copy the addresses
+- The message scrolling at the bottom of the screens moves steadily
+- A rotator with no screen shows a waiting page instead of an internal server error
+- The image of an image screen can be changed or removed after an image was uploaded
+- The board cards can show the colours of the two players
+- The board and pairing cards of a team match are numbered by table and board
+- In the card editor, the colour of each player of the pairing cards is a "Colour square"
+- Importing a _Papi_ file whose name holds accents no longer writes an error on Windows
+- A tournament whose players have malformed licence numbers can be exported to _Papi_ and uploaded to the _FFE_ website again
+- An event linked to _Sharly-Chess.com_ takes its "School competition" option from the site
+- The players of a school event imported from _Sharly-Chess.com_ have their school at once
+
 ## Version 5.3.7 - December 13, 2026
 - The championship pages, the lists of events and championships and more windows have a "Documentation" button
 - Clicking "Create a Prize Bracket" in the prizes tab creates the bracket again
