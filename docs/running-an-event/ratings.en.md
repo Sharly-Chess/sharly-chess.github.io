@@ -63,7 +63,7 @@ The players whose ratings differ are listed with their tournament rating and off
 | **Ratings the lists now give differently** | The lists give these players another rating. They are ticked: the new ratings are applied. |
 | **Ratings set by the arbiter** | The arbiter corrected these ratings, or typed a value. They are not ticked: these players keep the arbiter's value unless you select them to take the value of the lists. A typed value that no list gives shows _No list rates the player_. |
 
-A change of source, version or K coefficient alone, without a change of rating, is applied without asking; the window counts these players. Players missing from the lists are named under **Not found in the lists**.
+When all the ratings are up to date, **Update** is disabled. It stays enabled when only a K coefficient changes: the window counts the players concerned, and updating records their new coefficient without changing their ratings. A change of source or version alone is not reported: it is recorded with the next update. Players missing from the lists are named under **Not found in the lists**.
 
 {: .tip }
 > :point_right: The reminder shown before pairing round 1, or the first round of a new period, offers the same **Update** menu.

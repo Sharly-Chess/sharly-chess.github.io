@@ -63,7 +63,7 @@ Les joueur·euses dont les classements diffèrent sont listé·es avec leur clas
 | **Classements différents selon les listes utilisées** | Les listes donnent un autre classement à ces joueur·euses. Ces joueur·euses sont coché·es : les nouveaux classements sont appliqués. |
 | **Classements saisis par l'arbitre** | L'arbitre a corrigé ces classements, ou saisi une valeur. Ces joueur·euses ne sont pas coché·es : ils·elles gardent la valeur de l'arbitre, sauf si vous les sélectionnez pour prendre la valeur des listes. Une valeur saisie qu'aucune liste ne donne affiche _Aucune liste ne classe le·la joueur·euse_. |
 
-Un simple changement de source, de version ou de coefficient K, sans changement de classement, est appliqué sans confirmation ; la fenêtre indique le nombre de joueur·euses concerné·es. Les joueur·euses absent·es des listes sont nommé·es sous **Introuvables dans les listes**.
+Lorsque tous les classements sont à jour, **Mettre à jour** est désactivé. Le bouton reste actif lorsque seul un coefficient K change : la fenêtre indique le nombre de joueur·euses concerné·es, et la mise à jour enregistre leur nouveau coefficient sans modifier leurs classements. Un simple changement de source ou de version n'est pas signalé : il est enregistré avec la prochaine mise à jour. Les joueur·euses absent·es des listes sont nommé·es sous **Introuvables dans les listes**.
 
 {: .tip }
 > :point_right: Le rappel affiché avant l'appariement de la ronde 1, ou de la première ronde d'une nouvelle période, propose le même menu **Mettre à jour**.
