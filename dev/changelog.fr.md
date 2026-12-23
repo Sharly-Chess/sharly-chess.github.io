@@ -9,6 +9,16 @@ separator: true
 
 # Changelog
 
+## Version 5.3.9 - 23 décembre 2026
+- Le bouton « Mettre à jour » de la mise à jour des classements est désactivé lorsque tous les classements sont à jour
+- Les pages d'un écran de pointage paginé contiennent le nombre de joueur·euses (ou d'équipes) choisi par page, au lieu du double
+- Un canal qui affiche une seule page d'un écran paginé indique l'intervalle de cette page
+- Les écrans de pointage affichent les byes de la ronde en cours jusqu'à la fin de celle-ci
+- La fenêtre de choix des écrans d'un chronomètre indique les écrans qui permettent une saisie
+- Un écran de pointage paginé se limite aux joueur·euses (ou aux équipes) sélectionné·es dans son formulaire
+- Une synchronisation avec _Sharly-Chess.com_ ne remplace plus une date de naissance complète par la seule année
+- Un tournoi dont des joueur·euses licencié·es n'ont pas de date de naissance complète ne peut plus être exporté vers _Papi_ ni envoyé sur le site de la _FFE_
+
 ## Version 5.3.8 - 21 décembre 2026
 - Sous Windows, le fichier de journal continue d'être écrit lorsqu'un autre programme le garde ouvert
 - Les fichiers envoyés avec un formulaire sont supprimés avec leur dossier temporaire

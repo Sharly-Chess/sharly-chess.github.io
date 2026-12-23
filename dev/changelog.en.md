@@ -9,6 +9,16 @@ separator: true
 
 # Changelog
 
+## Version 5.3.9 - December 23, 2026
+- The "Update" button of the ratings update is disabled when all the ratings are up to date
+- The pages of a paged check-in screen hold the number of players (or teams) set as rows per page, instead of twice as many
+- A channel showing a single page of a paged screen names the range of that page
+- The check-in screens show the byes of the round in play until it is finished
+- The window choosing the screens of a timer tells which screens take entries
+- A paged check-in screen keeps to the players (or teams) selected in its form
+- A synchronisation with _Sharly-Chess.com_ no longer replaces a full date of birth with the year alone
+- A tournament whose licensed players have no full date of birth can no longer be exported to _Papi_ nor uploaded to the _FFE_ website
+
 ## Version 5.3.8 - December 21, 2026
 - On Windows, the log file goes on being written when another program holds it open
 - The files sent with a form are removed together with their temporary folder
