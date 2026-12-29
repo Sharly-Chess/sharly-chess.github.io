@@ -33,7 +33,7 @@ L'assistant commence par le choix d'un objectif :
 > - <i class="bi-pencil-square"></i> **Permettre aux joueur·euses de saisir leurs résultats** – sur un ordinateur ou une tablette en libre accès pour les joueur·euses.
 > - <i class="bi-trophy"></i> **Afficher le classement** – le classement, la grille américaine ou, pour les toutes-rondes, la grille.
 
-Les écrans d'appariements par ordre alphabétique n'existent pas dans un évènement par équipes : cet objectif n'y est donc pas proposé. Sous les objectifs, l'assistant cite les autres types d'écrans — les derniers résultats, l'image, et ceux qu'ajoutent les plugins —, qui se créent directement depuis le menu **Créer un écran**.
+Les écrans d'appariements par ordre alphabétique n'existent pas dans un évènement par équipes : cet objectif n'y est donc pas proposé. Sous les objectifs, l'assistant cite les autres types d'écrans — les derniers résultats, l'image, le diaporama, et ceux qu'ajoutent les plugins —, qui se créent directement depuis le menu **Créer un écran**.
 
 ---
 

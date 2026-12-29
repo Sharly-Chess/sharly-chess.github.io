@@ -30,4 +30,4 @@ Permet la saisie des résultats sur tout écran public acceptant la saisie (hér
 ### 🟢 SPE Visualisation
 Autorise l'accès aux écrans publics.
 
-<!-- Généré par le script generate_access_levels_doc.py (2026-12-09 20:18) -->
+<!-- Généré par le script generate_access_levels_doc.py (2026-12-29 13:48) -->

@@ -9,7 +9,7 @@ nav_order: 200
 
 # Écrans
 
-Un écran est une page web qui affiche un type d'information : les appariements, les derniers résultats, le classement, le pointage, une grille toutes-rondes ou une image. Il l'affiche soit sur une page, qui peut contenir plusieurs tournois, soit sur plusieurs pages pour un seul tournoi. Les écrans se créent et se listent dans l'onglet **Affichage → Écrans**.
+Un écran est une page web qui affiche un type d'information : les appariements, les derniers résultats, le classement, le pointage, une grille toutes-rondes, une image ou un diaporama. Il l'affiche soit sur une page, qui peut contenir plusieurs tournois, soit sur plusieurs pages pour un seul tournoi. Les écrans se créent et se listent dans l'onglet **Affichage → Écrans**.
 
 Un écran peut être affiché seul, dans autant d'[écrans rotatifs]({% link docs/screens/rotators.fr.md %}) et de [menus]({% link docs/screens/menus.fr.md %}) que vous le souhaitez, et par des [canaux]({% link docs/screens/display-controllers.fr.md %}). Voir [Comment tout s'articule]({% link docs/screens/index.fr.md %}#how-it-fits-together).
 
@@ -17,7 +17,7 @@ Un écran peut être affiché seul, dans autant d'[écrans rotatifs]({% link doc
 
 ## Types d'écran {#screen-types}
 
-_Sharly Chess_ propose sept types d'écran :
+_Sharly Chess_ propose huit types d'écran :
 
 {: .icon-list }
 > - <i class="bi-check-square"></i> **Pointage** – les joueur·euses d'un tournoi, qui peuvent se pointer elles et eux-mêmes si l'écran le permet.
@@ -27,6 +27,7 @@ _Sharly Chess_ propose sept types d'écran :
 > - <i class="bi-trophy"></i> **Classement** – le classement actuel, éventuellement sous forme de grille américaine.
 > - <i class="bi-grid-3x3"></i> **Grille toutes-rondes** – chaque joueur·euse d'un toutes-rondes face à tou·tes les autres, avec les résultats et les rondes restant à jouer.
 > - <i class="bi-image"></i> **Image** – une image issue d'un fichier ou du web.
+> - <i class="bi-images"></i> **Diaporama** – une série d'images affichées l'une après l'autre. Voir [Diaporamas]({% link docs/screens/sliders.fr.md %}).
 
 Les écrans d'appariements et de classement d'un tournoi qui n'a pas encore commencé attendent sa première ronde. Pour les préparer avant, utilisez les [données fictives]({% link docs/screens/index.fr.md %}#fake-data).
 

@@ -108,7 +108,7 @@ data/
 │   ├── logs/            # The log of the application
 │   └── tmp/             # Temporary files
 ├── archives/            # The archived events
-├── custom/              # Your own files, such as place card templates
+├── custom/              # Your own files, such as place card templates and sliders
 └── data_sources/        # The player databases
 ```
 

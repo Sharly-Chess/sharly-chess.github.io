@@ -9,7 +9,7 @@ nav_order: 200
 
 # Screens
 
-A screen is a web page showing one kind of information: the pairings, the last results, the ranking, the check-in, a round-robin grid or an image. It shows it either on one page, which can hold several tournaments, or over several pages for a single tournament. Screens are created and listed on the **Display → Screens** tab.
+A screen is a web page showing one kind of information: the pairings, the last results, the ranking, the check-in, a round-robin grid, an image or a slider. It shows it either on one page, which can hold several tournaments, or over several pages for a single tournament. Screens are created and listed on the **Display → Screens** tab.
 
 A screen can be shown on its own, in any number of [rotators]({% link docs/screens/rotators.en.md %}) and [menus]({% link docs/screens/menus.en.md %}), and through [channels]({% link docs/screens/display-controllers.en.md %}). See [How it fits together]({% link docs/screens/index.en.md %}#how-it-fits-together).
 
@@ -17,7 +17,7 @@ A screen can be shown on its own, in any number of [rotators]({% link docs/scree
 
 ## Screen types {#screen-types}
 
-_Sharly Chess_ offers seven screen types:
+_Sharly Chess_ offers eight screen types:
 
 {: .icon-list }
 > - <i class="bi-check-square"></i> **Check-in** – the players of a tournament, who can check in themselves if the screen allows it.
@@ -27,6 +27,7 @@ _Sharly Chess_ offers seven screen types:
 > - <i class="bi-trophy"></i> **Ranking** – the current standings, optionally as a cross-table.
 > - <i class="bi-grid-3x3"></i> **Round-robin grid** – every player of a round robin against every other, with the results and the rounds still to play.
 > - <i class="bi-image"></i> **Image** – an image from a file or from the web.
+> - <i class="bi-images"></i> **Slider** – a series of images shown one after the other. See [Sliders]({% link docs/screens/sliders.en.md %}).
 
 The pairings and ranking screens of a tournament that has not started yet wait for its first round. To set them up before then, use the [fake data]({% link docs/screens/index.en.md %}#fake-data).
 

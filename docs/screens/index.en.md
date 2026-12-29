@@ -19,7 +19,7 @@ Everything is set up from the **Display** entry of the event's side menu. While 
 {: .icon-list }
 > - <i class="bi-signpost-split"></i> **Guide** – an interactive example of how it all fits together, with the [setup assistant]({% link docs/screens/setup-assistant.en.md %}) and a button to create each kind of item.
 > - <i class="bi-box-arrow-in-right"></i> **[Channels]({% link docs/screens/display-controllers.en.md %})** – optional: devices whose content you change from the arbiter's computer.
-> - <i class="bi-window"></i> **[Screens]({% link docs/screens/screens.en.md %})** – what is shown: pairings, results, rankings, check-in, a round-robin grid or an image, on one page or over several pages.
+> - <i class="bi-window"></i> **[Screens]({% link docs/screens/screens.en.md %})** – what is shown: pairings, results, rankings, check-in, a round-robin grid, an image or a [slider]({% link docs/screens/sliders.en.md %}), on one page or over several pages.
 > - <i class="bi-repeat"></i> **[Rotators]({% link docs/screens/rotators.en.md %})** – optional: several screens shown in turn, automatically.
 > - <i class="bi-list-nested"></i> **[Menus]({% link docs/screens/menus.en.md %})** – optional: screens that people tap between.
 > - <i class="bi-clock"></i> **[Timers]({% link docs/screens/timers.en.md %})** – optional: countdowns shown on the screens and rotators.
@@ -37,7 +37,7 @@ There are two questions to answer: **what to show**, and **how it reaches a devi
 
 ### What to show {#what-to-show}
 
-Everything starts with a **screen**. A screen shows one kind of information — the pairings, the last results, the ranking, the check-in, a round-robin grid or an image — in one of two ways:
+Everything starts with a **screen**. A screen shows one kind of information — the pairings, the last results, the ranking, the check-in, a round-robin grid, an image or a slider — in one of two ways:
 
 - **one page, several tournaments**: you choose what goes on the page, which can mix several tournaments. Use it when everything fits on one page;
 - **one tournament over several pages**: _Sharly Chess_ splits the tournament over as many pages as needed, and the pages turn by themselves. Use it when one tournament is too long for one page.

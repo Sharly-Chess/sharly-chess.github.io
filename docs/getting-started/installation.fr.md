@@ -108,7 +108,7 @@ data/
 │   ├── logs/            # Le log de l'application
 │   └── tmp/             # Les fichiers temporaires
 ├── archives/            # Les évènements archivés
-├── custom/              # Vos propres fichiers, comme les modèles de chevalets
+├── custom/              # Vos propres fichiers, comme les modèles de chevalets et les diaporamas
 └── data_sources/        # Les bases de joueur·euses
 ```
 

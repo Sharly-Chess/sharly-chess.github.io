@@ -26,6 +26,8 @@ To create one yourself, click **Create a rotator** on the **Display → Rotators
 
 Then click the rotator's **Screens** button to choose what it shows. The **+ Screens** button opens a single list holding the screens on one page and over several pages, grouped by screen type; each screen carries a badge for the channels it is designed for and, if it has several pages, its number of pages. Choose as many as you like — the same screen can even appear twice — and drag them to set their order.
 
+The [slider]({% link docs/screens/sliders.en.md %}) screens are not in the list: they already change their images by themselves.
+
 When the rotator reaches a **screen over several pages**, it shows each of its pages in turn. Each page is shown for that screen's **seconds per page**, if it sets one, and otherwise for the rotator's delay.
 
 {: .warning }

@@ -79,7 +79,7 @@ Automatic detection and calculation of GM, IM, WGM and WIM norms following the f
 _Sharly Chess_ includes a built-in web server offering a full set of screens for public display and result entry.
 
 - **Guide** — the first tab of the Display section explains how screens, rotators, menus, channels and timers fit together, with an interactive example. See [How it fits together]({% link docs/screens/index.en.md %}#how-it-fits-together).
-- **Screen types** — check-in, pairings by board or by player, last results, ranking and cross-table, round-robin grid, and images, on one page or split automatically over several pages. Check-in and pairings screens can accept check-ins and results from players.
+- **Screen types** — check-in, pairings by board or by player, last results, ranking and cross-table, round-robin grid, images and [sliders]({% link docs/screens/sliders.en.md %}), on one page or split automatically over several pages. Check-in and pairings screens can accept check-ins and results from players.
 - **Rotators** — auto-cycling sequences for unattended displays. See [Rotators]({% link docs/screens/rotators.en.md %}).
 - **Menus** — see [Menus]({% link docs/screens/menus.en.md %}).
 - **Channels** — optional: any device, plugged into the arbiter's computer or on the network, can follow a channel, and you choose what the channel shows from the arbiter's computer: a screen, one of its pages, a rotator or a menu. See [Channels]({% link docs/screens/display-controllers.en.md %}).
