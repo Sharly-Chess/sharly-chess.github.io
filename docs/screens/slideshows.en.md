@@ -20,7 +20,7 @@ There are two things to tell apart:
 
 ## Showing a slideshow {#showing-a-slideshow}
 
-Click **Create a screen** on the **Display → Screens** tab, choose the <i class="bi-images"></i> **Slideshow** type, then the slideshow to show. If there is none yet, the **Slideshows** button, beside the list, opens the page where you [create one](#creating-a-slideshow).
+Click **Create a screen** on the **Display → Screens** tab, choose the <i class="bi-images"></i> **Slideshow** type, then the slideshow to show. If there is none yet, the <i class="bi-images"></i> button, beside the list, opens the page where you [create one](#creating-a-slideshow).
 
 When you choose the slideshow, the screen takes its settings, and you can then change them for this screen only:
 
@@ -29,6 +29,8 @@ When you choose the slideshow, the screen takes its settings, and you can then c
 - **Delay (seconds)** — how long each image is shown, 15 seconds unless you change it;
 - **Random order** — instead of the order of the slideshow. An image is only shown again once a quarter of the images have been shown since;
 - **Background of the images** — what fills the screen around an image that has not the same shape: a **blurred** copy of the image, which is the choice made unless you change it, a colour **set from the images**, that of the edges of each one, or **a single background colour** for all of them, white unless you choose another one.
+
+The **Preview**, beside the settings, plays the slideshow the way they say, as in the [editor of the slideshows](#previewing-a-slideshow).
 
 On an existing screen, changing the settings of the slideshow does not change those of the screen. To take them, click **Default values of the slideshow**, on the right of **Layout**. With [Live update]({% link docs/screens/screens.en.md %}#live-update) turned on, the devices showing the screen follow your changes as you make them.
 
@@ -41,12 +43,12 @@ A slideshow screen is opened, put in a [menu]({% link docs/screens/menus.en.md %
 
 ## Creating a slideshow {#creating-a-slideshow}
 
-The slideshows are managed on a page of their own, opened with the **Slideshows** link of the sidebar, or with the **Slideshows** button in the window of a slideshow screen. Since they are shared by all the events, only the organisers can open it: see the [access levels]({% link docs/network/access-levels.en.md %}). Those who only manage the screens choose among the existing slideshows.
+The slideshows are managed on a page of their own, opened with the **Slideshows** link of the sidebar, or with the <i class="bi-images"></i> button in the window of a slideshow screen. Since they are shared by all the events, only the organisers can open it: see the [access levels]({% link docs/network/access-levels.en.md %}). Those who only manage the screens choose among the existing slideshows.
 
 Click **New slideshow** and give it a name. You can then fill in:
 
 - its **Properties** — its name, a description and its creator, shown on its card in the list of the slideshows;
-- the **Presentation (default values)** — the columns, the rows and the background of the images;
+- the **Layout (default values)** — the columns, the rows and the background of the images;
 - the **Image sequence (default values)** — the transition, the delay and the random order.
 
 The default values are the settings a new slideshow screen starts with, described [above](#showing-a-slideshow).

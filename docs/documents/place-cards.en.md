@@ -24,7 +24,7 @@ This page explains how to create and customize your own templates.
 
 ## The place card editor {#the-place-card-editor}
 
-Place card templates are managed from the **Templates** button next to the template selector, in the place cards section of the [Documents]({% link docs/documents/index.en.md %}) dialog, or from the **Templates** link of the sidebar, shown to those who can change the settings of the application. Templates are shared by all events.
+Place card templates are managed from the <i class="bi-person-vcard"></i> button next to the template selector, in the place cards section of the [Documents]({% link docs/documents/index.en.md %}) dialog, or from the **Templates** link of the sidebar, shown to those who can change the settings of the application. Templates are shared by all events.
 
 The **template library** lists the **built-in templates**, which cannot be edited, and your **custom templates**. From there you can:
 

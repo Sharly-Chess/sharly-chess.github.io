@@ -20,7 +20,7 @@ Il faut distinguer deux choses :
 
 ## Afficher un diaporama {#showing-a-slideshow}
 
-Cliquez sur **Créer un écran** dans l'onglet **Affichage → Écrans**, choisissez le type <i class="bi-images"></i> **Diaporama**, puis le diaporama à afficher. S'il n'y en a pas encore, le bouton **Diaporamas**, à côté de la liste, ouvre la page où vous pouvez [en créer un](#creating-a-slideshow).
+Cliquez sur **Créer un écran** dans l'onglet **Affichage → Écrans**, choisissez le type <i class="bi-images"></i> **Diaporama**, puis le diaporama à afficher. S'il n'y en a pas encore, le bouton <i class="bi-images"></i>, à côté de la liste, ouvre la page où vous pouvez [en créer un](#creating-a-slideshow).
 
 Quand vous choisissez le diaporama, l'écran reprend ses réglages, que vous pouvez ensuite modifier pour cet écran seulement :
 
@@ -29,6 +29,8 @@ Quand vous choisissez le diaporama, l'écran reprend ses réglages, que vous pou
 - **Délai (secondes)** — la durée d'affichage de chaque image, 15 secondes si vous ne la changez pas ;
 - **Ordre aléatoire** — au lieu de l'ordre du diaporama. Une image n'est réaffichée qu'une fois qu'un quart des images a été affiché depuis ;
 - **Fond des images** — ce qui remplit l'écran autour d'une image qui n'a pas les mêmes proportions : une copie **floutée** de l'image, choix retenu si vous ne le changez pas, une couleur **définie à partir des images**, celle des bords de chacune, ou **une couleur de fond unique** pour toutes, le blanc si vous n'en choisissez pas une autre.
+
+L'**Aperçu**, à côté des réglages, joue le diaporama comme ils l'indiquent, comme dans l'[éditeur des diaporamas](#previewing-a-slideshow).
 
 Sur un écran existant, modifier les réglages du diaporama ne change pas ceux de l'écran. Pour les reprendre, cliquez sur **Valeurs par défaut du diaporama**, à droite de **Mise en page**. Quand la [mise à jour en temps réel]({% link docs/screens/screens.fr.md %}#live-update) est activée, les appareils qui affichent l'écran suivent vos modifications au fur et à mesure.
 
@@ -41,12 +43,12 @@ Un écran diaporama s'ouvre, se place dans un [menu]({% link docs/screens/menus.
 
 ## Créer un diaporama {#creating-a-slideshow}
 
-Les diaporamas se gèrent sur une page à part, ouverte avec le lien **Diaporamas** du menu de gauche, ou avec le bouton **Diaporamas** de la fenêtre d'un écran diaporama. Comme ils sont communs à tous les évènements, seul·es les organisateur·ices peuvent l'ouvrir : voir les [niveaux d'accès]({% link docs/network/access-levels.fr.md %}). Les personnes qui ne gèrent que les écrans choisissent parmi les diaporamas existants.
+Les diaporamas se gèrent sur une page à part, ouverte avec le lien **Diaporamas** du menu de gauche, ou avec le bouton <i class="bi-images"></i> de la fenêtre d'un écran diaporama. Comme ils sont communs à tous les évènements, seul·es les organisateur·ices peuvent l'ouvrir : voir les [niveaux d'accès]({% link docs/network/access-levels.fr.md %}). Les personnes qui ne gèrent que les écrans choisissent parmi les diaporamas existants.
 
 Cliquez sur **Nouveau diaporama** et donnez-lui un nom. Vous pouvez ensuite remplir :
 
 - ses **Propriétés** — son nom, une description et sa création (qui l'a créé), affichés sur sa carte dans la liste des diaporamas ;
-- la **Présentation (valeurs par défaut)** — les colonnes, les lignes et le fond des images ;
+- la **Mise en page (valeurs par défaut)** — les colonnes, les lignes et le fond des images ;
 - l'**Enchaînement des images (valeurs par défaut)** — la transition, le délai et l'ordre aléatoire.
 
 Les valeurs par défaut sont les réglages de départ d'un nouvel écran diaporama, décrits [plus haut](#showing-a-slideshow).
