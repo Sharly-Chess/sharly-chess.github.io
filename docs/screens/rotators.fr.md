@@ -26,7 +26,7 @@ Pour en créer un vous-même, cliquez sur **Créer un écran rotatif** dans l'on
 
 Cliquez ensuite sur le bouton **Écrans** de l'écran rotatif pour choisir ce qu'il affiche. Le bouton **+ Écrans** ouvre une liste unique regroupant les écrans sur une page et sur plusieurs pages, par type d'écran ; chaque écran porte un badge pour les canaux pour lesquels il est conçu et, s'il a plusieurs pages, son nombre de pages. Choisissez-en autant que vous voulez — le même écran peut même apparaître deux fois — et faites-les glisser pour fixer leur ordre.
 
-Les écrans [diaporama]({% link docs/screens/sliders.fr.md %}) ne sont pas dans la liste : ils changent déjà d'image tout seuls.
+Les écrans [diaporama]({% link docs/screens/slideshows.fr.md %}) ne sont pas dans la liste : ils changent déjà d'image tout seuls.
 
 Quand l'écran rotatif arrive à un **écran sur plusieurs pages**, il affiche chacune de ses pages à tour de rôle. Chaque page est affichée pendant les **secondes par page** de cet écran, s'il en fixe, et sinon pendant le délai de l'écran rotatif.
 

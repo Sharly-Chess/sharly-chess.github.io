@@ -27,7 +27,7 @@ _Sharly Chess_ propose huit types d'écran :
 > - <i class="bi-trophy"></i> **Classement** – le classement actuel, éventuellement sous forme de grille américaine.
 > - <i class="bi-grid-3x3"></i> **Grille toutes-rondes** – chaque joueur·euse d'un toutes-rondes face à tou·tes les autres, avec les résultats et les rondes restant à jouer.
 > - <i class="bi-image"></i> **Image** – une image issue d'un fichier ou du web.
-> - <i class="bi-images"></i> **Diaporama** – une série d'images affichées l'une après l'autre. Voir [Diaporamas]({% link docs/screens/sliders.fr.md %}).
+> - <i class="bi-images"></i> **Diaporama** – une série d'images affichées l'une après l'autre. Voir [Diaporamas]({% link docs/screens/slideshows.fr.md %}).
 
 Les écrans d'appariements et de classement d'un tournoi qui n'a pas encore commencé attendent sa première ronde. Pour les préparer avant, utilisez les [données fictives]({% link docs/screens/index.fr.md %}#fake-data).
 

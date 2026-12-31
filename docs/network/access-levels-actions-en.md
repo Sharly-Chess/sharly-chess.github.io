@@ -64,7 +64,7 @@
 | Set special results                                 |     ✔     |     -     |     -     |    ✔     |     ✔     |     -     |     -     |     -     |     -     |     -     | - |
 | **Screens**                                         |           |           |           |          |           |           |           |           |           |           |   |
 | Manage screens                                      |     ✔     |     ✔     |     ✔     |    ✔     |     ✔     |     -     |     -     |     -     |     -     |     -     | - |
-| Manage the sliders of all the events                |     ✔     |     ✔     |     -     |    -     |     -     |     -     |     -     |     -     |     -     |     -     | - |
+| Manage the slideshows of all the events             |     ✔     |     ✔     |     -     |    -     |     -     |     -     |     -     |     -     |     -     |     -     | - |
 | View private screens                                |     ✔     |     ✔     |     ✔     |    ✔     |     ✔     |     -     |     -     |     -     |     -     |     -     | - |
 | View public screens                                 |     ✔     |     ✔     |     ✔     |    ✔     |     ✔     |     ✔     |     ✔     |     ✔     |     ✔     |     ✔     | - |
 | **Prizes**                                          |           |           |           |          |           |           |           |           |           |           |   |

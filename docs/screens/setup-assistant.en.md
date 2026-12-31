@@ -33,7 +33,7 @@ The assistant starts with a choice of goals:
 > - <i class="bi-pencil-square"></i> **Let the players enter their results** – on a computer or tablet the players walk up to.
 > - <i class="bi-trophy"></i> **Show the standings** – the ranking, the cross-table or, for the round robins, the grid.
 
-The pairings by player screens do not exist in a team event, so that goal is not offered there. Below the goals, the assistant lists the other kinds of screens — the last results, the image, the slider, and those added by plugins — which are created directly from the **Create a screen** menu.
+The pairings by player screens do not exist in a team event, so that goal is not offered there. Below the goals, the assistant lists the other kinds of screens — the last results, the image, the slideshow, and those added by plugins — which are created directly from the **Create a screen** menu.
 
 ---
 

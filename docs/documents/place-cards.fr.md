@@ -22,7 +22,7 @@ Cette page explique comment personnaliser les chevalets et les diplômes.
 
 ## L'éditeur de chevalets {#the-place-card-editor}
 
-Les modèles de chevalets se gèrent depuis le bouton **Modèles** situé à côté du sélecteur de modèle, dans la section chevalets de la fenêtre [Documents]({% link docs/documents/index.fr.md %}). Les modèles sont communs à tous les évènements.
+Les modèles de chevalets se gèrent depuis le bouton **Modèles** situé à côté du sélecteur de modèle, dans la section chevalets de la fenêtre [Documents]({% link docs/documents/index.fr.md %}), ou depuis le lien **Modèles** du menu de gauche, affiché aux personnes qui peuvent modifier les paramètres de l'application. Les modèles sont communs à tous les évènements.
 
 La **bibliothèque de modèles** liste les **modèles intégrés**, qui ne peuvent pas être modifiés, et vos **modèles personnalisés**. Depuis cette page, vous pouvez :
 

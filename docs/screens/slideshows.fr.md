@@ -3,7 +3,7 @@ layout: page
 title: Diaporamas
 parent: Affichage
 permalink: /diaporamas/
-page_id: sliders
+page_id: slideshows
 nav_order: 300
 ---
 
@@ -18,17 +18,17 @@ Il faut distinguer deux choses :
 
 ---
 
-## Afficher un diaporama {#showing-a-slider}
+## Afficher un diaporama {#showing-a-slideshow}
 
-Cliquez sur **Créer un écran** dans l'onglet **Affichage → Écrans**, choisissez le type <i class="bi-images"></i> **Diaporama**, puis le diaporama à afficher. S'il n'y en a pas encore, le bouton **Diaporamas**, à côté de la liste, ouvre la page où vous pouvez [en créer un](#creating-a-slider).
+Cliquez sur **Créer un écran** dans l'onglet **Affichage → Écrans**, choisissez le type <i class="bi-images"></i> **Diaporama**, puis le diaporama à afficher. S'il n'y en a pas encore, le bouton **Diaporamas**, à côté de la liste, ouvre la page où vous pouvez [en créer un](#creating-a-slideshow).
 
 Quand vous choisissez le diaporama, l'écran reprend ses réglages, que vous pouvez ensuite modifier pour cet écran seulement :
 
-- **Secondes par image** — la durée d'affichage de chaque image, 15 secondes si vous ne la changez pas ;
-- **Transition entre les images** — un fondu, un glissement ou un balayage depuis la droite, un fondu avec zoom, ou aucune transition ;
-- **Nombre de lignes** et **Nombre de colonnes** — pour afficher plusieurs images à la fois, jusqu'à 10 lignes et 10 colonnes. Plusieurs colonnes conviennent à des images en mode portrait sur un écran en mode paysage, et plusieurs lignes à des images en mode paysage sur un écran en mode portrait ;
+- **Colonnes** et **Lignes** — pour afficher plusieurs images à la fois, jusqu'à 10 lignes et 10 colonnes. Plusieurs colonnes conviennent à des images en mode portrait sur un écran en mode paysage, et plusieurs lignes à des images en mode paysage sur un écran en mode portrait ;
+- **Transition** — un fondu, un glissement ou un balayage depuis la droite, un fondu avec zoom, ou aucune transition entre les images ;
+- **Délai (secondes)** — la durée d'affichage de chaque image, 15 secondes si vous ne la changez pas ;
 - **Ordre aléatoire** — au lieu de l'ordre du diaporama. Une image n'est réaffichée qu'une fois qu'un quart des images a été affiché depuis ;
-- **Fond des images** — ce qui remplit l'écran autour d'une image qui n'a pas les mêmes proportions : une copie **floutée** de l'image, une couleur **définie à partir des images**, celle des bords de chacune, ou **une couleur de fond unique** pour toutes.
+- **Fond des images** — ce qui remplit l'écran autour d'une image qui n'a pas les mêmes proportions : une copie **floutée** de l'image, choix retenu si vous ne le changez pas, une couleur **définie à partir des images**, celle des bords de chacune, ou **une couleur de fond unique** pour toutes, le blanc si vous n'en choisissez pas une autre.
 
 Sur un écran existant, modifier les réglages du diaporama ne change pas ceux de l'écran. Pour les reprendre, cliquez sur **Valeurs par défaut du diaporama**, à droite de **Mise en page**. Quand la [mise à jour en temps réel]({% link docs/screens/screens.fr.md %}#live-update) est activée, les appareils qui affichent l'écran suivent vos modifications au fur et à mesure.
 
@@ -39,16 +39,23 @@ Un écran diaporama s'ouvre, se place dans un [menu]({% link docs/screens/menus.
 
 ---
 
-## Créer un diaporama {#creating-a-slider}
+## Créer un diaporama {#creating-a-slideshow}
 
-Les diaporamas se gèrent sur une page à part, ouverte avec le bouton **Diaporamas** de la fenêtre d'un écran diaporama. Comme ils sont communs à tous les évènements, seul·es les organisateur·ices peuvent l'ouvrir : voir les [niveaux d'accès]({% link docs/network/access-levels.fr.md %}). Les personnes qui ne gèrent que les écrans choisissent parmi les diaporamas existants.
+Les diaporamas se gèrent sur une page à part, ouverte avec le lien **Diaporamas** du menu de gauche, ou avec le bouton **Diaporamas** de la fenêtre d'un écran diaporama. Comme ils sont communs à tous les évènements, seul·es les organisateur·ices peuvent l'ouvrir : voir les [niveaux d'accès]({% link docs/network/access-levels.fr.md %}). Les personnes qui ne gèrent que les écrans choisissent parmi les diaporamas existants.
 
 Cliquez sur **Nouveau diaporama** et donnez-lui un nom. Vous pouvez ensuite remplir :
 
 - ses **Propriétés** — son nom, une description et sa création (qui l'a créé), affichés sur sa carte dans la liste des diaporamas ;
-- les **Propriétés par défaut des écrans** — les réglages de départ d'un nouvel écran diaporama, décrits [plus haut](#showing-a-slider). Les images de la galerie sont affichées sur le fond que vous choisissez.
+- la **Présentation (valeurs par défaut)** — les colonnes, les lignes et le fond des images ;
+- l'**Enchaînement des images (valeurs par défaut)** — la transition, le délai et l'ordre aléatoire.
+
+Les valeurs par défaut sont les réglages de départ d'un nouvel écran diaporama, décrits [plus haut](#showing-a-slideshow).
 
 Cliquez sur **Enregistrer** pour les conserver. Les modifications des images, elles, sont enregistrées aussitôt.
+
+### Prévisualiser le diaporama {#previewing-a-slideshow}
+
+L'**Aperçu** joue le diaporama à mesure que vous changez ses réglages, avant de les enregistrer. Une barre, en dessous, montre le temps restant avant l'image suivante. Choisissez le **Format** de l'écran auquel il est destiné : paysage ou portrait, 16:9 ou 4:3.
 
 ### Ajouter des images {#adding-images}
 
@@ -57,19 +64,21 @@ Cliquez sur **Enregistrer** pour les conserver. Les modifications des images, el
 
 Les grandes photos sont réduites à la taille d'un écran quand elles sont ajoutées, pour se charger rapidement. Les fichiers qui ne sont pas des images sont ignorés, et un message les cite.
 
-### Trier et supprimer des images {#sorting-and-removing-images}
+### Voir, trier et supprimer des images {#sorting-and-removing-images}
 
-Dans la **Galerie**, faites glisser les images pour changer leur ordre, ou cliquez sur **Trier par ordre alphabétique** pour les trier par nom de fichier. Cochez les images à supprimer, ou **Tout sélectionner**, puis cliquez sur **Supprimer**.
+Les images de la **Galerie** sont affichées sur le fond que vous choisissez. Cliquez sur l'une d'elles pour la voir en plus grand.
+
+Faites glisser les images pour changer leur ordre, ou cliquez sur **Trier par ordre alphabétique** pour les trier par nom de fichier. Cochez les images à supprimer, ou **Tout sélectionner**, puis cliquez sur **Supprimer**.
 
 {: .note }
 > :information_source: Toute modification des images d'un diaporama apparaît sur les écrans de tous les évènements qui l'utilisent.
 
 ---
 
-## Copier un diaporama sur un autre ordinateur {#copying-a-slider}
+## Copier un diaporama sur un autre ordinateur {#copying-a-slideshow}
 
 Un évènement enregistre le nom de ses diaporamas, pas leurs images. Si vous emportez un évènement sur un autre ordinateur, emportez aussi ses diaporamas : cliquez sur <i class="bi-download"></i> **Exporter** sur la carte du diaporama, ce qui télécharge une archive zip, puis choisissez **Importer un diaporama**, dans le menu du bouton **Nouveau diaporama**, sur l'autre ordinateur. Si le diaporama a été renommé depuis sa création, ou si l'autre ordinateur en a déjà un du même nom, choisissez-le à nouveau dans la fenêtre de l'écran.
 
-Chaque diaporama est un dossier de `custom/sliders`, dans le dossier de _Sharly Chess_, qui contient ses images et un fichier `slider.toml`. Un écran dont le diaporama est introuvable l'indique au lieu d'afficher des images.
+Chaque diaporama est un dossier de `custom/slideshows`, dans le dossier de _Sharly Chess_, qui contient ses images et un fichier `slideshow.toml`. Un écran dont le diaporama est introuvable l'indique au lieu d'afficher des images.
 
 La carte d'un diaporama a aussi des boutons pour le **dupliquer** et le **supprimer**. Un diaporama supprimé l'est pour tous les évènements.
