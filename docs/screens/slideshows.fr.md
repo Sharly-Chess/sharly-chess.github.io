@@ -84,3 +84,20 @@ Un évènement enregistre le nom de ses diaporamas, pas leurs images. Si vous em
 Chaque diaporama est un dossier de `custom/slideshows`, dans le dossier de _Sharly Chess_, qui contient ses images et un fichier `slideshow.toml`. Un écran dont le diaporama est introuvable l'indique au lieu d'afficher des images.
 
 La carte d'un diaporama a aussi des boutons pour le **dupliquer** et le **supprimer**. Un diaporama supprimé l'est pour tous les évènements.
+
+---
+
+## Bibliothèque de diaporamas {#slideshow-library}
+
+Ces diaporamas sont prêts à l'emploi. Cliquez sur le nom d'un diaporama pour télécharger son archive zip, puis choisissez **Importer un diaporama**, dans le menu du bouton **Nouveau diaporama**.
+
+| Nom | Description |
+|---|---|
+| [Champions du monde](/assets/slideshows/histoire_champions_du_monde.fr.zip) | Portraits des champions du monde d'échecs. |
+| [Championnes du monde](/assets/slideshows/histoire_championnes_du_monde.fr.zip) | Portraits des championnes du monde d'échecs. |
+| [Champions et championnes du monde](/assets/slideshows/histoire_champions_championnes_du_monde.fr.zip) | Portraits des champions et championnes du monde d'échecs. |
+| [Champions de France](/assets/slideshows/histoire_champions_de_france.fr.zip) | Portraits de champions de France d'échecs. |
+| [Championnes de France](/assets/slideshows/histoire_championnes_de_france.fr.zip) | Portraits de championnes de France d'échecs. |
+| [Champions et championnes de France](/assets/slideshows/histoire_champions_championnes_de_france.fr.zip) | Portraits de champions et championnes de France d'échecs. |
+| [Histoire des échecs (international)](/assets/slideshows/histoire_international.fr.zip) | L'histoire des échecs à travers ses grandes figures internationales. |
+| [Histoire des échecs (FFE)](/assets/slideshows/histoire_ffe.fr.zip) | L'histoire des échecs vue de la Fédération Française des Échecs. |

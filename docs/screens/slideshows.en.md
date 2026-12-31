@@ -84,3 +84,16 @@ An event stores the name of its slideshows, not their images. If you take an eve
 Each slideshow is a folder of `custom/slideshows`, in the folder of _Sharly Chess_, holding its images and a `slideshow.toml` file. A screen whose slideshow is missing says so instead of showing images.
 
 The card of a slideshow also has buttons to **duplicate** it and to **delete** it. A deleted slideshow is deleted for all the events.
+
+---
+
+## Slideshow library {#slideshow-library}
+
+These slideshows are ready to use. Click the name of a slideshow to download its zip archive, then choose **Import a slideshow**, in the menu of the **New slideshow** button.
+
+| Name | Description |
+|---|---|
+| [World Champions (men)](/assets/slideshows/history_world_champions_m.en.zip) | Portraits of the men's World Chess Champions. |
+| [Women's World Champions](/assets/slideshows/history_world_champions_w.en.zip) | Portraits of the Women's World Chess Champions. |
+| [World Champions (men and women)](/assets/slideshows/history_world_champions.en.zip) | Portraits of the men's and Women's World Chess Champions. |
+| [The history of chess](/assets/slideshows/history.en.zip) | The history of chess through its great international figures. |
