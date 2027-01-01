@@ -25,8 +25,9 @@ Click **Create a screen** on the **Display → Screens** tab, choose the <i clas
 When you choose the slideshow, the screen takes its settings, and you can then change them for this screen only:
 
 - **Columns** and **Rows** — to show several images at a time, up to 10 rows and 10 columns. The images fill each column from top to bottom, then go on to the next one; the places without an image stay empty. Several columns suit portrait images on a landscape screen, and several rows suit landscape images on a portrait screen;
-- **Transition** — a fade, a slide or a wipe from the right, a fade and zoom, or no transition between the images;
-- **Delay (seconds)** — how long each image is shown, 15 seconds unless you change it;
+- **Delay (seconds)** — how long each image is shown, 15 seconds unless you change it. With 0, the images do not change automatically: the screen keeps the first ones;
+- **Transition** — a fade, a slide or a wipe from the right, a fade and zoom, or no transition between the images. This setting is disabled when the delay of the screen is 0;
+- **Multi-column transition** — what changes each time when several columns are shown: **Replace all the images**, which is the choice made unless you change it, or **Shift one column to the left**, the images of the new column coming in on the right. The images only shift when the slideshow has more of them than the screen shows;
 - **Random order** — instead of the order of the slideshow. An image is only shown again once a quarter of the images have been shown since;
 - **Background of the images** — what fills the screen around an image that has not the same shape: a **blurred** copy of the image, which is the choice made unless you change it, a colour **set from the images**, that of the edges of each one, or **a single background colour** for all of them, white unless you choose another one.
 
@@ -49,7 +50,7 @@ Click **New slideshow** and give it a name. You can then fill in:
 
 - its **Properties** — its name, a description and its creator, shown on its card in the list of the slideshows;
 - the **Layout (default values)** — the columns, the rows and the background of the images;
-- the **Image sequence (default values)** — the transition, the delay and the random order.
+- the **Image sequence (default values)** — the delay, the transition, the multi-column transition and the random order.
 
 The default values are the settings a new slideshow screen starts with, described [above](#showing-a-slideshow).
 
@@ -57,7 +58,7 @@ Click **Save** to keep them. The changes made to the images are saved at once.
 
 ### Previewing the slideshow {#previewing-a-slideshow}
 
-The **Preview** plays the slideshow as you change its settings, before you save them. A bar below it shows the time left before the next image. Choose the **Format** of the screen it is meant for: landscape or portrait, 16:9 or 4:3.
+The **Preview** plays the slideshow as you change its settings, before you save them. A bar below it shows the time left before the next image. The <i class="bi-chevron-left"></i> and <i class="bi-chevron-right"></i> buttons show the previous and the next images without waiting, even with a delay of 0. Choose the **Format** of the screen it is meant for: landscape or portrait, 16:9 or 4:3.
 
 ### Adding images {#adding-images}
 

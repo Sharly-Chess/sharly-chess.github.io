@@ -25,8 +25,9 @@ Cliquez sur **Créer un écran** dans l'onglet **Affichage → Écrans**, choisi
 Quand vous choisissez le diaporama, l'écran reprend ses réglages, que vous pouvez ensuite modifier pour cet écran seulement :
 
 - **Colonnes** et **Lignes** — pour afficher plusieurs images à la fois, jusqu'à 10 lignes et 10 colonnes. Les images remplissent chaque colonne de haut en bas, puis passent à la suivante ; les places sans image restent vides. Plusieurs colonnes conviennent à des images en mode portrait sur un écran en mode paysage, et plusieurs lignes à des images en mode paysage sur un écran en mode portrait ;
-- **Transition** — un fondu, un glissement ou un balayage depuis la droite, un fondu avec zoom, ou aucune transition entre les images ;
-- **Délai (secondes)** — la durée d'affichage de chaque image, 15 secondes si vous ne la changez pas ;
+- **Délai (secondes)** — la durée d'affichage de chaque image, 15 secondes si vous ne la changez pas. Avec 0, les images ne défilent pas automatiquement : l'écran garde les premières ;
+- **Transition** — un fondu, un glissement ou un balayage depuis la droite, un fondu avec zoom, ou aucune transition entre les images. Ce réglage est désactivé quand le délai de l'écran est 0 ;
+- **Transition multi-colonnes** — ce qui change à chaque fois quand plusieurs colonnes sont affichées : **Remplacer toutes les images**, choix retenu si vous ne le changez pas, ou **Décaler d'une colonne vers la gauche**, les images de la nouvelle colonne arrivant à droite. Les images ne se décalent que si le diaporama en a plus que l'écran n'en affiche ;
 - **Ordre aléatoire** — au lieu de l'ordre du diaporama. Une image n'est réaffichée qu'une fois qu'un quart des images a été affiché depuis ;
 - **Fond des images** — ce qui remplit l'écran autour d'une image qui n'a pas les mêmes proportions : une copie **floutée** de l'image, choix retenu si vous ne le changez pas, une couleur **définie à partir des images**, celle des bords de chacune, ou **une couleur de fond unique** pour toutes, le blanc si vous n'en choisissez pas une autre.
 
@@ -49,7 +50,7 @@ Cliquez sur **Nouveau diaporama** et donnez-lui un nom. Vous pouvez ensuite remp
 
 - ses **Propriétés** — son nom, une description et sa création (qui l'a créé), affichés sur sa carte dans la liste des diaporamas ;
 - la **Mise en page (valeurs par défaut)** — les colonnes, les lignes et le fond des images ;
-- l'**Enchaînement des images (valeurs par défaut)** — la transition, le délai et l'ordre aléatoire.
+- l'**Enchaînement des images (valeurs par défaut)** — le délai, la transition, la transition multi-colonnes et l'ordre aléatoire.
 
 Les valeurs par défaut sont les réglages de départ d'un nouvel écran diaporama, décrits [plus haut](#showing-a-slideshow).
 
@@ -57,7 +58,7 @@ Cliquez sur **Enregistrer** pour les conserver. Les modifications des images, el
 
 ### Prévisualiser le diaporama {#previewing-a-slideshow}
 
-L'**Aperçu** joue le diaporama à mesure que vous changez ses réglages, avant de les enregistrer. Une barre, en dessous, montre le temps restant avant l'image suivante. Choisissez le **Format** de l'écran auquel il est destiné : paysage ou portrait, 16:9 ou 4:3.
+L'**Aperçu** joue le diaporama à mesure que vous changez ses réglages, avant de les enregistrer. Une barre, en dessous, montre le temps restant avant l'image suivante. Les boutons <i class="bi-chevron-left"></i> et <i class="bi-chevron-right"></i> affichent les images précédentes et suivantes sans attendre, y compris avec un délai de 0. Choisissez le **Format** de l'écran auquel il est destiné : paysage ou portrait, 16:9 ou 4:3.
 
 ### Ajouter des images {#adding-images}
 
