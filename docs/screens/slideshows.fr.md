@@ -24,7 +24,7 @@ Cliquez sur **Créer un écran** dans l'onglet **Affichage → Écrans**, choisi
 
 Quand vous choisissez le diaporama, l'écran reprend ses réglages, que vous pouvez ensuite modifier pour cet écran seulement :
 
-- **Colonnes** et **Lignes** — pour afficher plusieurs images à la fois, jusqu'à 10 lignes et 10 colonnes. Plusieurs colonnes conviennent à des images en mode portrait sur un écran en mode paysage, et plusieurs lignes à des images en mode paysage sur un écran en mode portrait ;
+- **Colonnes** et **Lignes** — pour afficher plusieurs images à la fois, jusqu'à 10 lignes et 10 colonnes. Les images remplissent chaque colonne de haut en bas, puis passent à la suivante ; les places sans image restent vides. Plusieurs colonnes conviennent à des images en mode portrait sur un écran en mode paysage, et plusieurs lignes à des images en mode paysage sur un écran en mode portrait ;
 - **Transition** — un fondu, un glissement ou un balayage depuis la droite, un fondu avec zoom, ou aucune transition entre les images ;
 - **Délai (secondes)** — la durée d'affichage de chaque image, 15 secondes si vous ne la changez pas ;
 - **Ordre aléatoire** — au lieu de l'ordre du diaporama. Une image n'est réaffichée qu'une fois qu'un quart des images a été affiché depuis ;

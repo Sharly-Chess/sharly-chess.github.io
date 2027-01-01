@@ -24,7 +24,7 @@ Click **Create a screen** on the **Display → Screens** tab, choose the <i clas
 
 When you choose the slideshow, the screen takes its settings, and you can then change them for this screen only:
 
-- **Columns** and **Rows** — to show several images at a time, up to 10 rows and 10 columns. Several columns suit portrait images on a landscape screen, and several rows suit landscape images on a portrait screen;
+- **Columns** and **Rows** — to show several images at a time, up to 10 rows and 10 columns. The images fill each column from top to bottom, then go on to the next one; the places without an image stay empty. Several columns suit portrait images on a landscape screen, and several rows suit landscape images on a portrait screen;
 - **Transition** — a fade, a slide or a wipe from the right, a fade and zoom, or no transition between the images;
 - **Delay (seconds)** — how long each image is shown, 15 seconds unless you change it;
 - **Random order** — instead of the order of the slideshow. An image is only shown again once a quarter of the images have been shown since;
