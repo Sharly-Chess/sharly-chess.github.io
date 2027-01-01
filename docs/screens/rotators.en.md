@@ -30,6 +30,8 @@ The [slideshow]({% link docs/screens/slideshows.en.md %}) screens are not in the
 
 When the rotator reaches a **screen over several pages**, it shows each of its pages in turn. Each page is shown for that screen's **seconds per page**, if it sets one, and otherwise for the rotator's delay.
 
+When it reaches an [image screen]({% link docs/screens/screens.en.md %}#image-screens) showing a **PDF document**, it goes through all its pages with the settings of that screen, then turns to the next screen. If the delay of that screen is 0, or if all its pages fit on the screen, it is shown for the rotator's delay.
+
 {: .warning }
 > :warning: Rotators are made for _displaying_ screens, not for _entering_ anything. Screens that accept input — results or check-ins — cannot be added to a rotator, so that they do not change under someone using them.
 

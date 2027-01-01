@@ -27,7 +27,7 @@ When you choose the slideshow, the screen takes its settings, and you can then c
 - **Columns** and **Rows** — to show several images at a time, up to 10 rows and 10 columns. The images fill each column from top to bottom, then go on to the next one; the places without an image stay empty. Several columns suit portrait images on a landscape screen, and several rows suit landscape images on a portrait screen;
 - **Delay (seconds)** — how long each image is shown, 15 seconds unless you change it. With 0, the images do not change automatically: the screen keeps the first ones;
 - **Transition** — a fade, a slide or a wipe from the right, a fade and zoom, or no transition between the images;
-- **Multi-column transition** — what changes each time when several columns are shown: **Replace all the images**, which is the choice made unless you change it, or **Shift one column to the left**, the images of the new column coming in on the right. The images only shift when the slideshow has more of them than the screen shows;
+- **Multi-column transition** — what changes each time when several columns are shown: **Replace all the images**, which is the choice made unless you change it, or **Shift one column to the left**, the images of the new column coming in on the right. The images only shift when the slideshow has more of them than the screen shows, and this setting is disabled with a single column;
 - **Random order** — instead of the order of the slideshow. An image is only shown again once a quarter of the images have been shown since;
 - **Background of the images** — what fills the screen around an image that has not the same shape: a **blurred** copy of the image, which is the choice made unless you change it, a colour **set from the images**, that of the edges of each one, or **a single background colour** for all of them, white unless you choose another one.
 
@@ -40,7 +40,7 @@ On an existing screen, changing the settings of the slideshow does not change th
 A slideshow screen is opened, put in a [menu]({% link docs/screens/menus.en.md %}) or sent to a [channel]({% link docs/screens/display-controllers.en.md %}) like any other screen.
 
 {: .note }
-> :information_source: A slideshow screen cannot go through a [rotator]({% link docs/screens/rotators.en.md %}), since it already changes its images by itself. To show one image among the other screens of a rotator, use an **Image** screen.
+> :information_source: A slideshow screen cannot go through a [rotator]({% link docs/screens/rotators.en.md %}), since it already changes its images by itself. To show one image, or the pages of a PDF document, among the other screens of a rotator, use an [**Image** screen]({% link docs/screens/screens.en.md %}#image-screens).
 
 ---
 

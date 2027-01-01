@@ -26,7 +26,7 @@ _Sharly Chess_ propose huit types d'écran :
 > - <i class="bi-1-square"></i> **Derniers résultats** – les résultats les plus récents, du plus récent au plus ancien.
 > - <i class="bi-trophy"></i> **Classement** – le classement actuel, éventuellement sous forme de grille américaine.
 > - <i class="bi-grid-3x3"></i> **Grille toutes-rondes** – chaque joueur·euse d'un toutes-rondes face à tou·tes les autres, avec les résultats et les rondes restant à jouer.
-> - <i class="bi-image"></i> **Image** – une image issue d'un fichier ou du web.
+> - <i class="bi-image"></i> **Image** – une image issue d'un fichier ou du web, ou les pages d'un document PDF. Voir [Les écrans image](#image-screens).
 > - <i class="bi-images"></i> **Diaporama** – une série d'images affichées l'une après l'autre. Voir [Diaporamas]({% link docs/screens/slideshows.fr.md %}).
 
 Les écrans d'appariements et de classement d'un tournoi qui n'a pas encore commencé attendent sa première ronde. Pour les préparer avant, utilisez les [données fictives]({% link docs/screens/index.fr.md %}#fake-data).
@@ -134,6 +134,24 @@ Sur une grille de joueur·euses, chaque case est colorée en blanc ou en noir se
 - Une grille par équipes peut être **détaillée par joueur·euse** : une ligne par joueur·euse, groupée par équipe, avec les résultats de ses parties. Les compositions changeant d'une ronde à l'autre, elle ne montre que les parties jouées.
 
 Seuls les tournois toutes-rondes peuvent être affichés sur une grille toutes-rondes, et un nouveau toutes-rondes en reçoit une parmi ses écrans par défaut. Une grille tient sur une seule page : pour un long tournoi, ajustez la taille de la police pour qu'elle tienne à l'écran.
+
+---
+
+## Les écrans image {#image-screens}
+
+Un écran **Image** affiche une image, dont vous donnez l'**URL** ou que vous téléversez, ou un **document PDF** téléversé : le règlement du tournoi, le programme, un plan d'accès… Le fichier est stocké avec l'évènement et ne peut pas dépasser 2 Mo. Un fichier PDF protégé par un mot de passe est refusé, comme l'URL d'un document PDF : téléversez plutôt le fichier. Un écran auquel vous ne donnez pas de nom prend celui du fichier téléversé.
+
+Le **Fond des images** remplit l'écran autour de l'image ou des pages : une copie **floutée**, une couleur **définie à partir des images** ou **une couleur de fond unique**. L'**Aperçu** montre l'écran au format que vous choisissez.
+
+Avec un document PDF, vous choisissez aussi :
+
+- les **Pages à afficher** — par exemple `-3, 5, 8-` pour les trois premières pages, la page 5, puis de la page 8 à la dernière. Laissez le champ vide pour les afficher toutes ;
+- les **Colonnes** et les **Lignes** — pour afficher plusieurs pages à la fois. Les pages remplissent chaque colonne de haut en bas, puis passent à la suivante ; les places sans page restent vides ;
+- l'**Enchaînement des pages** — le **Délai** en secondes, la **Transition**, la **Transition multi-colonnes** et les **Boutons de navigation**, comme pour les [diaporamas]({% link docs/screens/slideshows.fr.md %}#showing-a-slideshow). Si vous ne changez rien, le délai est de 0 : les pages ne défilent qu'avec les boutons, en se décalant d'une colonne. Après les dernières pages, l'écran revient aux premières.
+
+Dans un [écran rotatif]({% link docs/screens/rotators.fr.md %}), les pages défilent toutes, sans boutons de navigation, avant l'écran suivant. Il faut pour cela que l'écran ait un délai : avec 0, seules les premières pages sont affichées.
+
+Pour retirer le document, cliquez sur **Supprimer le PDF**.
 
 ---
 

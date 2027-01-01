@@ -26,7 +26,7 @@ _Sharly Chess_ offers eight screen types:
 > - <i class="bi-1-square"></i> **Last results** – the most recent results, most recent first.
 > - <i class="bi-trophy"></i> **Ranking** – the current standings, optionally as a cross-table.
 > - <i class="bi-grid-3x3"></i> **Round-robin grid** – every player of a round robin against every other, with the results and the rounds still to play.
-> - <i class="bi-image"></i> **Image** – an image from a file or from the web.
+> - <i class="bi-image"></i> **Image** – an image from a file or from the web, or the pages of a PDF document. See [Image screens](#image-screens).
 > - <i class="bi-images"></i> **Slideshow** – a series of images shown one after the other. See [Slideshows]({% link docs/screens/slideshows.en.md %}).
 
 The pairings and ranking screens of a tournament that has not started yet wait for its first round. To set them up before then, use the [fake data]({% link docs/screens/index.en.md %}#fake-data).
@@ -134,6 +134,24 @@ On a grid of players, each square is coloured white or black for the colour the 
 - A team grid can be **detailed by player**: one row per player, grouped by team, with the results of their games. Lineups change from round to round, so it shows the games played only.
 
 Only round-robin tournaments can be shown on a round-robin grid, and a new round robin gets one among its default screens. A grid stays on one page: for a long tournament, adjust the font size so that it fits the screen.
+
+---
+
+## Image screens {#image-screens}
+
+An **Image** screen shows an image, whose **URL** you give or which you upload, or an uploaded **PDF document**: the rules of the tournament, the schedule, a map… The file is stored with the event and cannot be larger than 2 MB. A PDF file protected by a password is refused, and so is the URL of a PDF document: upload the file instead. A screen you give no name takes that of the file uploaded.
+
+The **Background of the images** fills the screen around the image or the pages: a **blurred** copy, a colour **set from the images** or **a single background colour**. The **Preview** shows the screen in the format you choose.
+
+With a PDF document, you also choose:
+
+- the **Pages to show** — for example `-3, 5, 8-` for the first three pages, page 5, then page 8 to the last one. Leave the field empty to show them all;
+- the **Columns** and **Rows** — to show several pages at a time. The pages fill each column from top to bottom, then go on to the next one; the places without a page stay empty;
+- the **Page sequence** — the **Delay** in seconds, the **Transition**, the **Multi-column transition** and the **Navigation buttons**, as for the [slideshows]({% link docs/screens/slideshows.en.md %}#showing-a-slideshow). Unless you change it, the delay is 0: the pages only change with the buttons, shifting by one column. After the last pages, the screen goes back to the first ones.
+
+In a [rotator]({% link docs/screens/rotators.en.md %}), all the pages are shown in turn, without navigation buttons, before the next screen. The screen needs a delay for that: with 0, only the first pages are shown.
+
+To take the document away, click **Remove the PDF**.
 
 ---
 

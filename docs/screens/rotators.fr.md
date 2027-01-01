@@ -30,6 +30,8 @@ Les écrans [diaporama]({% link docs/screens/slideshows.fr.md %}) ne sont pas da
 
 Quand l'écran rotatif arrive à un **écran sur plusieurs pages**, il affiche chacune de ses pages à tour de rôle. Chaque page est affichée pendant les **secondes par page** de cet écran, s'il en fixe, et sinon pendant le délai de l'écran rotatif.
 
+Quand il arrive à un [écran image]({% link docs/screens/screens.fr.md %}#image-screens) qui affiche un **document PDF**, il en fait défiler toutes les pages avec les réglages de cet écran, puis passe à l'écran suivant. Si le délai de cet écran est de 0, ou si toutes ses pages tiennent à l'écran, il reste affiché pendant le délai de l'écran rotatif.
+
 {: .warning }
 > :warning: Les écrans rotatifs servent à _afficher_ des écrans, pas à _saisir_ quoi que ce soit. Les écrans qui acceptent la saisie — résultats ou pointages — ne peuvent pas être ajoutés à un écran rotatif, pour qu'ils ne changent pas sous les yeux de la personne qui les utilise.
 

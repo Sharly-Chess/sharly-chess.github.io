@@ -27,7 +27,7 @@ Quand vous choisissez le diaporama, l'écran reprend ses réglages, que vous pou
 - **Colonnes** et **Lignes** — pour afficher plusieurs images à la fois, jusqu'à 10 lignes et 10 colonnes. Les images remplissent chaque colonne de haut en bas, puis passent à la suivante ; les places sans image restent vides. Plusieurs colonnes conviennent à des images en mode portrait sur un écran en mode paysage, et plusieurs lignes à des images en mode paysage sur un écran en mode portrait ;
 - **Délai (secondes)** — la durée d'affichage de chaque image, 15 secondes si vous ne la changez pas. Avec 0, les images ne défilent pas automatiquement : l'écran garde les premières ;
 - **Transition** — un fondu, un glissement ou un balayage depuis la droite, un fondu avec zoom, ou aucune transition entre les images ;
-- **Transition multi-colonnes** — ce qui change à chaque fois quand plusieurs colonnes sont affichées : **Remplacer toutes les images**, choix retenu si vous ne le changez pas, ou **Décaler d'une colonne vers la gauche**, les images de la nouvelle colonne arrivant à droite. Les images ne se décalent que si le diaporama en a plus que l'écran n'en affiche ;
+- **Transition multi-colonnes** — ce qui change à chaque fois quand plusieurs colonnes sont affichées : **Remplacer toutes les images**, choix retenu si vous ne le changez pas, ou **Décaler d'une colonne vers la gauche**, les images de la nouvelle colonne arrivant à droite. Les images ne se décalent que si le diaporama en a plus que l'écran n'en affiche, et ce réglage est désactivé avec une seule colonne ;
 - **Ordre aléatoire** — au lieu de l'ordre du diaporama. Une image n'est réaffichée qu'une fois qu'un quart des images a été affiché depuis ;
 - **Fond des images** — ce qui remplit l'écran autour d'une image qui n'a pas les mêmes proportions : une copie **floutée** de l'image, choix retenu si vous ne le changez pas, une couleur **définie à partir des images**, celle des bords de chacune, ou **une couleur de fond unique** pour toutes, le blanc si vous n'en choisissez pas une autre.
 
@@ -40,7 +40,7 @@ Sur un écran existant, modifier les réglages du diaporama ne change pas ceux d
 Un écran diaporama s'ouvre, se place dans un [menu]({% link docs/screens/menus.fr.md %}) ou s'envoie à un [canal]({% link docs/screens/display-controllers.fr.md %}) comme tout autre écran.
 
 {: .note }
-> :information_source: Un écran diaporama ne peut pas faire partie d'un [écran rotatif]({% link docs/screens/rotators.fr.md %}), puisqu'il change déjà d'image tout seul. Pour afficher une image parmi les autres écrans d'un écran rotatif, utilisez un écran **Image**.
+> :information_source: Un écran diaporama ne peut pas faire partie d'un [écran rotatif]({% link docs/screens/rotators.fr.md %}), puisqu'il change déjà d'image tout seul. Pour afficher une image, ou les pages d'un document PDF, parmi les autres écrans d'un écran rotatif, utilisez un [écran **Image**]({% link docs/screens/screens.fr.md %}#image-screens).
 
 ---
 
