@@ -26,10 +26,12 @@ When you choose the slideshow, the screen takes its settings, and you can then c
 
 - **Columns** and **Rows** — to show several images at a time, up to 10 rows and 10 columns. The images fill each column from top to bottom, then go on to the next one; the places without an image stay empty. Several columns suit portrait images on a landscape screen, and several rows suit landscape images on a portrait screen;
 - **Delay (seconds)** — how long each image is shown, 15 seconds unless you change it. With 0, the images do not change automatically: the screen keeps the first ones;
-- **Transition** — a fade, a slide or a wipe from the right, a fade and zoom, or no transition between the images. This setting is disabled when the delay of the screen is 0;
+- **Transition** — a fade, a slide or a wipe from the right, a fade and zoom, or no transition between the images;
 - **Multi-column transition** — what changes each time when several columns are shown: **Replace all the images**, which is the choice made unless you change it, or **Shift one column to the left**, the images of the new column coming in on the right. The images only shift when the slideshow has more of them than the screen shows;
 - **Random order** — instead of the order of the slideshow. An image is only shown again once a quarter of the images have been shown since;
 - **Background of the images** — what fills the screen around an image that has not the same shape: a **blurred** copy of the image, which is the choice made unless you change it, a colour **set from the images**, that of the edges of each one, or **a single background colour** for all of them, white unless you choose another one.
+
+The **Navigation buttons**, turned on unless you change them, are two buttons on the edges of the screen that show the previous and the next images. Each screen has its own choice. With a delay of 0, they let you change the images by hand. They do not appear when all the images fit on the screen.
 
 The **Preview**, beside the settings, plays the slideshow the way they say, as in the [editor of the slideshows](#previewing-a-slideshow).
 
