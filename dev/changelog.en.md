@@ -9,6 +9,18 @@ separator: true
 
 # Changelog
 
+## Version 5.3.10 - January 1, 2027
+- On narrow windows, the menu of the administration no longer shows a needless scrollbar
+- The U6 age category can be chosen for an event and in the championship filters
+- The heading of the age categories section of the event form follows the categories as they are chosen
+- In the players update and import windows, the red frame of a cell in error is drawn whole
+- The action selected for each absent player or team stands out from the others in the windows shown before pairing
+- A prize category can require a minimum number of points
+- Choosing another printer in the print window of a document no longer blanks the preview and the document
+- The licensed players without a full date of birth are updated from the online _FFE_ database, or from the installed copy when the online database cannot be reached
+- Updating the players from the _FFE_ database no longer shows as not found the players of other federations whose national ID is not an _FFE_ licence number
+- The players update window from the _FFE_ database always lists the _FFE_ players left without a full date of birth, with their category framed in red
+
 ## Version 5.3.9 - December 23, 2026
 - The "Update" button of the ratings update is disabled when all the ratings are up to date
 - The pages of a paged check-in screen hold the number of players (or teams) set as rows per page, instead of twice as many

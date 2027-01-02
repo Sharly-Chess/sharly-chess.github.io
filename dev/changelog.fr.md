@@ -9,6 +9,18 @@ separator: true
 
 # Changelog
 
+## Version 5.3.10 - 1er janvier 2027
+- Sur les fenêtres étroites, le menu de l'administration n'affiche plus de barre de défilement inutile
+- La catégorie d'âge U6 peut être choisie pour un évènement et dans les filtres des championnats
+- Le titre de la section des catégories d'âge du formulaire de l'évènement suit les catégories au fur et à mesure de leur choix
+- Dans les fenêtres de mise à jour et d'import des joueur·euses, le cadre rouge d'une cellule en erreur est dessiné en entier
+- L'action sélectionnée pour chaque joueur·euse ou équipe absente se distingue des autres dans les fenêtres affichées avant l'appariement
+- Une catégorie de prix peut exiger un nombre minimum de points
+- Choisir une autre imprimante dans la fenêtre d'impression d'un document n'efface plus l'aperçu ni le document
+- Les joueur·euses licencié·es sans date de naissance complète sont mis·es à jour depuis la base de données _FFE_ en ligne, ou depuis la copie installée lorsque la b ase en ligne est injoignable
+- La mise à jour des joueur·euses depuis la base de données _FFE_ n'indique plus comme introuvables les joueur·euses d'autres fédérations dont l'identifiant national n'est pas un numéro de licence _FFE_
+- La fenêtre de mise à jour des joueur·euses depuis la base de données _FFE_ liste toujours les joueur·euses _FFE_ sans date de naissance complète, avec leur catégorie encadrée en rouge
+
 ## Version 5.3.9 - 23 décembre 2026
 - Le bouton « Mettre à jour » de la mise à jour des classements est désactivé lorsque tous les classements sont à jour
 - Les pages d'un écran de pointage paginé contiennent le nombre de joueur·euses (ou d'équipes) choisi par page, au lieu du double
