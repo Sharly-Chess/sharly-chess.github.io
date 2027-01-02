@@ -48,7 +48,7 @@ Les joueur·euses et les spectateur·ices trouvent aussi les canaux publics sur 
 Un canal affiche une seule chose à la fois, et ce que vous envoyez détermine son comportement :
 
 - un **écran sur une page** reste affiché sur l'appareil ;
-- un **écran sur plusieurs pages** affiche ses pages à tour de rôle, selon ses secondes par page ou toutes les 15 secondes ;
+- un **écran sur plusieurs pages** affiche ses pages à tour de rôle, selon son propre délai ou toutes les 15 secondes ;
 - une **seule page** d'un écran sur plusieurs pages reste affichée sur l'appareil. Si cette page n'existe plus, par exemple parce que le tournoi a moins de joueur·euses, le canal revient à sa page d'attente ;
 - un **écran rotatif** affiche ses écrans à tour de rôle ;
 - un **menu** permet de naviguer entre ses écrans en touchant l'écran, ce qui convient aux tablettes.

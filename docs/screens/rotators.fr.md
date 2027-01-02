@@ -28,7 +28,7 @@ Cliquez ensuite sur le bouton **Écrans** de l'écran rotatif pour choisir ce qu
 
 Les écrans [diaporama]({% link docs/screens/slideshows.fr.md %}) ne sont pas dans la liste : ils changent déjà d'image tout seuls.
 
-Quand l'écran rotatif arrive à un **écran sur plusieurs pages**, il affiche chacune de ses pages à tour de rôle. Chaque page est affichée pendant les **secondes par page** de cet écran, s'il en fixe, et sinon pendant le délai de l'écran rotatif.
+Quand l'écran rotatif arrive à un **écran sur plusieurs pages**, il affiche chacune de ses pages à tour de rôle. Chaque page est affichée pendant le **délai** propre à cet écran, s'il en fixe un, et sinon pendant celui de l'écran rotatif.
 
 Quand il arrive à un [écran image]({% link docs/screens/screens.fr.md %}#image-screens) qui affiche un **document PDF**, il en fait défiler toutes les pages avec les réglages de cet écran, puis passe à l'écran suivant. Si le délai de cet écran est de 0, ou si toutes ses pages tiennent à l'écran, il reste affiché pendant le délai de l'écran rotatif.
 

@@ -69,7 +69,7 @@ When the switch is on, you also choose whether the screen shows its **exit butto
 A screen that accepts input carries a **Result entry** or **Check-in** badge in the lists, on its card and in its preview. A screen of one of these three types with the switch off carries a **View only** badge instead, so that you can tell at a glance which screens take input.
 
 {: .note }
-> :information_source: A screen that accepts input cannot go through a [rotator]({% link docs/screens/rotators.en.md %}), and a screen over several pages that accepts input stays on its page instead of turning them, so that the screen does not change under someone using it. Such a screen therefore has no **Seconds per page** setting.
+> :information_source: A screen that accepts input cannot go through a [rotator]({% link docs/screens/rotators.en.md %}), and a screen over several pages that accepts input stays on its page instead of turning them, so that the screen does not change under someone using it. Such a screen therefore has no **Delay (seconds)** setting.
 
 Results can be entered on a public screen by anyone on the network, so think about who can reach the device. The [access levels]({% link docs/network/access-levels.en.md %}) let you decide whether results and check-ins can be entered through the public screens at all.
 
@@ -168,7 +168,7 @@ Besides the options of every screen, a screen over several pages has:
 - the **first** and **last** board (or player, or team) to show, if you only want part of the tournament;
 - for pairings by board, the **board selection**: by board number, or in the order of the pairings;
 - the **number of pages**, or the **number of boards per page** (or players, or teams) — in which case _Sharly Chess_ works out how many pages are needed;
-- the **seconds per page**: how long each page is shown when the pages turn, on a channel or in a rotator. Left empty, a channel shows each page for 15 seconds, and a [rotator]({% link docs/screens/rotators.en.md %}) uses its own delay. This setting is not offered when the screen accepts input, since its pages do not turn.
+- the **delay (seconds)**: how long each page is shown when the pages turn, on a channel or in a rotator. Left empty, a channel shows each page for 15 seconds, and a [rotator]({% link docs/screens/rotators.en.md %}) uses its own delay. This setting is not offered when the screen accepts input, since its pages do not turn.
 
 Unless it accepts input, a screen over several pages goes through its pages wherever it is shown:
 
@@ -182,7 +182,7 @@ To show **one page only** on a device — for example the boards of the first pa
 
 ## Editing several screens at once {#editing-several-screens-at-once}
 
-Tick screens in the list of the **Screens** tab (the box of a type ticks all the screens of that type), then click **Edit**: one window changes them all, such as making them public, giving them the same timer, font size, number of columns, or number of pages and seconds per page.
+Tick screens in the list of the **Screens** tab (the box of a type ticks all the screens of that type), then click **Edit**: one window changes them all, such as making them public, giving them the same timer, font size, number of columns, or number of pages and delay.
 
 Only the fields you change are applied to the selected screens; the others keep their own values. A field marked **Mixed** has different values on the selected screens. **Delete** deletes all the selected screens.
 

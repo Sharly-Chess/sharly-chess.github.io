@@ -48,7 +48,7 @@ Players and spectators can also find the public channels on the event's [Display
 A channel shows one thing at a time, and what you send decides how it behaves:
 
 - a **screen on one page** stays on the device;
-- a **screen over several pages** goes through its pages in turn, at its seconds per page or every 15 seconds;
+- a **screen over several pages** goes through its pages in turn, at its own delay or every 15 seconds;
 - a **single page** of a screen over several pages stays on the device. If that page no longer exists, for example because the tournament has fewer players, the channel goes back to its waiting page;
 - a **rotator** goes through its screens in turn;
 - a **menu** lets people tap between its screens, which suits the tablets.

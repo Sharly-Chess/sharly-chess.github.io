@@ -69,7 +69,7 @@ Quand l'option est activée, vous choisissez aussi si l'écran affiche son **bou
 Un écran qui accepte la saisie porte un badge **Saisie des résultats** ou **Pointage** dans les listes, sur sa carte et dans son aperçu. Un écran de l'un de ces trois types dont l'option est désactivée porte à la place un badge **Affichage seul**, pour voir d'un coup d'œil quels écrans acceptent la saisie.
 
 {: .note }
-> :information_source: Un écran qui accepte la saisie ne peut pas faire partie d'un [écran rotatif]({% link docs/screens/rotators.fr.md %}), et un écran sur plusieurs pages qui accepte la saisie reste sur sa page au lieu de les faire défiler, pour que l'écran ne change pas sous les yeux de la personne qui l'utilise. Un tel écran n'a donc pas de réglage **Secondes par page**.
+> :information_source: Un écran qui accepte la saisie ne peut pas faire partie d'un [écran rotatif]({% link docs/screens/rotators.fr.md %}), et un écran sur plusieurs pages qui accepte la saisie reste sur sa page au lieu de les faire défiler, pour que l'écran ne change pas sous les yeux de la personne qui l'utilise. Un tel écran n'a donc pas de réglage **Délai (secondes)**.
 
 Sur un écran public, n'importe qui sur le réseau peut saisir des résultats : pensez à qui peut accéder à l'appareil. Les [niveaux d'accès]({% link docs/network/access-levels.fr.md %}) vous permettent de décider si les résultats et les pointages peuvent être saisis sur les écrans publics.
 
@@ -168,7 +168,7 @@ En plus des options de tout écran, un écran sur plusieurs pages a :
 - le **premier** et le **dernier** échiquier (ou joueur·euse, ou équipe) à afficher, si vous ne voulez afficher qu'une partie du tournoi ;
 - pour les appariements par échiquier, la **sélection des échiquiers** : par numéro d'échiquier, ou dans l'ordre des appariements ;
 - le **nombre de pages**, ou le **nombre d'échiquiers par page** (ou de joueur·euses, ou d'équipes) — _Sharly Chess_ calcule alors le nombre de pages nécessaires ;
-- les **secondes par page** : la durée d'affichage de chaque page quand les pages défilent, sur un canal ou dans un écran rotatif. Laissé vide, un canal affiche chaque page 15 secondes, et un [écran rotatif]({% link docs/screens/rotators.fr.md %}) utilise son propre délai. Ce réglage n'est pas proposé quand l'écran accepte la saisie, puisque ses pages ne défilent pas.
+- le **délai (secondes)** : la durée d'affichage de chaque page quand les pages défilent, sur un canal ou dans un écran rotatif. Laissé vide, un canal affiche chaque page 15 secondes, et un [écran rotatif]({% link docs/screens/rotators.fr.md %}) utilise son propre délai. Ce réglage n'est pas proposé quand l'écran accepte la saisie, puisque ses pages ne défilent pas.
 
 Sauf s'il accepte la saisie, un écran sur plusieurs pages fait défiler ses pages partout où il est affiché :
 
@@ -182,7 +182,7 @@ Pour n'afficher **qu'une seule page** sur un appareil — par exemple les échiq
 
 ## Modifier plusieurs écrans d'un coup {#editing-several-screens-at-once}
 
-Cochez des écrans dans la liste de l'onglet **Écrans** (la case d'un type coche tous les écrans de ce type), puis cliquez sur **Modifier** : une seule fenêtre les modifie tous, par exemple pour les rendre publics, leur donner le même chronomètre, la même taille de police, le même nombre de colonnes, ou le même nombre de pages et de secondes par page.
+Cochez des écrans dans la liste de l'onglet **Écrans** (la case d'un type coche tous les écrans de ce type), puis cliquez sur **Modifier** : une seule fenêtre les modifie tous, par exemple pour les rendre publics, leur donner le même chronomètre, la même taille de police, le même nombre de colonnes, ou le même nombre de pages et le même délai.
 
 Seuls les champs modifiés sont appliqués aux écrans sélectionnés ; les autres gardent leurs propres valeurs. Un champ marqué **Valeurs différentes** n'a pas la même valeur sur les écrans sélectionnés. **Supprimer** supprime tous les écrans sélectionnés.
 
