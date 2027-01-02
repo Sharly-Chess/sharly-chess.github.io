@@ -9,7 +9,7 @@ separator: true
 
 # Changelog
 
-## Version 5.3.10 - 1er janvier 2027
+## Version 5.3.10 - 1er janvier 2027 {#v5.3.10}
 - Sur les fenêtres étroites, le menu de l'administration n'affiche plus de barre de défilement inutile
 - La catégorie d'âge U6 peut être choisie pour un évènement et dans les filtres des championnats
 - Le titre de la section des catégories d'âge du formulaire de l'évènement suit les catégories au fur et à mesure de leur choix
@@ -21,7 +21,7 @@ separator: true
 - La mise à jour des joueur·euses depuis la base de données _FFE_ n'indique plus comme introuvables les joueur·euses d'autres fédérations dont l'identifiant national n'est pas un numéro de licence _FFE_
 - La fenêtre de mise à jour des joueur·euses depuis la base de données _FFE_ liste toujours les joueur·euses _FFE_ sans date de naissance complète, avec leur catégorie encadrée en rouge
 
-## Version 5.3.9 - 23 décembre 2026
+## Version 5.3.9 - 23 décembre 2026 {#v5.3.9}
 - Le bouton « Mettre à jour » de la mise à jour des classements est désactivé lorsque tous les classements sont à jour
 - Les pages d'un écran de pointage paginé contiennent le nombre de joueur·euses (ou d'équipes) choisi par page, au lieu du double
 - Un canal qui affiche une seule page d'un écran paginé indique l'intervalle de cette page
@@ -31,7 +31,7 @@ separator: true
 - Une synchronisation avec _Sharly-Chess.com_ ne remplace plus une date de naissance complète par la seule année
 - Un tournoi dont des joueur·euses licencié·es n'ont pas de date de naissance complète ne peut plus être exporté vers _Papi_ ni envoyé sur le site de la _FFE_
 
-## Version 5.3.8 - 21 décembre 2026
+## Version 5.3.8 - 21 décembre 2026 {#v5.3.8}
 - Sous Windows, le fichier de journal continue d'être écrit lorsqu'un autre programme le garde ouvert
 - Les fichiers envoyés avec un formulaire sont supprimés avec leur dossier temporaire
 - L'application refuse les requêtes que lui envoient les pages web d'autres sites
@@ -61,12 +61,12 @@ separator: true
 - Un évènement lié à _Sharly-Chess.com_ prend son option « Compétition scolaire » des réglages du site
 - Les joueur·euses d'un évènement scolaire importé de _Sharly-Chess.com_ ont tout de suite leur établissement scolaire
 
-## Version 5.3.7 - 13 décembre 2026
+## Version 5.3.7 - 13 décembre 2026 {#v5.3.7}
 - Les pages des championnats, les listes des évènements et des championnats et davantage de fenêtres ont un bouton « Documentation »
 - Cliquer sur « Créer un groupe non cumulable » dans l'onglet des prix crée de nouveau le groupe
 - Dans la fenêtre Documents, une erreur affichée sous un champ disparaît dès que le champ est modifié ou que le document est généré
 
-## Version 5.3.6 - 12 décembre 2026
+## Version 5.3.6 - 12 décembre 2026 {#v5.3.6}
 - Davantage de fenêtres et d'onglets de l'administration renvoient à leur page de la documentation
 - Dans un tournoi suisse par équipes, une ronde désappariée après l'attribution d'exemptions aux équipes absentes peut de nouveau être appariée
 - La fenêtre du profil l'indique lorsqu'aucun compte ne permet de se connecter à un évènement
