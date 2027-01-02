@@ -71,7 +71,7 @@ Les grandes photos sont réduites à la taille d'un écran quand elles sont ajou
 
 ### Voir, trier et supprimer des images {#sorting-and-removing-images}
 
-Les images de la **Galerie** sont affichées sur le fond que vous choisissez. Cliquez sur l'une d'elles pour la voir en plus grand.
+Les images de la **Galerie** sont affichées sur le fond que vous choisissez. Cliquez sur l'une d'elles pour la voir en plus grand. Les boutons <i class="bi-chevron-left"></i> et <i class="bi-chevron-right"></i>, ou les touches ← et → du clavier, affichent alors l'image précédente et la suivante. Le bouton **Supprimer** de cette fenêtre supprime aussitôt l'image affichée, sans demander de confirmation, et passe à la suivante.
 
 Faites glisser les images pour changer leur ordre, ou cliquez sur **Trier par ordre alphabétique** pour les trier par nom de fichier. Cochez les images à supprimer, ou **Tout sélectionner**, puis cliquez sur **Supprimer**.
 

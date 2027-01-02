@@ -71,7 +71,7 @@ Large photos are reduced to the size of a screen when they are added, so that th
 
 ### Viewing, sorting and removing images {#sorting-and-removing-images}
 
-The images of the **Gallery** are shown on the background you choose. Click one to see it larger.
+The images of the **Gallery** are shown on the background you choose. Click one to see it larger. The <i class="bi-chevron-left"></i> and <i class="bi-chevron-right"></i> buttons, or the ← and → keys, then show the previous and the next images. The **Delete** button of this window removes the image shown at once, without asking for confirmation, and goes on with the next one.
 
 Drag the images to change their order, or click **Sort alphabetically** to sort them by file name. Tick the images to remove, or **Select all**, then click **Delete**.
 
