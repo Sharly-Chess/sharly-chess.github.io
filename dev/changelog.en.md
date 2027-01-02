@@ -9,7 +9,19 @@ separator: true
 
 # Changelog
 
-## Version 5.3.9 - December 23, 2026
+## Version 5.3.10 - January 1, 2027 {#v5.3.10}
+- On narrow windows, the menu of the administration no longer shows a needless scrollbar
+- The U6 age category can be chosen for an event and in the championship filters
+- The heading of the age categories section of the event form follows the categories as they are chosen
+- In the players update and import windows, the red frame of a cell in error is drawn whole
+- The action selected for each absent player or team stands out from the others in the windows shown before pairing
+- A prize category can require a minimum number of points
+- Choosing another printer in the print window of a document no longer blanks the preview and the document
+- The licensed players without a full date of birth are updated from the online _FFE_ database, or from the installed copy when the online database cannot be reached
+- Updating the players from the _FFE_ database no longer shows as not found the players of other federations whose national ID is not an _FFE_ licence number
+- The players update window from the _FFE_ database always lists the _FFE_ players left without a full date of birth, with their category framed in red
+
+## Version 5.3.9 - December 23, 2026 {#v5.3.9}
 - The "Update" button of the ratings update is disabled when all the ratings are up to date
 - The pages of a paged check-in screen hold the number of players (or teams) set as rows per page, instead of twice as many
 - A channel showing a single page of a paged screen names the range of that page
@@ -19,7 +31,7 @@ separator: true
 - A synchronisation with _Sharly-Chess.com_ no longer replaces a full date of birth with the year alone
 - A tournament whose licensed players have no full date of birth can no longer be exported to _Papi_ nor uploaded to the _FFE_ website
 
-## Version 5.3.8 - December 21, 2026
+## Version 5.3.8 - December 21, 2026 {#v5.3.8}
 - On Windows, the log file goes on being written when another program holds it open
 - The files sent with a form are removed together with their temporary folder
 - The application refuses the requests sent to it by the web pages of other sites
@@ -49,12 +61,12 @@ separator: true
 - An event linked to _Sharly-Chess.com_ takes its "School competition" option from the site
 - The players of a school event imported from _Sharly-Chess.com_ have their school at once
 
-## Version 5.3.7 - December 13, 2026
+## Version 5.3.7 - December 13, 2026 {#v5.3.7}
 - The championship pages, the lists of events and championships and more windows have a "Documentation" button
 - Clicking "Create a Prize Bracket" in the prizes tab creates the bracket again
 - In the Documents window, an error shown under a field goes away once the field is changed or the document is generated
 
-## Version 5.3.6 - December 12, 2026
+## Version 5.3.6 - December 12, 2026 {#v5.3.6}
 - More windows and tabs of the administration link to their page of the documentation
 - In a team Swiss, a round unpaired after absent teams were given a bye can be paired again
 - The profile window says so when no account can be used to log in to an event
